@@ -15789,6 +15789,174 @@ window.FAMILIA = {
      "texto": "¿Es seguro?\n\nSí, con lo que se puede pedir para épocas tan antiguas. Todos los pasos están en la base de la Casa de Medinaceli, que guarda el archivo de la familia. La Academia de la Historia confirma por su cuenta los principales: que Fernando I era hijo de Juan I, que el infante Enrique era hijo de Fernando I, que el Infante Fortuna era hijo de ese Enrique, que Juana era hija de Alfonso y que se casó con el marqués de Comares.\n\nNo hemos visto los papeles originales de cada siglo.\n\nLa Academia también confirma, de padres a hijos, a los reyes desde Fernando III hasta Enrique II.\n\nEn el árbol hay otra línea hasta Enrique II, por los Guzmán y los Villacís. Esa sigue sin confirmar."
     }
    ]
+  },
+  {
+   "id": "osuna-quevedo",
+   "anio": 1624,
+   "fecha": "1618 y 1624",
+   "titulo": "Quevedo y el Gran Duque de Osuna",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "pedro-tellez-iii"
+   ],
+   "fuente": [
+    "osuna"
+   ],
+   "que": "El soneto que Quevedo escribió por la muerte de {{pedro-tellez-iii|Pedro Téllez-Girón}}. El título dice que murió en la prisión. Otro libro cuenta que Quevedo y el duque negaron la conjura de Venecia de 1618. Su autor no acababa de creerlos.",
+   "procede": "Obras de Quevedo, edición de Florencio Janer, Madrid, 1877, página 6. «El gran duque de Osuna y su marina», de Cesáreo Fernández Duro, Madrid, 1885, página 142. Internet Archive, libres de derechos",
+   "paginas": [
+    {
+     "img": "documentos/osuna-quevedo-soneto.jpg",
+     "marca": [
+      [
+       10.5,
+       72.3,
+       42.5,
+       9.5
+      ],
+      [
+       56,
+       7,
+       36,
+       13.5
+      ]
+     ],
+     "pie": "El soneto «Memoria inmortal». Empieza abajo a la izquierda y sigue arriba a la derecha"
+    },
+    {
+     "img": "documentos/osuna-quevedo-conjura.jpg",
+     "marca": [
+      22.3,
+      37,
+      73.5,
+      7.5
+     ],
+     "pie": "Quevedo y el duque niegan la conjura de Venecia"
+    }
+   ]
+  },
+  {
+   "id": "oran-1732",
+   "anio": 1732,
+   "fecha": "29 de junio a 1 de julio de 1732",
+   "titulo": "La toma de Orán",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "jose-carrillo"
+   ],
+   "fuente": [
+    "montemar"
+   ],
+   "que": "Un papel impreso el mismo año cuenta la toma de Orán. La flota salió de Alicante con más de quinientos barcos de transporte. Las órdenes las dio el capitán general, el conde de Montemar, que es {{jose-carrillo|José Carrillo de Albornoz}}. El 1 de julio encontraron la ciudad vacía.",
+   "procede": "«Relación de lo acaecido en la navegación de la Armada», 1732. Biblioteca de la Universidad de Sevilla, en Internet Archive, libre de derechos",
+   "paginas": [
+    {
+     "img": "documentos/oran-1732-1.jpg",
+     "marca": [
+      7,
+      7,
+      69.5,
+      28.5
+     ],
+     "pie": "La portada"
+    },
+    {
+     "img": "documentos/oran-1732-2.jpg",
+     "marca": [
+      26,
+      18,
+      68,
+      5.6
+     ],
+     "pie": "El conde de Montemar da las órdenes"
+    }
+   ]
+  },
+  {
+   "id": "bitonto-1734",
+   "anio": 1734,
+   "fecha": "25 de mayo de 1734",
+   "titulo": "La batalla de Bitonto",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "jose-carrillo"
+   ],
+   "fuente": [
+    "montemar"
+   ],
+   "que": "La noticia de la victoria, impresa en italiano. La fecha es de cinco días después, en Nápoles. Cuenta la batalla con lo que mandó decir el propio conde de Montemar, {{jose-carrillo|José Carrillo de Albornoz}}. También están un plano de la batalla hecho en alemán y su retrato.",
+   "procede": "«Relazione della compita vittoria», 1734, en Internet Archive. Plano de la Biblioteca Nacional de Francia y retrato del Museo del Prado, en Wikimedia Commons. Todo libre de derechos",
+   "paginas": [
+    {
+     "img": "documentos/bitonto-1734.jpg",
+     "marca": [
+      10.3,
+      26.2,
+      78,
+      17
+     ],
+     "pie": "Nápoles, 30 de mayo de 1734. Nombra al conde de Montemar y la ciudad de Bitonto"
+    },
+    {
+     "img": "documentos/bitonto-plano-1734.jpg",
+     "marca": [
+      16,
+      12,
+      78,
+      31.5
+     ],
+     "pie": "Plano de la batalla. En azul, el ejército español. En amarillo, el austriaco"
+    },
+    {
+     "img": "documentos/montemar-retrato.jpg",
+     "pie": "José Carrillo de Albornoz, primer duque de Montemar. Lo pintó Joaquina Serrano hacia 1879, mucho después de su muerte"
+    }
+   ]
+  },
+  {
+   "id": "palermo-1713",
+   "anio": 1713,
+   "fecha": "10 y 11 de octubre de 1713",
+   "titulo": "El virrey recibe al nuevo rey de Sicilia",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "carlos-felipe-spinola"
+   ],
+   "fuente": [
+    "palermo"
+   ],
+   "que": "{{carlos-felipe-spinola|Carlos Felipe Spínola}}, marqués de los Balbases, subió al barco de Víctor Amadeo de Saboya para saludarlo. Al día siguiente el nuevo rey entró en Palermo en un coche del virrey. Spínola lo esperaba en el Palacio Real.",
+   "procede": "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, Palermo, 1899, páginas 10 y 12. Universidad de Illinois, en Internet Archive, libre de derechos",
+   "paginas": [
+    {
+     "img": "documentos/palermo-1713-1.jpg",
+     "marca": [
+      12.5,
+      22.2,
+      84,
+      13.2
+     ],
+     "pie": "El 10 de octubre, el virrey sube al barco del nuevo rey. En italiano"
+    },
+    {
+     "img": "documentos/palermo-1713-2.jpg",
+     "marca": [
+      13.5,
+      37,
+      84,
+      10.3
+     ],
+     "pie": "El antiguo virrey lo espera en el Palacio Real"
+    }
+   ]
   }
  ],
  "consultado": {
@@ -16109,6 +16277,40 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Quevedo y el Gran Duque de Osuna",
+    "autor": "Francisco de Quevedo y Cesáreo Fernández Duro",
+    "dio": "El soneto a {{pedro-tellez-iii|Pedro Téllez-Girón}}, muerto en la prisión, y lo que dijeron él y Quevedo de la conjura de Venecia.",
+    "claves": [
+     "osuna"
+    ],
+    "doc": [
+     "osuna-quevedo"
+    ]
+   },
+   {
+    "titulo": "Relaciones de Orán y de Bitonto",
+    "autor": "Papeles impresos en 1732 y 1734",
+    "dio": "Cómo {{jose-carrillo|José Carrillo de Albornoz}} tomó Orán y ganó la batalla de Bitonto.",
+    "claves": [
+     "montemar"
+    ],
+    "doc": [
+     "oran-1732",
+     "bitonto-1734"
+    ]
+   },
+   {
+    "titulo": "La llegada de Víctor Amadeo a Palermo",
+    "autor": "Antonino Mango di Casalgerardo, 1899",
+    "dio": "Cómo {{carlos-felipe-spinola|Carlos Felipe Spínola}}, el último virrey, recibió al nuevo rey de Sicilia en 1713.",
+    "claves": [
+     "palermo"
+    ],
+    "doc": [
+     "palermo-1713"
+    ]
+   },
+   {
     "titulo": "Historia de Arjonilla y Crónica de Arjonilla",
     "dio": "La línea de los Coello de Portugal y la muerte de {{alonso-coello-contreras|Alonso}}. Es historia local, sin partidas.",
     "claves": [
@@ -16173,7 +16375,10 @@ window.FAMILIA = {
   "luque": "archivo de los condes de Luque, en el Archivo Histórico de la Nobleza",
   "consejos": "expedientes de títulos, de órdenes militares y del Real Seminario de Nobles, en el Archivo Histórico Nacional",
   "rahmas": "vidas de los Contreras, los Herrasti, los Lasso, los Luque, los Moncada, los duques de Segorbe, los reyes y el primer marqués del Salar en la Real Academia de la Historia",
-  "ndb": "Deutsche Biographie, la biografía nacional alemana"
+  "ndb": "Deutsche Biographie, la biografía nacional alemana",
+  "osuna": "soneto de Quevedo al duque de Osuna y «El gran duque de Osuna y su marina», de Cesáreo Fernández Duro, 1885",
+  "montemar": "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
+  "palermo": "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899"
  },
  "nobleza": {
   "r1": [
@@ -17095,16 +17300,26 @@ window.FAMILIA = {
    {
     "titulo": "Quevedo, consejero de la casa",
     "rama": "r3",
+    "doc": [
+     "osuna-quevedo"
+    ],
     "texto": "{{pedro-tellez-iii|Pedro Téllez-Girón}}, el Gran Duque de Osuna, fue virrey de Sicilia y de Nápoles. Su consejero y hombre de confianza era el escritor Francisco de Quevedo. En Venecia lo acusaron de preparar una conjura contra la ciudad. Murió preso."
    },
    {
     "titulo": "Orán y Bitonto",
     "rama": "r3",
+    "doc": [
+     "oran-1732",
+     "bitonto-1734"
+    ],
     "texto": "{{jose-carrillo|José Carrillo de Albornoz}} dirigió el ejército que tomó Orán en 1732. Dos años después ganó la batalla de Bitonto, en Italia. Gracias a ella, el futuro Carlos III fue rey de Nápoles."
    },
    {
     "titulo": "El último virrey de Sicilia",
     "rama": "r3",
+    "doc": [
+     "palermo-1713"
+    ],
     "texto": "{{carlos-felipe-spinola|Carlos Felipe Spínola}} fue el último virrey de Sicilia de la época española. En 1713 le tocó entregar la isla al duque de Saboya, después de la guerra de Sucesión."
    }
   ],
