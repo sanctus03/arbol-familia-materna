@@ -12874,7 +12874,8 @@ window.FAMILIA = {
     "fecha": "1452-03-10"
    },
    "def": {
-    "fecha": "1516-01-25"
+    "fecha": "1516-01-23",
+    "fuente": "abarca"
    },
    "oficio": {
     "texto": "Rey de Aragón y de Castilla"
@@ -15957,6 +15958,96 @@ window.FAMILIA = {
      "pie": "El antiguo virrey lo espera en el Palacio Real"
     }
    ]
+  },
+  {
+   "id": "avemaria-granada",
+   "anio": 1490,
+   "fecha": "1490 y 1680",
+   "titulo": "El avemaría de Granada y el título de los Pulgar",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "juan-fernando-pulgar"
+   ],
+   "fuente": [
+    "pulgar"
+   ],
+   "que": "Un texto de 1591 cuenta que Hernán Pérez del Pulgar fue a Granada con quince hombres a caballo y dejó el avemaría en la mezquita, clavado con un puñal. En 1680, el rey dio un título a {{juan-fernando-pulgar|Juan Fernando}}. El libro lo llama «descendiente de Pulgar el de las hazañas», pero no da las generaciones que hay entre los dos.",
+   "procede": "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, Madrid, 1834, páginas 254 y 273. Copia papeles de Simancas y de la casa del Salar. Internet Archive, libre de derechos",
+   "paginas": [
+    {
+     "img": "documentos/pulgar-avemaria.jpg",
+     "marca": [
+      4.5,
+      28.7,
+      74,
+      19.2
+     ],
+     "pie": "La entrada en Granada, contada en 1591 por fray Juan Benito Guardiola"
+    },
+    {
+     "img": "documentos/pulgar-titulo-1680.jpg",
+     "marca": [
+      23.5,
+      63.3,
+      73.8,
+      20
+     ],
+     "pie": "El título que recibió Juan Fernando en 1680"
+    }
+   ]
+  },
+  {
+   "id": "arzobispo-alonso",
+   "anio": 1516,
+   "fecha": "Libro de 1684",
+   "titulo": "El hijo arzobispo de Fernando el Católico",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "fernando-catolico",
+    "aldonza-ivorra",
+    "alonso-aragon",
+    "ana-gurrea",
+    "ana-aragon-gurrea"
+   ],
+   "fuente": [
+    "abarca"
+   ],
+   "que": "{{fernando-catolico|Fernando el Católico}} tuvo a {{alonso-aragon|Alonso}} con {{aldonza-ivorra|Aldonza}}, fuera del matrimonio. Antes de ordenarse, Alonso tuvo tres hijos con {{ana-gurrea|Ana de Gurrea}}. Una fue {{ana-aragon-gurrea|Ana}}, duquesa de Medina Sidonia. Otra, Juana, fue la madre de san Francisco de Borja.",
+   "procede": "«Segunda parte de los Anales históricos de los reyes de Aragón», de Pedro Abarca, Salamanca, 1684, capítulo 14, página 417 y la anterior. Internet Archive, libre de derechos",
+   "paginas": [
+    {
+     "img": "documentos/arzobispo-abarca-1.jpg",
+     "marca": [
+      [
+       13,
+       80.3,
+       38.7,
+       4.6
+      ],
+      [
+       53,
+       86.2,
+       39,
+       9.8
+      ]
+     ],
+     "pie": "El rey encarga a su nieto que cuide de su hijo. A la derecha, quién era la madre"
+    },
+    {
+     "img": "documentos/arzobispo-abarca-2.jpg",
+     "marca": [
+      7.3,
+      5,
+      39,
+      16.5
+     ],
+     "pie": "Los hijos del arzobispo con Ana de Gurrea"
+    }
+   ]
   }
  ],
  "consultado": {
@@ -16311,6 +16402,28 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Hernán Pérez del Pulgar, el de las Hazañas",
+    "autor": "Francisco Martínez de la Rosa, 1834",
+    "dio": "La entrada en Granada y el título que el rey dio a {{juan-fernando-pulgar|Juan Fernando}} en 1680.",
+    "claves": [
+     "pulgar"
+    ],
+    "doc": [
+     "avemaria-granada"
+    ]
+   },
+   {
+    "titulo": "Anales históricos de los reyes de Aragón",
+    "autor": "Pedro Abarca, 1684",
+    "dio": "Los hijos de {{alonso-aragon|Alonso de Aragón}} con {{ana-gurrea|Ana de Gurrea}} y el día en que murió {{fernando-catolico|Fernando el Católico}}.",
+    "claves": [
+     "abarca"
+    ],
+    "doc": [
+     "arzobispo-alonso"
+    ]
+   },
+   {
     "titulo": "Historia de Arjonilla y Crónica de Arjonilla",
     "dio": "La línea de los Coello de Portugal y la muerte de {{alonso-coello-contreras|Alonso}}. Es historia local, sin partidas.",
     "claves": [
@@ -16378,7 +16491,9 @@ window.FAMILIA = {
   "ndb": "Deutsche Biographie, la biografía nacional alemana",
   "osuna": "soneto de Quevedo al duque de Osuna y «El gran duque de Osuna y su marina», de Cesáreo Fernández Duro, 1885",
   "montemar": "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
-  "palermo": "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899"
+  "palermo": "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899",
+  "pulgar": "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
+  "abarca": "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684"
  },
  "nobleza": {
   "r1": [
@@ -17293,6 +17408,9 @@ window.FAMILIA = {
    {
     "titulo": "El hijo arzobispo de Fernando el Católico",
     "rama": "r3",
+    "doc": [
+     "arzobispo-alonso"
+    ],
     "texto": "{{fernando-catolico|Fernando el Católico}} tuvo un hijo fuera del matrimonio, {{alonso-aragon|Alonso}}, que llegó a arzobispo de Zaragoza. Alonso también tuvo hijos. Dos bisnietas del rey, {{leonor-guzman|Leonor Ana}} y {{ana-guzman-aragon|Ana}}, son antepasadas nuestras."
    }
   ],
@@ -17335,6 +17453,9 @@ window.FAMILIA = {
    {
     "titulo": "El avemaría de Granada",
     "rama": "r1",
+    "doc": [
+     "avemaria-granada"
+    ],
     "texto": "Una noche de 1490, Hernán Pérez del Pulgar entró con unos pocos hombres en la Granada mora y dejó un avemaría en la mezquita mayor. Lo llamaron el de las Hazañas. La Academia de la Historia dice que de él venían los marqueses del Salar. El primero fue {{juan-fernando-pulgar|Juan Fernando}}. Es probable que descendamos de él, pero nos faltan generaciones por comprobar."
    },
    {
