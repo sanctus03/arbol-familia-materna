@@ -2149,6 +2149,28 @@ window.FAMILIA = {
    }
   },
   {
+   "id": "luis-gonzaga-coello",
+   "nombre": "Luis Gonzaga",
+   "ap1": "Coello de Portugal",
+   "ap2": "Casaus",
+   "sexo": "h",
+   "padre": "borja-coello-de-portugal-silva",
+   "madre": "isabel-casaus",
+   "vida": "sin confirmar",
+   "parentesco": "Hijo de Borja"
+  },
+  {
+   "id": "mencia-coello",
+   "nombre": "Mencía",
+   "ap1": "Coello de Portugal",
+   "ap2": "Casaus",
+   "sexo": "m",
+   "padre": "borja-coello-de-portugal-silva",
+   "madre": "isabel-casaus",
+   "vida": "sin confirmar",
+   "parentesco": "Hija de Borja"
+  },
+  {
    "id": "jose-velez",
    "nombre": "José",
    "ap1": "Vélez",
