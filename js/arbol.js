@@ -44,7 +44,7 @@ function clasico(cont, anima) {
   for (let g = 1; g <= G; g++) {
     const f = parejas(g).filter(n => !repe(n)).map(n => ({ n, w: hw(g), hijo: n / 2 }));
     filas[g] = f;
-    if (g > 1) [0, 1].forEach(l => { const k = f.filter(c => (c.n >> (g - 1)) - 2 === l).length; if (k) lados[l] = Math.max(lados[l], k * hw(g) * 2 + (k - 1) * GAP + (g > 5 ? 64 : M)); });
+    if (g > 1) [0, 1].forEach(l => { const k = f.filter(c => Math.floor(c.n / 2 ** (g - 1)) - 2 === l).length; if (k) lados[l] = Math.max(lados[l], k * hw(g) * 2 + (k - 1) * GAP + (g > 5 ? 64 : M)); });
   }
   // Cada lado ocupa lo suyo; si sobra sitio, se reparte para llenar la pantalla
   const mayor = Math.max(...lados), [HL, HR] = lados.map(h => mayor <= B ? B : h === mayor ? h : Math.max(h, 2 * B - mayor));
@@ -52,7 +52,7 @@ function clasico(cont, anima) {
   for (let g = 1; g <= G; g++) {
     if (g === 1) { filas[1].forEach(c => c.x = 0); }
     else [0, 1].forEach(l => {
-      const f = filas[g].filter(c => (c.n >> (g - 1)) - 2 === l), m = g > 5 ? 64 : M, lo = l ? m : -HL, hi = l ? HR : -m, q = 2 ** (g - 2);
+      const f = filas[g].filter(c => Math.floor(c.n / 2 ** (g - 1)) - 2 === l), m = g > 5 ? 64 : M, lo = l ? m : -HL, hi = l ? HR : -m, q = 2 ** (g - 2);
       f.forEach(c => { const ideal = (l ? 0 : -HL) + ((c.n - 2 ** g) / 2 - l * q + .5) * ((l ? HR : HL) / q); c.x = g > PLEGADO ? X[c.hijo] : g > 3 ? (ideal + X[c.hijo]) / 2 : ideal; });
       f.forEach((c, i) => c.x = Math.max(c.x, i ? f[i - 1].x + 2 * c.w + GAP : lo + c.w));
       for (let i = f.length - 1; i >= 0; i--) f[i].x = Math.min(f[i].x, i < f.length - 1 ? f[i + 1].x - 2 * f[i].w - GAP : hi - f[i].w);
@@ -86,11 +86,11 @@ function clasico(cont, anima) {
         }
       });
       sellos += `<g class="${clases([...new Set([...ramasN(c.n), ...ramasN(c.n + 1)])])}">${sello(c.x, b, A[c.n], A[c.n + 1], g)}</g>`;
-      const rs = g === 1 ? ["r1", "r2", "r3", "r4"] : g === 2 ? ramasN(c.hijo) : [ramaN(c.hijo)], pr = [A[c.n], A[c.n + 1]].some(p => p && p.enlace === "probable");
+      const rs = g === 1 ? ["r1", "r2", "r3", "r4"] : g === 2 ? ramasN(c.hijo) : [ramaN(c.hijo)], pr = [A[c.n], A[c.n + 1]].some(p => p && p.enlace === "probable"), pl = pr || dudoso(A[c.hijo]);
       if (g === 1) nos.forEach((p, i) => hilos += curva(c.x, b, nx(i), Y[0], rs, pr));
       else {
-        hilos += curva(c.x, b, X[c.hijo], Y[g - 1], rs, pr, enMedio);
-        for (const n of parejas(g)) if (X[n / 2] && repe(n) === c.n) hilos += Math.abs(X[n / 2] - c.x) > 600 ? larga(c.x, b, X[n / 2], Y[g - 1], ramaN(n / 2), pr) : curva(c.x, b, X[n / 2], Y[g - 1], [ramaN(n / 2)], pr, enMedio);
+        hilos += curva(c.x, b, X[c.hijo], Y[g - 1], rs, pl, enMedio);
+        for (const n of parejas(g)) if (X[n / 2] && repe(n) === c.n) { const pn = pr || dudoso(A[n / 2]); hilos += Math.abs(X[n / 2] - c.x) > 600 ? larga(c.x, b, X[n / 2], Y[g - 1], ramaN(n / 2), pn) : curva(c.x, b, X[n / 2], Y[g - 1], [ramaN(n / 2)], pn, enMedio); }
       }
     });
   }

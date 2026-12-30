@@ -21,16 +21,18 @@ const gen = n => Math.floor(Math.log2(n));
 // Solo los números que tienen a alguien: con veinte generaciones hay millones de huecos vacíos
 const FILA = []; Object.keys(A).forEach(n => (FILA[gen(+n)] ??= []).push(+n));
 const parejas = g => [...new Set((FILA[g] || []).map(n => n - n % 2))];
-const ramaN = n => n < 2 ? null : n === 2 ? "r1" : n === 3 ? "r3" : "r" + ((n >> (gen(n) - 2)) - 3);
+const ramaN = n => n < 2 ? null : n === 2 ? "r1" : n === 3 ? "r3" : "r" + (Math.floor(n / 2 ** (gen(n) - 2)) - 3);
 const ramasN = n => n < 2 ? ["r1", "r2", "r3", "r4"] : n === 2 ? ["r1", "r2"] : n === 3 ? ["r3", "r4"] : [ramaN(n)];
 const hijosDe = p => F.personas.filter(x => x.padre === p.id || x.madre === p.id);
 const hermanos = p => p.padre || p.madre ? F.personas.filter(x => x !== p && ((p.padre && x.padre === p.padre) || (p.madre && x.madre === p.madre))) : [];
-const deQuien = p => p.n ? p : hermanos(p).find(h => h.n);
+// Un hijo con los padres probables lleva su línea discontinua, aunque sus hermanos la tengan firme
+const dudoso = p => !!(p && p.estados && p.estados.padres && !p.estados.padres[0].startsWith("confirmado"));
+const deQuien = p => { if (p.n) return p; const s = hermanos(p).filter(h => h.n); return s.find(h => !dudoso(h)) || s[0]; };
 const rama = p => { const a = deQuien(p); return a && a.n > 1 ? ramaN(a.n) : p.rama || null; };
 const color = r => r ? `var(--${r})` : "var(--tinta)";
 const ANTE = [["", ""], ["Padre", "Madre"], ["Abuelo", "Abuela"], ["Bisabuelo", "Bisabuela"], ["Tatarabuelo", "Tatarabuela"], ["Trastatarabuelo", "Trastatarabuela"]];
 const FILAS = [F.web ? F.web.centro : "Nosotros", "Padres", "Abuelos", "Bisabuelos", "Tatarabuelos", "Trastatarabuelos"];
-const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós", 23: "Veintitrés", 24: "Veinticuatro", 25: "Veinticinco", 26: "Veintiséis", 27: "Veintisiete", 28: "Veintiocho", 29: "Veintinueve", 30: "Treinta" };
+const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós", 23: "Veintitrés", 24: "Veinticuatro", 25: "Veinticinco", 26: "Veintiséis", 27: "Veintisiete", 28: "Veintiocho", 29: "Veintinueve", 30: "Treinta", 31: "Treinta y una" };
 const nomFila = g => FILAS[g] || `${NUM[g] || g} generaciones atrás`;
 function parentesco(p) {
   const m = p.sexo === "m" ? 1 : 0;
@@ -42,6 +44,7 @@ function parentesco(p) {
   if (!h) return p.parentesco || "Pariente";
   const g = gen(h.n);
   if (!g) return F.web ? parentesco({ ...p, n: 1 }) : m ? "Hermana" : "Hermano";
+  if (g > 5) return `${m ? "Hermana" : "Hermano"} de ${h.nombre}, ${h.sexo === "m" ? "antepasada" : "antepasado"} de hace ${nomFila(g).toLowerCase().replace(" atrás", "")}${lado(h.n)}`;
   const quien = `, ${m ? "hermana" : "hermano"} ${g === 1 ? (F.web ? "de " + h.nombre : h.n === 2 ? "de mi padre" : "de mi madre") : (h.sexo === "m" ? "de la " : "del ") + ANTE[g][h.sexo === "m" ? 1 : 0].toLowerCase() + lado(h.n).replace(/^ (pa|ma)tern./, h.n < 6 ? (h.sexo === "m" ? " paterna" : " paterno") : (h.sexo === "m" ? " materna" : " materno"))}`;
   return (m ? "Tía" : "Tío") + (g === 1 ? "" : m ? " " + ANTE[g][1].toLowerCase() : " " + ANTE[g][0].toLowerCase()) + quien;
 }

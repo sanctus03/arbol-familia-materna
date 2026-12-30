@@ -7,7 +7,7 @@ function portada() {
   const yo = P[F.yo], viejo = nacidos().find(p => !p.base || p.base[0] !== "sin confirmar");
   const grupos = {}; F.personas.filter(p => !p.n || p.sinColocar).forEach(p => { const h = deQuien(p); if (h && h.n === 1) return; const k = h ? h.id : /^Prim[oa],|^Hij[oa] de/.test(p.parentesco) ? "primos" : "zz"; (grupos[k] ||= []).push(p); });
   const orden = Object.keys(grupos).sort((a, b) => ((P[a] || {}).n || 999) - ((P[b] || {}).n || 999));
-  const tit = k => k === "primos" ? F.web ? F.web.hijos : "Primos" : k === "zz" ? "Otras parejas" : P[k].n < 4 ? F.web ? `Hermanos de <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>` : `Hermanos de ${P[k].n === 2 ? "mi padre" : "mi madre"}` : `Hermanos ${P[k].sexo === "m" ? "de la" : "del"} ${ANTE[gen(P[k].n)][P[k].sexo === "m" ? 1 : 0].toLowerCase()} <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>`;
+  const tit = k => k === "primos" ? F.web ? F.web.hijos : "Primos" : k === "zz" ? "Otras parejas" : P[k].n < 4 ? F.web ? `Hermanos de <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>` : `Hermanos de ${P[k].n === 2 ? "mi padre" : "mi madre"}` : `Hermanos ${P[k].sexo === "m" ? "de la" : "del"} ${(ANTE[gen(P[k].n)] || ["Antepasado", "Antepasada"])[P[k].sexo === "m" ? 1 : 0].toLowerCase()} <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>`;
   $("#arbol").innerHTML = `<div class="portada"><div class="dentro">
     <h1>Familia<br><span class="vivo">${esc(yo.ap1)}<br>${esc(yo.ap2)}</span></h1>
     <p>Somos ${F.personas.filter(p => !p.sinColocar).length} personas repartidas en ${F.lugares.length} lugares. Lo más antiguo que sabemos es de ${viejo.nac.aprox ? "hacia " : ""}${anio(viejo.nac)}${viejo.enlace === "probable" ? ", probablemente" : ""}.</p>

@@ -9463,7 +9463,16 @@ window.FAMILIA = {
    "ap2": "Rojas",
    "apellidos": "Sandoval y Rojas",
    "pareja": "ines-vivero",
-   "notaVida": "No tenemos sus fechas."
+   "padre": "bernardo-sandoval",
+   "madre": "francisca-enriquez-luna",
+   "notaVida": "No tenemos sus fechas.",
+   "estados": {
+    "padres": [
+     "probable",
+     "basemed"
+    ]
+   },
+   "historia": "La Fundación Medinaceli da a {{bernardo-sandoval|Bernardo de Sandoval}} un hijo Diego, casado con una Inés de Vivero. Todo apunta a que es él, pero falta un papel que lo diga."
   },
   {
    "id": "ines-vivero",
@@ -12839,7 +12848,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Arzobispo de Zaragoza"
    },
-   "historia": "Nació en Cervera y murió en Lécera, en Zaragoza. Era hijo de {{fernando-catolico|Fernando el Católico}}, que lo tuvo fuera del matrimonio."
+   "historia": "Nació en Cervera y murió en Lécera, en Zaragoza. Era hijo de {{fernando-catolico|Fernando el Católico}}, que lo tuvo fuera del matrimonio. Bajamos de dos hijas suyas: {{ana-aragon-gurrea|Ana}} y {{juana-aragon-gandia|Juana}}."
   },
   {
    "id": "ana-gurrea",
@@ -13524,6 +13533,8 @@ window.FAMILIA = {
    "ap2": "Borja",
    "apellidos": "Gómez de Sandoval y Borja",
    "pareja": "catalina-cerda-lerma",
+   "padre": "francisco-sandoval-iv",
+   "madre": "isabel-borja",
    "nac": {
     "fecha": "1553"
    },
@@ -13540,10 +13551,6 @@ window.FAMILIA = {
    "historia": "Fue el hombre de confianza de Felipe III y el que más mandaba en su reinado. En 1618 lo hicieron cardenal. Nació y murió en Tordesillas, en Valladolid. Wikipedia dice que murió en la ciudad de Valladolid.",
    "estados": {
     "hombre de confianza de Felipe III y cardenal": [
-     "probable",
-     "wikipedia"
-    ],
-    "segundo apellido": [
      "probable",
      "wikipedia"
     ]
@@ -14165,6 +14172,343 @@ window.FAMILIA = {
    "def": {
     "fecha": "1546"
    }
+  },
+  {
+   "id": "francisco-sandoval-iv",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Sandoval",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Rojas",
+   "apellidos": "Sandoval y Rojas",
+   "pareja": "isabel-borja",
+   "padre": "luis-sandoval",
+   "madre": "catalina-zuniga",
+   "def": {
+    "fecha": "1574"
+   },
+   "oficio": {
+    "texto": "Cuarto conde de Lerma"
+   },
+   "historia": "Era el padre del {{francisco-lerma|duque de Lerma}}."
+  },
+  {
+   "id": "isabel-borja",
+   "nombre": "Isabel",
+   "sexo": "m",
+   "ap1": "Borja",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Castro",
+   "apellidos": "Borja y Castro",
+   "pareja": "francisco-sandoval-iv",
+   "padre": "francisco-borja",
+   "madre": "leonor-castro",
+   "nac": {
+    "fecha": "1532"
+   },
+   "def": {
+    "fecha": "1558"
+   },
+   "historia": "Era hija de {{francisco-borja|san Francisco de Borja}} y madre del {{francisco-lerma|duque de Lerma}}. Nació y murió en Medina del Campo, en Valladolid."
+  },
+  {
+   "id": "luis-sandoval",
+   "nombre": "Luis",
+   "sexo": "h",
+   "ap1": "Sandoval",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Rojas",
+   "apellidos": "Sandoval y Rojas",
+   "pareja": "catalina-zuniga",
+   "padre": "bernardo-sandoval",
+   "madre": "francisca-enriquez-luna",
+   "def": {
+    "fecha": "1570",
+    "lugar": "cordoba"
+   },
+   "oficio": {
+    "texto": "Tercer conde de Lerma"
+   },
+   "historia": "Era el abuelo del {{francisco-lerma|duque de Lerma}} y medio hermano del arzobispo {{cristobal-rojas|Cristóbal de Rojas}}."
+  },
+  {
+   "id": "catalina-zuniga",
+   "nombre": "Catalina",
+   "sexo": "m",
+   "ap1": "Zúñiga",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Enríquez",
+   "apellidos": "Zúñiga y Enríquez",
+   "pareja": "luis-sandoval",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "bernardo-sandoval",
+   "nombre": "Bernardo",
+   "sexo": "h",
+   "ap1": "Sandoval",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Rojas",
+   "apellidos": "Sandoval y Rojas",
+   "pareja": "francisca-enriquez-luna",
+   "def": {
+    "fecha": "1536"
+   },
+   "oficio": {
+    "texto": "Marqués de Denia y segundo conde de Lerma"
+   },
+   "estados": {
+    "marqués de Denia": [
+     "confirmado por documento",
+     "rahmas"
+    ]
+   },
+   "historia": "Dos hijos suyos están en el árbol: {{luis-sandoval|Luis}} y, probablemente, {{diego-sandoval|Diego}}. Fuera del matrimonio tuvo a {{cristobal-rojas|Cristóbal}}, que fue arzobispo de Sevilla."
+  },
+  {
+   "id": "francisca-enriquez-luna",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Enríquez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Luna",
+   "apellidos": "Enríquez y Luna",
+   "pareja": "bernardo-sandoval",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "cristobal-rojas",
+   "nombre": "Cristóbal",
+   "sexo": "h",
+   "ap1": "Rojas",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "rahmas"
+   ],
+   "ap2": "Sandoval",
+   "apellidos": "Rojas y Sandoval",
+   "padre": "bernardo-sandoval",
+   "nac": {
+    "fecha": "1502-07-26",
+    "lugar": "fuenterrabia"
+   },
+   "def": {
+    "fecha": "1580-09-22"
+   },
+   "oficio": {
+    "texto": "Obispo de Oviedo, Badajoz y Córdoba. Arzobispo de Sevilla"
+   },
+   "historia": "No bajamos de él, sino de su medio hermano {{luis-sandoval|Luis}}. Su padre lo tuvo fuera del matrimonio con Dominga de Alcega. Vivió con ella hasta los seis años y luego su padre se lo llevó a Lerma. Fue capellán de Carlos V y estuvo en el Concilio de Trento. Murió en Cigales, en Valladolid. Otra lista de obispos dice que nació en junio, no en julio."
+  },
+  {
+   "id": "francisco-borja",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Borja",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Aragón",
+   "apellidos": "Borja y Aragón",
+   "pareja": "leonor-castro",
+   "padre": "juan-borja-iii",
+   "madre": "juana-aragon-gandia",
+   "nac": {
+    "fecha": "1510-10-28"
+   },
+   "def": {
+    "fecha": "1572-09-30",
+    "lugar": "roma"
+   },
+   "boda": {
+    "fecha": "1529"
+   },
+   "oficio": {
+    "texto": "Cuarto duque de Gandía"
+   },
+   "historia": "Es san Francisco de Borja. Nació en Gandía, en Valencia. Era bisnieto del papa {{rodrigo-borja|Alejandro VI}} y también de {{fernando-catolico|Fernando el Católico}}."
+  },
+  {
+   "id": "leonor-castro",
+   "nombre": "Leonor",
+   "sexo": "m",
+   "ap1": "Castro",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Melo",
+   "apellidos": "Castro y Melo",
+   "pareja": "francisco-borja",
+   "nac": {
+    "fecha": "1512"
+   },
+   "def": {
+    "fecha": "1547"
+   },
+   "historia": "Nació en Torrão, en Portugal."
+  },
+  {
+   "id": "juan-borja-iii",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Borja",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Enríquez",
+   "apellidos": "Borja y Enríquez",
+   "pareja": "juana-aragon-gandia",
+   "padre": "juan-borja-ii",
+   "madre": "maria-enriquez-luna",
+   "def": {
+    "fecha": "1543"
+   },
+   "boda": {
+    "fecha": "1509-01-31"
+   },
+   "oficio": {
+    "texto": "Tercer duque de Gandía"
+   },
+   "historia": "Se casó en Valladolid con {{juana-aragon-gandia|Juana}}, nieta de {{fernando-catolico|Fernando el Católico}}."
+  },
+  {
+   "id": "juana-aragon-gandia",
+   "nombre": "Juana",
+   "sexo": "m",
+   "ap1": "Aragón",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Gurrea",
+   "apellidos": "Aragón y Gurrea",
+   "pareja": "juan-borja-iii",
+   "padre": "alonso-aragon",
+   "madre": "ana-gurrea",
+   "nac": {
+    "fecha": "1494",
+    "aprox": true
+   },
+   "def": {
+    "fecha": "1521"
+   },
+   "historia": "Nació en Zaragoza y murió en Gandía. Era nieta de {{fernando-catolico|Fernando el Católico}} y hermana de {{ana-aragon-gurrea|Ana}}, la duquesa de Medina Sidonia."
+  },
+  {
+   "id": "juan-borja-ii",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Borja",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Cattanei",
+   "apellidos": "Borja y Cattanei",
+   "pareja": "maria-enriquez-luna",
+   "padre": "rodrigo-borja",
+   "madre": "vannozza-cattanei",
+   "def": {
+    "fecha": "1497"
+   },
+   "boda": {
+    "fecha": "1488"
+   },
+   "oficio": {
+    "texto": "Segundo duque de Gandía"
+   },
+   "historia": "Era hijo del papa {{rodrigo-borja|Alejandro VI}} y hermano de César y de Lucrecia Borgia."
+  },
+  {
+   "id": "maria-enriquez-luna",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Enríquez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "ap2": "Luna",
+   "apellidos": "Enríquez y Luna",
+   "pareja": "juan-borja-ii",
+   "nac": {
+    "fecha": "1474",
+    "aprox": true
+   },
+   "def": {
+    "fecha": "1539"
+   },
+   "historia": "Antes se había casado con Pedro Luis, el primer duque de Gandía, que era hermano de {{juan-borja-ii|Juan}} por parte de padre."
+  },
+  {
+   "id": "rodrigo-borja",
+   "nombre": "Rodrigo",
+   "sexo": "h",
+   "ap1": "Borja",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "pareja": "vannozza-cattanei",
+   "nac": {
+    "fecha": "1431"
+   },
+   "def": {
+    "fecha": "1503"
+   },
+   "oficio": {
+    "texto": "Papa Alejandro VI"
+   },
+   "historia": "Tuvo a {{juan-borja-ii|Juan}} con {{vannozza-cattanei|Vannozza}}, sin estar casados. También eran hijos suyos César y Lucrecia Borgia."
+  },
+  {
+   "id": "vannozza-cattanei",
+   "nombre": "Vannozza",
+   "sexo": "m",
+   "ap1": "Cattanei",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "basemed"
+   ],
+   "pareja": "rodrigo-borja",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "No estuvo casada con {{rodrigo-borja|Rodrigo}}."
   },
   {
    "id": "francesco-gonzaga",
@@ -16011,12 +16355,14 @@ window.FAMILIA = {
     "aldonza-ivorra",
     "alonso-aragon",
     "ana-gurrea",
-    "ana-aragon-gurrea"
+    "ana-aragon-gurrea",
+    "juana-aragon-gandia",
+    "francisco-borja"
    ],
    "fuente": [
     "abarca"
    ],
-   "que": "{{fernando-catolico|Fernando el Católico}} tuvo a {{alonso-aragon|Alonso}} con {{aldonza-ivorra|Aldonza}}, fuera del matrimonio. Antes de ordenarse, Alonso tuvo tres hijos con {{ana-gurrea|Ana de Gurrea}}. Una fue {{ana-aragon-gurrea|Ana}}, duquesa de Medina Sidonia. Otra, Juana, fue la madre de san Francisco de Borja.",
+   "que": "{{fernando-catolico|Fernando el Católico}} tuvo a {{alonso-aragon|Alonso}} con {{aldonza-ivorra|Aldonza}}, fuera del matrimonio. Antes de ordenarse, Alonso tuvo tres hijos con {{ana-gurrea|Ana de Gurrea}}. Una fue {{ana-aragon-gurrea|Ana}}, duquesa de Medina Sidonia. Otra, {{juana-aragon-gandia|Juana}}, fue la madre de {{francisco-borja|san Francisco de Borja}}.",
    "procede": "«Segunda parte de los Anales históricos de los reyes de Aragón», de Pedro Abarca, Salamanca, 1684, capítulo 14, página 417 y la anterior. Internet Archive, libre de derechos",
    "paginas": [
     {
@@ -16281,7 +16627,7 @@ window.FAMILIA = {
    {
     "titulo": "Base genealógica de los Medinaceli",
     "autor": "Fundación Casa Ducal de Medinaceli",
-    "dio": "Los padres, las fechas y el lugar de entierro de los Medinaceli, los Santisteban, los Moncada y los Spínola. Confirma lo que antes solo daba Wikipedia. También sube desde {{catalina-aragon|Catalina de Aragón}} hasta los reyes de Castilla, de Aragón y de Portugal. Da también los padres de {{hernan-cortes|Hernán Cortés}} y la línea hasta {{fernando-catolico|Fernando el Católico}} y {{alvaro-bazan|Álvaro de Bazán}}.",
+    "dio": "Los padres, las fechas y el lugar de entierro de los Medinaceli, los Santisteban, los Moncada y los Spínola. Confirma lo que antes solo daba Wikipedia. También sube desde {{catalina-aragon|Catalina de Aragón}} hasta los reyes de Castilla, de Aragón y de Portugal. Da también los padres de {{hernan-cortes|Hernán Cortés}} y la línea hasta {{fernando-catolico|Fernando el Católico}} y {{alvaro-bazan|Álvaro de Bazán}}. Y los Sandoval y los Borja, hasta el papa {{rodrigo-borja|Alejandro VI}}.",
     "claves": [
      "basemed"
     ],
@@ -16347,7 +16693,7 @@ window.FAMILIA = {
    },
    {
     "titulo": "Más vidas de la Real Academia de la Historia",
-    "dio": "La condesa de Corbul, el vizconde de Begíjar, {{miguel-lasso|Miguel Lasso de la Vega}}, el general Pérez de Herrasti, {{guillen-moncada|Guillén de Moncada}} {{rodrigo-venegas|Rodrigo Venegas}}, los duques de Segorbe, los reyes y {{juan-fernando-pulgar|Juan Fernando}}, primer marqués del Salar.",
+    "dio": "La condesa de Corbul, el vizconde de Begíjar, {{miguel-lasso|Miguel Lasso de la Vega}}, el general Pérez de Herrasti, {{guillen-moncada|Guillén de Moncada}} {{rodrigo-venegas|Rodrigo Venegas}}, los duques de Segorbe, los reyes, el arzobispo {{cristobal-rojas|Cristóbal de Rojas}} y {{juan-fernando-pulgar|Juan Fernando}}, primer marqués del Salar.",
     "claves": [
      "rahmas"
     ],
@@ -16804,6 +17150,13 @@ window.FAMILIA = {
     "quien": [
      "dionis-portugal"
     ]
+   },
+   {
+    "titulo": "Conde de Lerma",
+    "quien": [
+     "bernardo-sandoval"
+    ],
+    "nota": "Antes de que fuera ducado. {{bernardo-sandoval|Bernardo}} era también marqués de Denia."
    }
   ],
   "r3": [
@@ -17121,6 +17474,22 @@ window.FAMILIA = {
      "francisco-lerma"
     ],
     "nota": "{{francisco-lerma|Francisco}}, el hombre de confianza de Felipe III, fue el primero."
+   },
+   {
+    "titulo": "Conde de Lerma",
+    "quien": [
+     "francisco-sandoval-iv",
+     "luis-sandoval"
+    ]
+   },
+   {
+    "titulo": "Duque de Gandía",
+    "quien": [
+     "francisco-borja",
+     "juan-borja-iii",
+     "juan-borja-ii"
+    ],
+    "nota": "{{francisco-borja|Francisco}} es san Francisco de Borja."
    },
    {
     "titulo": "Duquesa de Cardona",
