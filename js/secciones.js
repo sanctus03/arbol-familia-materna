@@ -83,6 +83,7 @@ function fuentes() {
 
 // Títulos nobiliarios, por ramas
 function titulos() {
+  if (!$("#titulos")) return; // la web paterna no tiene
   const anios = p => { const a = anio(p.nac), b = anio(p.def); return a && b ? `${a}-${b}` : a ? `nació en ${a}` : b ? `murió en ${b}` : ""; };
   const uno = x => { const n = x.quien.length; return `<article><h4>${esc(x.titulo)}</h4><ul>${x.quien.map(i => { const p = P[i], a = anios(p), d = p.enlace === "probable" || (p.oficio && p.oficio.estado === "probable"); return `<li${d ? ' class="dudoso"' : ""}>${nom(i)}${a || d ? `<small>${[a, d && "probable"].filter(Boolean).join(", ")}</small>` : ""}</li>`; }).join("")}</ul>${x.nota ? `<p>${rico(x.nota)}</p>` : ""}</article>`; };
   const N = F.nobleza || {};

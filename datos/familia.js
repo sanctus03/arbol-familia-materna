@@ -1,4 +1,4 @@
-// Fabricado por publicar/materna.mjs a partir del árbol grande. No editar.
+// Fabricado por publicar/una-familia.mjs a partir del árbol grande. No editar.
 window.FAMILIA = {
  "yo": "carmen-coello",
  "web": {

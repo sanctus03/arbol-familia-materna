@@ -1,7 +1,7 @@
 // Funciones comunes: personas, parentescos, fechas y textos
 const F = window.FAMILIA, $ = s => document.querySelector(s), P = {};
 F.personas.forEach(p => P[p.id] = p);
-// F.web solo existe en la web de la familia materna, que genera publicar/materna.mjs: en el centro están los tres hermanos y no hay un «yo»
+// F.web solo existe en la web de las webs de una sola familia, que genera publicar/una-familia.mjs: en el centro están los hermanos y no hay un «yo»
 const RAMAS = { r1: "Abuelo paterno", r2: "Abuela paterna", r3: "Abuelo materno", r4: "Abuela materna" };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const llano = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
