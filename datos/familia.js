@@ -13570,11 +13570,11 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Primer duque de Lerma"
    },
-   "historia": "Fue el hombre de confianza de Felipe III y el que más mandaba en su reinado. En 1618 lo hicieron cardenal. Nació y murió en Tordesillas, en Valladolid. Wikipedia dice que murió en la ciudad de Valladolid.",
+   "historia": "Fue el hombre de confianza de Felipe III y el que más mandaba en su reinado. El 26 de marzo de 1618 lo hicieron cardenal. Nació y murió en Tordesillas, en Valladolid. Wikipedia dice que murió en la ciudad de Valladolid.",
    "estados": {
     "hombre de confianza de Felipe III y cardenal": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "cardenales"
     ]
    }
   },
@@ -16441,6 +16441,44 @@ window.FAMILIA = {
      "pie": "Los hijos del arzobispo con Ana de Gurrea"
     }
    ]
+  },
+  {
+   "id": "papa-santo-duque",
+   "anio": 1617,
+   "fecha": "De 1431 a 1618",
+   "titulo": "Del papa Alejandro VI al duque de Lerma",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "rodrigo-borja",
+    "vannozza-cattanei",
+    "juan-borja-ii",
+    "maria-enriquez-luna",
+    "juan-borja-iii",
+    "juana-aragon-gandia",
+    "francisco-borja",
+    "leonor-castro",
+    "isabel-borja",
+    "francisco-sandoval-iv",
+    "francisco-lerma"
+   ],
+   "fuente": [
+    "basemed",
+    "rahmas",
+    "comillas",
+    "cardenales"
+   ],
+   "que": "La línea, padre a hijo, desde {{rodrigo-borja|Alejandro VI}} hasta el {{francisco-lerma|duque de Lerma}}, y lo que hizo el duque por su abuelo, {{francisco-borja|san Francisco de Borja}}.",
+   "procede": "Base genealógica de la Fundación Casa Ducal de Medinaceli, Real Academia de la Historia, un estudio de Henar Pizarro Llorente de 2014 y el catálogo de cardenales de Salvador Miranda. Resumen con nuestras palabras",
+   "paginas": [
+    {
+     "texto": "Del papa al duque\n\n1. Rodrigo de Borja, el papa Alejandro VI (hacia 1431-1503). Tuvo a Juan con Vannozza Cattanei.\n2. Juan de Borja (1476-1497), segundo duque de Gandía. Se casó en 1493 con María Enríquez.\n3. Juan de Borja (1494-1543), tercer duque. Se casó con Juana de Aragón, nieta de Fernando el Católico.\n4. San Francisco de Borja (1510-1572), cuarto duque. Se casó con Leonor de Castro.\n5. Isabel de Borja (1532-1558). Se casó con Francisco de Sandoval, conde de Lerma.\n6. Francisco Gómez de Sandoval (1553-1625), primer duque de Lerma."
+    },
+    {
+     "texto": "El santo y su nieto\n\nFrancisco fue virrey de Cataluña y el tercer general de los jesuitas. Murió en Roma el 30 de septiembre de 1572.\n\nSus restos llegaron a Madrid en 1617. El duque de Lerma y el cardenal Gaspar de Borja, nieto y bisnieto del santo, fueron los que más lo impulsaron. El duque ya estaba perdiendo su poder.\n\nEl 26 de marzo de 1618 hicieron cardenal al duque. Él mismo lo había buscado, para protegerse. En octubre de ese año el rey lo mandó retirarse."
+    }
+   ]
   }
  ],
  "consultado": {
@@ -16817,6 +16855,28 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Los restos de san Francisco de Borja",
+    "autor": "Henar Pizarro Llorente, 2014",
+    "dio": "Que el {{francisco-lerma|duque de Lerma}} ayudó a traer a Madrid los restos de su abuelo, {{francisco-borja|san Francisco de Borja}}, en 1617. Solo hemos leído el resumen.",
+    "claves": [
+     "comillas"
+    ],
+    "doc": [
+     "papa-santo-duque"
+    ]
+   },
+   {
+    "titulo": "Catálogo de cardenales",
+    "autor": "Salvador Miranda",
+    "dio": "Cuándo hicieron cardenal al {{francisco-lerma|duque de Lerma}} y por qué lo buscó.",
+    "claves": [
+     "cardenales"
+    ],
+    "doc": [
+     "papa-santo-duque"
+    ]
+   },
+   {
     "titulo": "Historia de Arjonilla y Crónica de Arjonilla",
     "dio": "La línea de los Coello de Portugal y la muerte de {{alonso-coello-contreras|Alonso}}. Es historia local, sin partidas.",
     "claves": [
@@ -16886,7 +16946,9 @@ window.FAMILIA = {
   "montemar": "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
   "palermo": "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899",
   "pulgar": "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
-  "abarca": "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684"
+  "abarca": "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684",
+  "comillas": "«Un pezzo di Roma a Madrid», de Henar Pizarro Llorente, Universidad Pontificia Comillas, 2014",
+  "cardenales": "«The Cardinals of the Holy Roman Church», de Salvador Miranda"
  },
  "nobleza": {
   "r1": [
@@ -17828,6 +17890,14 @@ window.FAMILIA = {
      "arzobispo-alonso"
     ],
     "texto": "{{fernando-catolico|Fernando el Católico}} tuvo un hijo fuera del matrimonio, {{alonso-aragon|Alonso}}, que llegó a arzobispo de Zaragoza. Alonso también tuvo hijos. Dos bisnietas del rey, {{leonor-guzman|Leonor Ana}} y {{ana-guzman-aragon|Ana}}, son antepasadas nuestras."
+   },
+   {
+    "titulo": "Un papa, un santo y un duque",
+    "rama": "r3",
+    "doc": [
+     "papa-santo-duque"
+    ],
+    "texto": "El papa Alejandro VI, {{rodrigo-borja|Rodrigo de Borja}}, es antepasado nuestro. Su bisnieto {{francisco-borja|Francisco}} fue duque de Gandía y virrey de Cataluña. Después se hizo jesuita, llegó a dirigir la orden y hoy es san Francisco de Borja. Un nieto del santo fue el {{francisco-lerma|duque de Lerma}}, el hombre de confianza de Felipe III. En 1617 fue uno de los que más hicieron para traer a Madrid los restos de su abuelo. Al año siguiente, cuando perdía el favor del rey, consiguió que lo hicieran cardenal."
    }
   ],
   "Virreyes y batallas": [
