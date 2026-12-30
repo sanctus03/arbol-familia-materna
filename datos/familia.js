@@ -14373,7 +14373,9 @@ window.FAMILIA = {
     "fecha": "1529"
    },
    "oficio": {
-    "texto": "Cuarto duque de Gandía"
+    "texto": "Cuarto duque de Gandía. Virrey de Cataluña. Tercer general de los jesuitas",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "historia": "Es san Francisco de Borja. Nació en Gandía, en Valencia. Era bisnieto del papa {{rodrigo-borja|Alejandro VI}} y también de {{fernando-catolico|Fernando el Católico}}."
   },
@@ -14414,7 +14416,9 @@ window.FAMILIA = {
    "padre": "juan-borja-ii",
    "madre": "maria-enriquez-luna",
    "def": {
-    "fecha": "1543"
+    "fecha": "1543-01-09",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "boda": {
     "fecha": "1509-01-31"
@@ -14422,7 +14426,12 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Tercer duque de Gandía"
    },
-   "historia": "Se casó en Valladolid con {{juana-aragon-gandia|Juana}}, nieta de {{fernando-catolico|Fernando el Católico}}."
+   "historia": "Se casó en Valladolid con {{juana-aragon-gandia|Juana}}, nieta de {{fernando-catolico|Fernando el Católico}}.",
+   "nac": {
+    "fecha": "1494-11-10",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
+   }
   },
   {
    "id": "juana-aragon-gandia",
@@ -14464,15 +14473,24 @@ window.FAMILIA = {
    "padre": "rodrigo-borja",
    "madre": "vannozza-cattanei",
    "def": {
-    "fecha": "1497"
+    "fecha": "1497-06-14",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "boda": {
-    "fecha": "1488"
+    "fecha": "1493-08-31",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "oficio": {
     "texto": "Segundo duque de Gandía"
    },
-   "historia": "Era hijo del papa {{rodrigo-borja|Alejandro VI}} y hermano de César y de Lucrecia Borgia."
+   "historia": "Era hijo del papa {{rodrigo-borja|Alejandro VI}} y hermano de César y de Lucrecia Borgia. Se casó en Barcelona. La Fundación Medinaceli pone la boda en 1488, pero ese año murió el primer marido de {{maria-enriquez-luna|María}}.",
+   "nac": {
+    "fecha": "1476",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
+   }
   },
   {
    "id": "maria-enriquez-luna",
@@ -14488,13 +14506,15 @@ window.FAMILIA = {
    "apellidos": "Enríquez y Luna",
    "pareja": "juan-borja-ii",
    "nac": {
-    "fecha": "1474",
-    "aprox": true
+    "fecha": "1469",
+    "aprox": true,
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "def": {
     "fecha": "1539"
    },
-   "historia": "Antes se había casado con Pedro Luis, el primer duque de Gandía, que era hermano de {{juan-borja-ii|Juan}} por parte de padre."
+   "historia": "Antes se había casado con Pedro Luis, el primer duque de Gandía, que era hermano de {{juan-borja-ii|Juan}} por parte de padre. La Fundación Medinaceli dice que nació hacia 1474."
   },
   {
    "id": "rodrigo-borja",
@@ -14508,10 +14528,15 @@ window.FAMILIA = {
    ],
    "pareja": "vannozza-cattanei",
    "nac": {
-    "fecha": "1431"
+    "fecha": "1431",
+    "aprox": true,
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "def": {
-    "fecha": "1503"
+    "fecha": "1503-08-18",
+    "fuente": "rahmas",
+    "estado": "confirmado por documento"
    },
    "oficio": {
     "texto": "Papa Alejandro VI"
