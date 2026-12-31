@@ -15094,7 +15094,7 @@ window.FAMILIA = {
    "lugares": [
     "jaen"
    ],
-   "historia": "Otro hijo suyo, Diego, entró en la orden de Calatrava en 1667.",
+   "historia": "Otro hijo suyo, {{diego-coello-vilches|Diego}}, entró en la orden de Calatrava en 1667.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -16441,6 +16441,65 @@ window.FAMILIA = {
    "lugares": [
     "madrid"
    ]
+  },
+  {
+   "id": "diego-coello-vilches",
+   "nombre": "Diego",
+   "sexo": "h",
+   "ap1": "Coello de Portugal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1667"
+   ],
+   "ap2": "Vilches",
+   "apellidos": "Coello de Portugal y Vilches",
+   "padre": "juan-coello-sotomayor",
+   "madre": "ines-vilches",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Caballero de Calatrava"
+   },
+   "historia": "Era hermano de {{fernando-coello-vilches|Fernando}}. Aprobaron su entrada en la orden el 1 de junio de 1667."
+  },
+  {
+   "id": "josefa-herrasti-vasco",
+   "nombre": "Josefa",
+   "sexo": "m",
+   "ap1": "Pérez de Herrasti",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "anales1888"
+   ],
+   "ap2": "Vasco",
+   "apellidos": "Pérez de Herrasti y Vasco",
+   "padre": "juan-perez-herrasti",
+   "madre": "joaquina-vasco",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era hija del primer matrimonio de {{joaquina-vasco|Joaquina}}. Fue hermana de madre, y prima, de {{francisca-perez-herrasti|Francisca}}."
+  },
+  {
+   "id": "antonia-herrasti-vasco",
+   "nombre": "Antonia",
+   "sexo": "m",
+   "ap1": "Pérez de Herrasti",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "anales1888"
+   ],
+   "ap2": "Vasco",
+   "apellidos": "Pérez de Herrasti y Vasco",
+   "padre": "jose-perez-herrasti",
+   "madre": "joaquina-vasco",
+   "nac": {
+    "fecha": "1851"
+   },
+   "historia": "Era hermana mayor de {{francisca-perez-herrasti|Francisca}}."
   }
  ],
  "documentos": [
@@ -18019,6 +18078,8 @@ window.FAMILIA = {
    "fecha": "1888",
    "titulo": "Los Pérez de Herrasti en un anuario de 1888",
    "personas": [
+    "josefa-herrasti-vasco",
+    "antonia-herrasti-vasco",
     "antonio-perez-herrasti",
     "josefa-recio",
     "juan-perez-herrasti",
@@ -20225,6 +20286,24 @@ window.FAMILIA = {
     ],
     "rama": "r3",
     "texto": "{{consuelo-goyeneche|Consuelo de Goyeneche}} nació en 1871 en Sachaca, junto a Arequipa, y murió en Madrid con 94 años."
+   }
+  ],
+  "Recuerdos": [
+   {
+    "titulo": "Dos bodas con la misma mujer",
+    "rama": "r1",
+    "doc": [
+     "alcantara-1855"
+    ],
+    "texto": "{{fernando-pulgar-ruiz|Fernando Pérez del Pulgar}}, marqués del Salar, se casó dos veces con {{carmen-cordoba-rojas|María del Carmen Fernández de Córdoba}}. La primera boda no valía, porque no la hizo el cura que tocaba. El 2 de enero de 1832 fue un cura a su casa y la repitieron."
+   },
+   {
+    "titulo": "La viuda y el hermano mayor",
+    "rama": "r2",
+    "doc": [
+     "anales-1888"
+    ],
+    "texto": "{{joaquina-vasco|Joaquina Vasco}} se quedó viuda de {{juan-perez-herrasti|Juan Pérez de Herrasti}} en 1847. Tres años después se casó con el hermano mayor de él, {{jose-perez-herrasti|José}}. De esa segunda boda nació {{francisca-perez-herrasti|Francisca}}, que también se casó en familia: su marido, {{fernando-contreras-padre|Fernando de Contreras}}, era su primo hermano."
    }
   ],
   "Reyes y conquistadores": [
