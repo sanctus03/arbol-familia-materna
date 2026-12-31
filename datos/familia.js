@@ -161,10 +161,10 @@ window.FAMILIA = {
     "madrid"
    ],
    "nac": {
-    "fecha": "1901",
+    "fecha": "1901-08-04",
     "lugar": "madrid",
     "estado": "confirmado por documento",
-    "fuente": "diez"
+    "fuente": "calatrava1920"
    },
    "boda": {
     "fecha": "1926-05-02",
@@ -181,7 +181,7 @@ window.FAMILIA = {
     "estado": "confirmado por documento",
     "fuente": "villadarias"
    },
-   "historia": "En los papeles se llama Ildefonso; Alonso era el nombre por el que lo conocían. El día en que nació no está claro: un estudio dice el 4 de septiembre y un árbol particular, el 4 de agosto. En 1924 escribió a máquina un estudio sobre los Bermúdez de Castro. No sabemos dónde está.",
+   "historia": "En los papeles se llama Ildefonso; Alonso era el nombre por el que lo conocían. Un estudio dice que nació el 4 de septiembre, pero su bautismo dice el 4 de agosto. En 1920 hizo las pruebas para entrar en la orden de Calatrava. En 1924 escribió a máquina un estudio sobre los Bermúdez de Castro. No sabemos dónde está.",
    "estados": {
     "nombre de Ildefonso y nacimiento en Madrid": [
      "confirmado por documento",
@@ -327,7 +327,14 @@ window.FAMILIA = {
    },
    "oficio": {
     "texto": "Capitán de Caballería, diputado y tesorero de la infanta Isabel"
-   }
+   },
+   "boda": {
+    "fecha": "1892-07-20",
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
+   },
+   "historia": "Se casaron en casa de ella, en la calle Valverde. Entró en la orden de Calatrava en 1890. La partida de boda dice que tenía 25 años, pero con la fecha de nacimiento que da el estudio de los Díez tendría 31. Falta su bautismo para saberlo."
   },
   {
    "id": "dolores-bermudez",
@@ -740,7 +747,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Tesorero de la infanta Isabel y primer conde de Pozo Ancho del Rey"
    },
-   "historia": "En los papeles se llama Ildefonso, como su nieto {{alonso-coello|Alonso}}. Arjonilla le puso su nombre a una calle. Algún árbol da otro día para la boda, el 28 de junio.",
+   "historia": "En los papeles se llama Ildefonso, como su nieto {{alonso-coello|Alonso}}. Entró en la orden de Calatrava en 1862, y para eso probó quiénes eran sus padres, abuelos y bisabuelos. Arjonilla le puso su nombre a una calle. Algún árbol da otro día para la boda, el 28 de junio.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -803,8 +810,16 @@ window.FAMILIA = {
     "diez"
    ],
    "nac": {
-    "fecha": "1811",
-    "lugar": "cadiz"
+    "fecha": "1811-06-10",
+    "lugar": "cadiz",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
+   },
+   "boda": {
+    "fecha": "1860-07-21",
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
    },
    "def": {
     "fecha": "1870-03-11",
@@ -831,10 +846,10 @@ window.FAMILIA = {
     "diez"
    ],
    "nac": {
-    "fecha": "1830",
-    "aprox": true,
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "fecha": "1832-03-25",
+    "lugar": "granada",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
    },
    "def": {
     "fecha": "1908-07-16",
@@ -1703,12 +1718,14 @@ window.FAMILIA = {
    "vida": "fallecido",
    "enlace": "probable",
    "base": [
-    "probable",
-    "herrasti"
+    "confirmado por documento",
+    "aguayo"
    ],
    "nac": {
     "fecha": "1778-02",
-    "lugar": "granada"
+    "lugar": "granada",
+    "estado": "probable",
+    "fuente": "herrasti"
    },
    "def": {
     "fecha": "1838",
@@ -1716,9 +1733,17 @@ window.FAMILIA = {
     "fuente": "geneanet"
    },
    "oficio": {
-    "texto": "Señor del Padul"
+    "texto": "Señor del Padul",
+    "estado": "probable",
+    "fuente": "herrasti"
    },
-   "historia": "Descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su hijo {{juan-perez-herrasti|Juan}}."
+   "historia": "Un libro de 1781 lo nombra, cuando era un niño. Probablemente descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su hijo {{juan-perez-herrasti|Juan}}.",
+   "estados": {
+    "su mujer y sus hijos": [
+     "probable",
+     "herrasti"
+    ]
+   }
   },
   {
    "id": "josefa-recio",
@@ -2400,7 +2425,12 @@ window.FAMILIA = {
     "fecha": "1936-11-07",
     "lugar": "madrid"
    },
-   "historia": "Lo sacaron de la Cárcel Modelo de Madrid y lo asesinaron. Su esquela nombra a su hermano {{alonso-coello|Alonso}}.",
+   "oficio": {
+    "texto": "Contador de la Armada",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
+   },
+   "historia": "En 1920 hizo las pruebas para entrar en la orden de Calatrava, a la vez que su hermano. Lo sacaron de la Cárcel Modelo de Madrid y lo asesinaron. Su esquela nombra a su hermano {{alonso-coello|Alonso}}.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -2452,8 +2482,10 @@ window.FAMILIA = {
    "padre": "domingo-bermudez",
    "madre": "rosario-blasco",
    "nac": {
-    "fecha": "1783-03",
-    "lugar": "cadiz"
+    "fecha": "1783-03-10",
+    "lugar": "cadiz",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
    },
    "def": {
     "fecha": "1825"
@@ -2465,7 +2497,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Presidente de la primera Diputación de Cádiz"
    },
-   "historia": "Lo bautizaron el 11 de marzo de 1783 en la catedral de Cádiz."
+   "historia": "Lo bautizaron el 11 de marzo de 1783 en la catedral de Cádiz. Vendía vinos y tenía viñas y bodegas en Jerez."
   },
   {
    "id": "dolores-diez",
@@ -2496,7 +2528,7 @@ window.FAMILIA = {
   },
   {
    "id": "domingo-bermudez",
-   "nombre": "Domingo",
+   "nombre": "Domingo Antonio",
    "sexo": "h",
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
@@ -2514,14 +2546,20 @@ window.FAMILIA = {
     "fuente": "bermudez"
    },
    "boda": {
-    "fecha": "1775",
-    "lugar": "cadiz"
+    "fecha": "1775-01-24",
+    "lugar": "cadiz",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
    },
-   "historia": "Nació en San Jorge de Buria, en Galicia, y se fue a Cádiz.",
+   "historia": "Era de Camariñas, en Galicia. Vivió unos diez años en Cartagena de Indias, en la actual Colombia, y luego se fue a Cádiz. Pidió que lo reconocieran como hidalgo, y para eso probó quiénes eran sus antepasados.",
    "estados": {
     "padres": [
-     "probable",
-     "bermudez"
+     "confirmado por documento",
+     "allo1774"
+    ],
+    "hidalguía y Cartagena de Indias": [
+     "confirmado por documento",
+     "allo1774"
     ]
    }
   },
@@ -2535,12 +2573,21 @@ window.FAMILIA = {
     "confirmado por documento",
     "diez"
    ],
+   "ap2": "Gutiérrez",
+   "apellidos": "Blasco y Gutiérrez",
    "pareja": "domingo-bermudez",
    "def": {
     "fecha": "1801-04-17",
     "lugar": "cadiz",
-    "estado": "probable",
-    "fuente": "bermudez"
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
+   },
+   "historia": "Sus padres eran Francisco Javier de Blasco y María Josefa Gutiérrez. Murió con 40 años, en la plaza de Viudas.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "calatrava1920"
+    ]
    }
   },
   {
@@ -2842,27 +2889,31 @@ window.FAMILIA = {
   },
   {
    "id": "francisco-bermudez",
-   "nombre": "Francisco",
+   "nombre": "Francisco Antonio",
    "sexo": "h",
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Castiñeira",
    "apellidos": "Bermúdez de Castro y Castiñeira",
    "pareja": "rosalia-rodriguez",
    "padre": "andres-bermudez",
    "madre": "ignacia-castineira",
-   "enlace": "probable",
+   "firme": "allo1774",
    "nac": {
     "fecha": "1710",
-    "lugar": "galicia"
+    "lugar": "galicia",
+    "estado": "probable",
+    "fuente": "bermudez"
    },
    "boda": {
     "fecha": "1741",
-    "lugar": "galicia"
+    "lugar": "galicia",
+    "estado": "probable",
+    "fuente": "bermudez"
    }
   },
   {
@@ -2872,14 +2923,14 @@ window.FAMILIA = {
    "ap1": "Rodríguez de Lema",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Posse de Insúa",
    "apellidos": "Rodríguez de Lema y Posse de Insúa",
    "pareja": "francisco-bermudez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ]
@@ -2891,19 +2942,21 @@ window.FAMILIA = {
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Pérez de Leis",
    "apellidos": "Bermúdez de Castro y Pérez de Leis",
    "pareja": "ignacia-castineira",
    "padre": "juan-antonio-bermudez",
    "madre": "dominga-perez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "boda": {
     "fecha": "1696",
-    "lugar": "galicia"
+    "lugar": "galicia",
+    "estado": "probable",
+    "fuente": "bermudez"
    }
   },
   {
@@ -2913,14 +2966,14 @@ window.FAMILIA = {
    "ap1": "Castiñeira",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Carrera",
    "apellidos": "Castiñeira y Carrera",
    "pareja": "andres-bermudez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ]
@@ -2932,19 +2985,21 @@ window.FAMILIA = {
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Barba de Figueroa",
    "apellidos": "Bermúdez de Castro y Barba de Figueroa",
    "pareja": "dominga-perez",
    "padre": "lope-bermudez",
    "madre": "sancha-barba",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "boda": {
     "fecha": "1653-02-14",
-    "lugar": "galicia"
+    "lugar": "galicia",
+    "estado": "probable",
+    "fuente": "bermudez"
    }
   },
   {
@@ -2954,12 +3009,14 @@ window.FAMILIA = {
    "ap1": "Pérez de Leis",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
+   "ap2": "Mendoza",
+   "apellidos": "Pérez de Leis y Mendoza",
    "pareja": "juan-antonio-bermudez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ]
@@ -2971,21 +3028,23 @@ window.FAMILIA = {
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Becerra",
    "apellidos": "Bermúdez de Castro y Becerra",
    "pareja": "sancha-barba",
    "padre": "francisco-bermudez-allo",
    "madre": "juana-becerra",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ],
    "oficio": {
-    "texto": "Señor de la casa de Allo"
+    "texto": "Señor de la casa de Allo",
+    "estado": "probable",
+    "fuente": "bermudez"
    }
   },
   {
@@ -2995,35 +3054,44 @@ window.FAMILIA = {
    "ap1": "Barba de Figueroa",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "pareja": "lope-bermudez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ]
   },
   {
    "id": "francisco-bermudez-allo",
-   "nombre": "Francisco",
+   "nombre": "Juan Francisco",
    "sexo": "h",
    "ap1": "Bermúdez de Castro",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "pareja": "juana-becerra",
    "padre": "pedro-bermudez-allo",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ],
    "oficio": {
-    "texto": "Señor de la casa de Allo"
+    "texto": "Señor de la casa de Allo",
+    "estado": "probable",
+    "fuente": "bermudez"
+   },
+   "historia": "El papel de 1771 dice que sus padres eran Carlos Bermúdez de Castro y Clara de Castro. La página de la familia dice que su padre era {{pedro-bermudez-allo|Pedro}}. No sabemos cuál acierta.",
+   "estados": {
+    "padres": [
+     "probable",
+     "bermudez"
+    ]
    }
   },
   {
@@ -3033,14 +3101,14 @@ window.FAMILIA = {
    "ap1": "Becerra",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "bermudez"
+    "confirmado por documento",
+    "allo1774"
    ],
    "ap2": "Figueroa",
    "apellidos": "Becerra y Figueroa",
    "pareja": "francisco-bermudez-allo",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "allo1774",
    "lugares": [
     "galicia"
    ]
@@ -3062,7 +3130,8 @@ window.FAMILIA = {
    ],
    "oficio": {
     "texto": "Señor de la casa de Allo"
-   }
+   },
+   "historia": "Está en duda: un papel de 1771 pone en su lugar a Carlos Bermúdez de Castro."
   },
   {
    "id": "jose-olawlor",
@@ -3090,9 +3159,10 @@ window.FAMILIA = {
     "lugar": "madrid"
    },
    "boda": {
-    "fecha": "1817",
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "fecha": "1817-02-18",
+    "lugar": "malaga",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1920"
    },
    "lugares": [
     "granada"
@@ -3135,37 +3205,44 @@ window.FAMILIA = {
    "pareja": "jose-olawlor",
    "padre": "juan-caballero",
    "nac": {
-    "fecha": "1788-08-02",
+    "fecha": "1798",
+    "aprox": true,
     "lugar": "malaga",
     "estado": "probable",
-    "fuente": "diez"
+    "fuente": "calatrava1920"
    },
    "def": {
     "fecha": "1862-09-16"
    },
-   "historia": "Murió en un accidente en la sierra de Guadarrama. Un árbol particular dice que nació diez años más tarde, en 1798.",
+   "historia": "Murió en un accidente en la sierra de Guadarrama. La partida dice que tenía 64 años, así que nació hacia 1798. El estudio de los Díez dice el 2 de agosto de 1788: parece una errata. Su madre era María del Carmen Crooke, de Sanlúcar de Barrameda.",
    "estados": {
-    "padre": [
-     "probable",
-     "wikipedia"
+    "padres": [
+     "confirmado por documento",
+     "calatrava1920"
     ]
    }
   },
   {
    "id": "juan-caballero",
-   "nombre": "Juan",
+   "nombre": "Dionisio Juan",
    "sexo": "h",
    "ap1": "Caballero",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "calatrava1920"
    ],
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "calatrava1920",
    "lugares": [
     "malaga"
    ],
+   "estados": {
+    "familia y fortuna": [
+     "probable",
+     "wikipedia"
+    ]
+   },
    "historia": "Era de una familia antigua de Málaga. Perdió buena parte de su fortuna con el ejército francés."
   },
   {
@@ -3175,17 +3252,24 @@ window.FAMILIA = {
    "ap1": "Lalor",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "lalor"
+    "confirmado por documento",
+    "calatrava1920"
    ],
    "pareja": "elizabeth-brennan",
    "padre": "joseph-lalor",
    "madre": "joan-vicars",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "calatrava1920",
+   "estados": {
+    "padres": [
+     "probable",
+     "lalor"
+    ]
+   },
    "lugares": [
     "irlanda"
-   ]
+   ],
+   "historia": "En la partida de boda de su hijo {{jose-olawlor|José}} lo llaman Pedro O'Lawlor."
   },
   {
    "id": "elizabeth-brennan",
@@ -3202,7 +3286,8 @@ window.FAMILIA = {
    "notaVida": "No tenemos sus fechas.",
    "lugares": [
     "irlanda"
-   ]
+   ],
+   "historia": "La partida de boda de su hijo {{jose-olawlor|José}} la llama María O'Brennan. No sabemos si tenía los dos nombres."
   },
   {
    "id": "joseph-lalor",
@@ -3326,24 +3411,30 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Pérez del Pulgar",
    "apellidos": "Pérez de Herrasti y Pérez del Pulgar",
    "pareja": "maria-luisa-enriquez",
    "padre": "antonio-herrasti-viedma",
    "madre": "angela-pulgar",
-   "enlace": "probable",
+   "firme": "aguayo",
    "nac": {
     "fecha": "1748-03",
-    "lugar": "granada"
+    "lugar": "granada",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "boda": {
-    "fecha": "1771-06-14"
+    "fecha": "1771-06-14",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor del Padul"
+    "texto": "Señor del Padul",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "historia": "Su hermano Andrés fue el general que defendió Ciudad Rodrigo de los franceses en 1810.",
    "estados": {
@@ -3364,14 +3455,14 @@ window.FAMILIA = {
    "ap1": "Enríquez de Navarra",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Carreño",
    "apellidos": "Enríquez de Navarra y Carreño",
    "pareja": "juan-dios-herrasti",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo"
   },
   {
    "id": "antonio-herrasti-viedma",
@@ -3408,8 +3499,8 @@ window.FAMILIA = {
    "historia": "Fue teniente coronel de Milicias.",
    "estados": {
     "padres": [
-     "probable",
-     "heraldica"
+     "confirmado por documento",
+     "aguayo"
     ]
    }
   },
@@ -3432,8 +3523,8 @@ window.FAMILIA = {
    "firme": "rahmas",
    "estados": {
     "padres": [
-     "probable",
-     "aficionados"
+     "confirmado por documento",
+     "aguayo"
     ]
    }
   },
@@ -3444,23 +3535,29 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Ortega",
    "apellidos": "Pérez de Herrasti y Ortega",
    "pareja": "josefa-viedma",
    "padre": "andres-faustino-herrasti",
    "madre": "jacinta-ortega",
-   "enlace": "probable",
+   "firme": "aguayo",
    "nac": {
-    "fecha": "1696"
+    "fecha": "1696",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "boda": {
-    "fecha": "1727-08-15"
+    "fecha": "1727-08-15",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "historia": "En 1750 escribió la historia de su familia."
   },
@@ -3471,15 +3568,15 @@ window.FAMILIA = {
    "ap1": "Viedma",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Mazuelo",
    "apellidos": "Viedma y Mazuelo",
    "pareja": "juan-francisco-herrasti",
    "padre": "melchor-viedma",
    "madre": "catalina-mazuelo",
-   "enlace": "probable",
+   "firme": "aguayo",
    "nac": {
     "fecha": "1702",
     "estado": "probable",
@@ -3494,24 +3591,31 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Afán de Rivera",
    "apellidos": "Pérez de Herrasti y Afán de Rivera",
    "pareja": "jacinta-ortega",
    "padre": "juan-manuel-herrasti",
    "madre": "juana-afan",
-   "enlace": "probable",
+   "firme": "aguayo",
    "nac": {
-    "fecha": "1679"
+    "fecha": "1679",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1732"
+    "fecha": "1732",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
-   }
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
+   },
+   "historia": "Fue coronel y entró en la orden de Santiago en 1716. Se casó con una prima hermana."
   },
   {
    "id": "jacinta-ortega",
@@ -3520,19 +3624,24 @@ window.FAMILIA = {
    "ap1": "Ortega",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Pérez de Herrasti",
    "apellidos": "Ortega y Pérez de Herrasti",
    "pareja": "andres-faustino-herrasti",
-   "enlace": "probable",
+   "firme": "aguayo",
    "nac": {
-    "fecha": "1676"
+    "fecha": "1676",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1731"
-   }
+    "fecha": "1731",
+    "estado": "probable",
+    "fuente": "heraldica"
+   },
+   "historia": "Sus padres eran Pedro de Ortega Ponce de León y Elvira Antonia Pérez de Herrasti."
   },
   {
    "id": "juan-manuel-herrasti",
@@ -3541,23 +3650,29 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "santiago1716"
    ],
    "ap2": "Ferrer",
    "apellidos": "Pérez de Herrasti y Ferrer",
    "pareja": "juana-afan",
    "padre": "andres-herrasti-alcocer",
    "madre": "jacinta-ferrer",
-   "enlace": "probable",
+   "firme": "santiago1716",
    "nac": {
-    "fecha": "1659-01-01"
+    "fecha": "1659-01-01",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1736-01-29"
+    "fecha": "1736-01-29",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
    }
   },
   {
@@ -3567,17 +3682,24 @@ window.FAMILIA = {
    "ap1": "Afán de Rivera",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "santiago1716"
    ],
+   "ap2": "Gadea",
+   "apellidos": "Afán de Rivera y Gadea",
    "pareja": "juan-manuel-herrasti",
-   "enlace": "probable",
+   "firme": "santiago1716",
    "nac": {
-    "fecha": "1662"
+    "fecha": "1662",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1705"
-   }
+    "fecha": "1705",
+    "estado": "probable",
+    "fuente": "heraldica"
+   },
+   "historia": "Sus padres eran Gaspar Afán de Ribera, caballero de Santiago, y Juana de Gadea Bazán."
   },
   {
    "id": "andres-herrasti-alcocer",
@@ -3586,26 +3708,40 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "santiago1716"
    ],
    "ap2": "Álvarez de Alcocer",
    "apellidos": "Pérez de Herrasti y Álvarez de Alcocer",
    "pareja": "jacinta-ferrer",
    "padre": "juan-herrasti-maldonado",
    "madre": "elvira-alcocer",
-   "enlace": "probable",
+   "firme": "santiago1716",
+   "estados": {
+    "padres": [
+     "probable",
+     "heraldica"
+    ]
+   },
    "nac": {
-    "fecha": "1624"
+    "fecha": "1624",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1675"
+    "fecha": "1675",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "boda": {
-    "fecha": "1649-03-01"
+    "fecha": "1649-03-01",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez. Capitán de infantería"
+    "texto": "Señor de Domingo Pérez. Capitán de infantería",
+    "estado": "probable",
+    "fuente": "heraldica"
    }
   },
   {
@@ -3615,18 +3751,22 @@ window.FAMILIA = {
    "ap1": "Ferrer",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "santiago1716"
    ],
    "ap2": "Gonzaga",
    "apellidos": "Ferrer y Gonzaga",
    "pareja": "andres-herrasti-alcocer",
-   "enlace": "probable",
+   "firme": "santiago1716",
    "nac": {
-    "fecha": "1626"
+    "fecha": "1626",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1675"
+    "fecha": "1675",
+    "estado": "probable",
+    "fuente": "heraldica"
    }
   },
   {
@@ -3636,28 +3776,43 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "santiago1716"
    ],
    "ap2": "Maldonado",
    "apellidos": "Pérez de Herrasti y Maldonado",
    "pareja": "elvira-alcocer",
    "padre": "andres-herrasti-gadea",
    "madre": "juana-maldonado",
-   "enlace": "probable",
+   "firme": "santiago1716",
+   "estados": {
+    "padres": [
+     "probable",
+     "heraldica"
+    ]
+   },
    "nac": {
-    "fecha": "1591"
+    "fecha": "1591",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1650"
+    "fecha": "1650",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "boda": {
     "fecha": "1624-01-02",
-    "lugar": "granada"
+    "lugar": "granada",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
-   }
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
+   },
+   "historia": "Fue caballero de Calatrava y alguacil mayor de la Chancillería de Granada."
   },
   {
    "id": "elvira-alcocer",
@@ -4001,9 +4156,17 @@ window.FAMILIA = {
     "confirmado por documento",
     "salar"
    ],
+   "ap2": "Contreras",
+   "apellidos": "Velázquez de Carvajal y Contreras",
    "pareja": "fernando-pulgar-cordoba",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Por ella llegó a la familia el condado de la Maseguilla. Un árbol particular la llama Velázquez y Contreras."
+   "historia": "Por ella llegó a la familia el condado de la Maseguilla. Sus padres eran Melchor Velázquez, primer conde de la Maseguilla, y Blanca de Contreras.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "aguayo"
+    ]
+   }
   },
   {
    "id": "fernando-pulgar-velazquez",
@@ -4070,11 +4233,11 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Marqués del Salar"
    },
-   "historia": "Era, probablemente, hermano de {{angela-pulgar|Ángela}}. Los dos son antepasados nuestros.",
+   "historia": "Era hermano de {{angela-pulgar|Ángela}}. Los dos son antepasados nuestros.",
    "estados": {
     "padres": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "aguayo"
     ]
    }
   },
@@ -4085,21 +4248,25 @@ window.FAMILIA = {
    "ap1": "Pérez del Pulgar",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Echevarría",
    "apellidos": "Pérez del Pulgar y Echevarría",
    "pareja": "rosalia-cordoba",
    "padre": "fernan-pulgar-zubiaurre",
-   "enlace": "probable",
+   "firme": "aguayo",
    "def": {
-    "fecha": "1746-09-26"
+    "fecha": "1746-09-26",
+    "estado": "probable",
+    "fuente": "wikipedia"
    },
    "oficio": {
-    "texto": "Marqués del Salar"
+    "texto": "Marqués del Salar",
+    "estado": "probable",
+    "fuente": "wikipedia"
    },
-   "historia": "Heredó el título de su abuelo, {{juan-fernando-pulgar|Juan Fernando}}. Probablemente descendemos de él por dos caminos: por su hijo {{fernando-pulgar-cordoba|Fernando}} y por su hija {{angela-pulgar|Ángela}}."
+   "historia": "Heredó el título de su abuelo, {{juan-fernando-pulgar|Juan Fernando}}. Descendemos de él por dos caminos: por su hijo {{fernando-pulgar-cordoba|Fernando}} y por su hija {{angela-pulgar|Ángela}}."
   },
   {
    "id": "rosalia-cordoba",
@@ -4108,14 +4275,15 @@ window.FAMILIA = {
    "ap1": "Fernández de Córdoba",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
-   "ap2": "Aguilar",
-   "apellidos": "Fernández de Córdoba y Aguilar",
+   "ap2": "Fernández de Córdoba",
+   "apellidos": "Fernández de Córdoba y Fernández de Córdoba",
    "pareja": "fernando-pulgar-echevarria",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo",
+   "historia": "Era la única hija de José de Córdoba y Aguilar, señor de Teba, y de María de Córdoba."
   },
   {
    "id": "fernan-pulgar-zubiaurre",
@@ -4132,8 +4300,13 @@ window.FAMILIA = {
    "padre": "juan-fernando-pulgar",
    "madre": "paula-zubiaurre",
    "notaVida": "No tenemos sus fechas.",
-   "enlace": "probable",
-   "historia": "Era el único hijo varón del primer marqués del Salar. El título pasó de su padre a un nieto, {{fernando-pulgar-echevarria|Fernando}}. Que Fernando fuera hijo suyo es probable: ninguna fuente lo dice con esas palabras."
+   "historia": "Era el único hijo varón del primer marqués del Salar. Murió antes que su padre, y el título pasó a su hijo {{fernando-pulgar-echevarria|Fernando}}. Su mujer era Ángela Echavarría, de Sevilla.",
+   "estados": {
+    "su mujer y su hijo": [
+     "confirmado por documento",
+     "aguayo"
+    ]
+   }
   },
   {
    "id": "juan-fernando-pulgar",
@@ -4269,19 +4442,17 @@ window.FAMILIA = {
    "vida": "fallecido",
    "base": [
     "confirmado por documento",
-    "consejos"
+    "calatrava1862"
    ],
    "ap2": "Ramírez",
    "apellidos": "Coello de Portugal y Ramírez",
    "pareja": "dolores-contreras-aranda",
    "padre": "alonso-coello-gongora",
    "madre": "ana-ramirez",
-   "firme": "consejos",
+   "firme": "calatrava1862",
    "nac": {
     "fecha": "1807-06-10",
-    "lugar": "jaen",
-    "estado": "probable",
-    "fuente": "aficionados"
+    "lugar": "jaen"
    },
    "def": {
     "fecha": "1882-05-13",
@@ -4291,9 +4462,7 @@ window.FAMILIA = {
    },
    "boda": {
     "fecha": "1825-12-27",
-    "lugar": "martos",
-    "estado": "probable",
-    "fuente": "aficionados"
+    "lugar": "martos"
    },
    "oficio": {
     "texto": "Señor de Pozo Ancho",
@@ -4303,13 +4472,9 @@ window.FAMILIA = {
    "lugares": [
     "arjonilla"
    ],
-   "historia": "Tenía varias casas en Arjonilla, del mayorazgo de los Serrano.",
+   "historia": "Se casó por poder: el día de la boda no estaba, y en su lugar se puso el hermano de la novia. Tenía varias casas en Arjonilla, del mayorazgo de los Serrano.",
    "estados": {
-    "nombre de pila": [
-     "probable",
-     "arjonilla"
-    ],
-    "padres": [
+    "casas en Arjonilla": [
      "probable",
      "arjonilla"
     ]
@@ -4323,25 +4488,24 @@ window.FAMILIA = {
    "vida": "fallecido",
    "base": [
     "confirmado por documento",
-    "rahmas"
+    "calatrava1862"
    ],
    "ap2": "Aranda",
    "apellidos": "Contreras y Aranda",
    "pareja": "jose-ignacio-coello-ramirez",
    "padre": "alonso-contreras-espejo",
    "madre": "isabel-aranda",
-   "firme": "rahmas",
+   "firme": "calatrava1862",
    "nac": {
     "fecha": "1808-11-12",
-    "estado": "probable",
-    "fuente": "aficionados"
+    "lugar": "jaen"
    },
    "def": {
     "fecha": "1886-08-09",
     "estado": "probable",
     "fuente": "aficionados"
    },
-   "historia": "Era hermana de {{fernando-contreras-aranda|Fernando de Contreras y Aranda}}. La Academia de la Historia dice que sus hijos eran primos hermanos."
+   "historia": "Era hermana de {{fernando-contreras-aranda|Fernando de Contreras y Aranda}}. La Academia de la Historia dice que sus hijos eran primos hermanos. Otro hermano, Juan José, fue caballero de Santiago."
   },
   {
    "id": "alonso-coello-gongora",
@@ -4350,21 +4514,26 @@ window.FAMILIA = {
    "ap1": "Coello de Portugal",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Góngora",
    "apellidos": "Coello de Portugal y Góngora",
    "pareja": "ana-ramirez",
    "padre": "jose-coello-serrano",
    "madre": "francisca-gongora",
-   "enlace": "probable",
+   "firme": "calatrava1862",
    "nac": {
-    "fecha": "1759",
-    "estado": "probable",
-    "fuente": "aficionados"
+    "fecha": "1759-11-11",
+    "lugar": "jaen"
    },
-   "historia": "Antes estuvo casado con María Dolores Ceballos."
+   "boda": {
+    "fecha": "1798-12-26"
+   },
+   "oficio": {
+    "texto": "Señor de Pozo Ancho. Maestrante de Ronda"
+   },
+   "historia": "Se casó en Lucena. Antes había estado casado con María Dolores Ceballos, y no tuvieron hijos. Hizo testamento en Jaén el 12 de septiembre de 1837. En 1776 y 1783 se libró de ser soldado por ser hidalgo."
   },
   {
    "id": "ana-ramirez",
@@ -4373,48 +4542,60 @@ window.FAMILIA = {
    "ap1": "Ramírez",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Uribe",
    "apellidos": "Ramírez y Uribe",
    "pareja": "alonso-coello-gongora",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "firme": "calatrava1862",
+   "nac": {
+    "fecha": "1764-12-10"
+   },
+   "historia": "Nació en Lucena. Sus padres eran Francisco de Paula Ramírez Rico, regidor de Antequera, y Juana Antonia de Uribe y Buenache. Murió antes que su marido."
   },
   {
    "id": "jose-coello-serrano",
-   "nombre": "José",
+   "nombre": "José Ignacio",
    "sexo": "h",
    "ap1": "Coello de Portugal",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Serrano",
    "apellidos": "Coello de Portugal y Serrano",
    "pareja": "francisca-gongora",
    "padre": "alonso-coello-arquellada",
    "madre": "melchora-serrano",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "firme": "calatrava1862",
+   "nac": {
+    "fecha": "1722-08-23",
+    "lugar": "jaen"
+   },
+   "def": {
+    "fecha": "1762-01",
+    "lugar": "jaen"
+   },
+   "historia": "Se casó en Alcalá la Real. El 7 de febrero de 1756 recibieron las bendiciones en Jaén. Lo enterraron el 31 de enero de 1762, con 39 años. Su mujer estaba esperando otro hijo."
   },
   {
    "id": "francisca-gongora",
-   "nombre": "Francisca",
+   "nombre": "Francisca Josefa de las Mercedes",
    "sexo": "m",
    "ap1": "Góngora",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Coello",
    "apellidos": "Góngora y Coello",
    "pareja": "jose-coello-serrano",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "calatrava1862",
+   "historia": "Nació en Alcalá la Real. Sus padres eran Pedro José de Góngora y Gadea y Francisca Coello de Portugal y Arquellada. Su madre lleva los mismos apellidos que su suegro: puede que se casara con un primo. En 1807 fue la madrina de su nieto {{jose-ignacio-coello-ramirez|José Ignacio}}."
   },
   {
    "id": "alonso-coello-arquellada",
@@ -4423,16 +4604,32 @@ window.FAMILIA = {
    "ap1": "Coello de Portugal",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Arquellada",
    "apellidos": "Coello de Portugal y Arquellada",
    "pareja": "melchora-serrano",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas.",
+   "firme": "calatrava1862",
+   "nac": {
+    "fecha": "1682-08-20",
+    "lugar": "jaen"
+   },
+   "boda": {
+    "fecha": "1697-06-16",
+    "lugar": "jaen"
+   },
    "oficio": {
-    "texto": "Señor de Pozo Ancho"
+    "texto": "Caballero veinticuatro de Jaén. Señor de Pozo Ancho",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "historia": "Se casó con 14 años. Hizo testamento en 1749. Sus padres eran Fernando Coello de Portugal, caballero de Santiago, e Isabel Teresa de Arquellada. En 1709 fue alcalde de la Santa Hermandad por los nobles.",
+   "estados": {
+    "veinticuatro de Jaén": [
+     "confirmado por documento",
+     "calatrava1862"
+    ]
    }
   },
   {
@@ -4442,15 +4639,24 @@ window.FAMILIA = {
    "ap1": "Serrano",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "arjonilla"
+    "confirmado por documento",
+    "calatrava1862"
    ],
    "ap2": "Contreras",
    "apellidos": "Serrano y Contreras",
    "pareja": "alonso-coello-arquellada",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Por su familia llegaron los Coello a Arjonilla."
+   "firme": "calatrava1862",
+   "lugares": [
+    "arjonilla"
+   ],
+   "historia": "Nació en Arjonilla. Por su familia llegaron allí los Coello. Sus padres eran Alonso Serrano y Leonor de Contreras Torres. Murió antes de 1749.",
+   "estados": {
+    "los Coello en Arjonilla": [
+     "probable",
+     "arjonilla"
+    ]
+   }
   },
   {
    "id": "alonso-contreras-espejo",
@@ -4468,12 +4674,15 @@ window.FAMILIA = {
    "notaVida": "No tenemos sus fechas.",
    "firme": "rahmas",
    "boda": {
-    "fecha": "1807-12"
+    "fecha": "1807-12-08",
+    "lugar": "jaen",
+    "estado": "confirmado por documento",
+    "fuente": "calatrava1862"
    },
    "oficio": {
     "texto": "Primer vizconde de Begíjar"
    },
-   "historia": "Fue regidor de Loja. La Academia de la Historia dice que murió en Martos en 1875, pero en 1818 ya sale otro vizconde de Begíjar. No cuadra, y por eso no ponemos la fecha."
+   "historia": "Fue regidor de Loja. La Academia de la Historia dice que murió en Martos en 1875, pero en 1818 ya sale otro vizconde de Begíjar. No cuadra, y por eso no ponemos la fecha. Nació en Loja. Sus padres eran Alonso María de Contreras, alcaide del castillo de Loja, y Josefa de Espejo."
   },
   {
    "id": "isabel-aranda",
@@ -4490,7 +4699,7 @@ window.FAMILIA = {
    "pareja": "alonso-contreras-espejo",
    "notaVida": "No tenemos sus fechas.",
    "firme": "rahmas",
-   "historia": "Era de la Orden de Damas Nobles de la Reina María Luisa."
+   "historia": "Era de la Orden de Damas Nobles de la Reina María Luisa. Nació en Jaén. Sus padres eran Juan José de Aranda, señor de la Montillana, y Francisca de Paula Salazar."
   },
   {
    "id": "pedro-solis-jimenez",
@@ -8077,14 +8286,14 @@ window.FAMILIA = {
    "ap1": "Viedma",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Quesada",
    "apellidos": "Viedma y Quesada",
    "pareja": "catalina-mazuelo",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo"
   },
   {
    "id": "catalina-mazuelo",
@@ -8093,14 +8302,14 @@ window.FAMILIA = {
    "ap1": "Mazuelo",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Serrano",
    "apellidos": "Mazuelo y Serrano",
    "pareja": "melchor-viedma",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo"
   },
   {
    "id": "cristobal-cordoba-barradas",
@@ -12583,12 +12792,12 @@ window.FAMILIA = {
    "historia": "Murió antes de 1746.",
    "estados": {
     "nombre de pila": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "aguayo"
     ],
     "padres": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "aguayo"
     ]
    }
   },
@@ -12611,23 +12820,25 @@ window.FAMILIA = {
   },
   {
    "id": "andres-madariaga-iii",
-   "nombre": "Andrés",
+   "nombre": "Andrés Pantaleón",
    "sexo": "h",
    "ap1": "Madariaga",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Fernández Marmolejo",
    "apellidos": "Madariaga y Fernández Marmolejo",
    "pareja": "adriana-ramirez",
    "padre": "francisco-madariaga",
    "madre": "beatriz-marmolejo",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo",
    "oficio": {
-    "texto": "Marqués de las Torres de la Pressa"
+    "texto": "Marqués de las Torres de la Pressa",
+    "estado": "probable",
+    "fuente": "wikipedia"
    },
    "estados": {
     "padres": [
@@ -12643,14 +12854,15 @@ window.FAMILIA = {
    "ap1": "Ramírez de Carrizosa",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Ursúa",
    "apellidos": "Ramírez de Carrizosa y Ursúa",
    "pareja": "andres-madariaga-iii",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo",
+   "historia": "Era la segunda mujer de {{andres-madariaga-iii|Andrés Pantaleón}}. Sus padres eran Juan Ramírez de Carrizosa y Ana Isidra de Ursúa."
   },
   {
    "id": "francisco-madariaga",
@@ -12681,8 +12893,8 @@ window.FAMILIA = {
    },
    "estados": {
     "padres": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "aguayo"
     ]
    }
   },
@@ -12707,17 +12919,20 @@ window.FAMILIA = {
    "ap1": "Madariaga",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
    "ap2": "Iturbe",
    "apellidos": "Madariaga y Iturbe",
    "pareja": "catalina-gaviria",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo",
    "boda": {
-    "fecha": "1632-04-28"
-   }
+    "fecha": "1632-04-28",
+    "estado": "probable",
+    "fuente": "wikipedia"
+   },
+   "historia": "Fue caballero de Santiago. Sus padres eran Santos de Madariaga y Magdalena de Iturbe."
   },
   {
    "id": "catalina-gaviria",
@@ -12726,17 +12941,18 @@ window.FAMILIA = {
    "ap1": "Gaviria",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "aguayo"
    ],
-   "ap2": "López de Zubizarreta",
-   "apellidos": "Gaviria y López de Zubizarreta",
+   "ap2": "Guevara",
+   "apellidos": "Gaviria y Guevara",
    "pareja": "andres-madariaga-iturbe",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "aguayo",
    "oficio": {
     "texto": "Primera marquesa de las Torres de la Pressa"
-   }
+   },
+   "historia": "Le dieron el título el 18 de julio de 1680. Wikipedia dice que su segundo apellido era López de Zubizarreta; un libro de 1781, que era Guevara."
   },
   {
    "id": "martin-cortes",
@@ -15941,6 +16157,183 @@ window.FAMILIA = {
    ]
   },
   {
+   "ramas": [
+    "r1"
+   ],
+   "id": "calatrava-1862",
+   "anio": 1862,
+   "fecha": "Noviembre de 1862",
+   "titulo": "Alonso Coello entra en Calatrava",
+   "personas": [
+    "alonso-coello-contreras",
+    "jose-ignacio-coello-ramirez",
+    "dolores-contreras-aranda",
+    "alonso-coello-gongora",
+    "ana-ramirez",
+    "jose-coello-serrano",
+    "francisca-gongora",
+    "alonso-coello-arquellada",
+    "melchora-serrano",
+    "alonso-contreras-espejo",
+    "isabel-aranda"
+   ],
+   "fuente": [
+    "calatrava1862"
+   ],
+   "que": "Para entrar en la orden, {{alonso-coello-contreras|Alonso Coello}} tuvo que probar quiénes eran sus antepasados. Copiaron las partidas de siete generaciones.",
+   "procede": "Archivo Histórico Nacional, Órdenes Militares. Microfilme 008178465 de FamilySearch, hasta la imagen 2013",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nDos caballeros fueron a Jaén, Lucena y Martos a buscar los libros de las iglesias.\n\nAlonso nació en Jaén el 16 de julio de 1831.\nSu padre, José Ignacio, el 10 de junio de 1807.\nSu abuelo Alonso, el 11 de noviembre de 1759.\nSu bisabuelo José Ignacio, el 23 de agosto de 1722.\nSu tatarabuelo Alonso, el 20 de agosto de 1682.\n\nEl padre de este último, Fernando Coello de Portugal, era caballero de Santiago y se casó en Jaén el 27 de noviembre de 1678 con Isabel Teresa de Arquellada."
+    },
+    {
+     "texto": "También prueba que eran nobles. En 1776 y 1783 Alonso Coello y Góngora no entró en el sorteo de soldados por ser hidalgo. En 1709 su abuelo Alonso fue alcalde de la Santa Hermandad por los nobles.\n\nNo encontraron el testamento de José Ignacio Coello y Serrano: los franceses quemaron esos papeles el 23 de enero de 1810.\n\nAprobaron las pruebas el 16 de noviembre de 1862."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1"
+   ],
+   "id": "calatrava-1920",
+   "anio": 1920,
+   "fecha": "Abril de 1920",
+   "titulo": "Dos hermanos Coello, en Calatrava",
+   "personas": [
+    "alonso-coello",
+    "ignacio-coello",
+    "jose-ignacio-coello",
+    "dolores-bermudez",
+    "manuel-bermudez",
+    "encarnacion-olawlor",
+    "jose-bermudez",
+    "domingo-bermudez",
+    "rosario-blasco",
+    "jose-olawlor",
+    "dionisia-caballero",
+    "juan-caballero",
+    "peter-lalor"
+   ],
+   "fuente": [
+    "calatrava1920"
+   ],
+   "que": "{{alonso-coello|Alonso}} e {{ignacio-coello|Ignacio Coello}} hicieron juntos las pruebas para entrar en la orden. Su abuelo {{alonso-coello-contreras|Alonso}} declaró por ellos.",
+   "procede": "Archivo Histórico Nacional, Órdenes Militares. Microfilme 008176678 de FamilySearch, desde la imagen 741",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nIgnacio nació en Madrid el 21 de agosto de 1894, en la calle Valverde.\nAlonso nació en Madrid el 4 de agosto de 1901, en la calle Sagasta. Lo bautizaron Ildefonso.\nSus padres se casaron en Madrid el 20 de julio de 1892.\nSus abuelos Manuel Bermúdez de Castro y Encarnación O'Lawlor, el 21 de julio de 1860.\nManuel nació en Cádiz el 10 de junio de 1811.\nEncarnación nació en Granada el 25 de marzo de 1832."
+    },
+    {
+     "texto": "José O'Lawlor y Dionisia Caballero se casaron en Málaga el 18 de febrero de 1817. Los padres de él eran Pedro O'Lawlor y María O'Brennan, de Irlanda. Los de ella, Dionisio Juan Caballero y María del Carmen Crooke.\n\nLa Chancillería de Granada reconoció como hidalgos a José O'Lawlor y a sus hijos el 6 de febrero de 1833.\n\nEl fiscal apuntó una cosa: en la orden, el primer apellido que constaba probado era «Coello», no «Coello de Portugal»."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1"
+   ],
+   "id": "allo-1771",
+   "anio": 1771,
+   "fecha": "De 1771 a 1791",
+   "titulo": "Los hidalgos de la casa de Allo",
+   "personas": [
+    "domingo-bermudez",
+    "francisco-bermudez",
+    "rosalia-rodriguez",
+    "andres-bermudez",
+    "ignacia-castineira",
+    "juan-antonio-bermudez",
+    "dominga-perez",
+    "lope-bermudez",
+    "sancha-barba",
+    "francisco-bermudez-allo",
+    "juana-becerra"
+   ],
+   "fuente": [
+    "allo1774"
+   ],
+   "que": "{{domingo-bermudez|Domingo Antonio Bermúdez de Castro}} pidió que lo reconocieran como hidalgo. Sus vecinos de Galicia contaron quién era su familia.",
+   "procede": "Real Chancillería de Valladolid y ayuntamiento de Cádiz. Microfilmes de FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nEn mayo de 1771 varios testigos de Vimianzo y Camariñas dicen que Domingo Antonio era hijo único de Francisco Antonio Bermúdez de Castro y Rosalía Rodríguez de Lema.\n\nLuego van subiendo: Andrés e Ignacia Castiñeira; Juan Antonio y Dominga Pérez de Leis; Lope y Sancha Barba Figueroa; Juan Francisco y Juana Becerra. Todos, hidalgos de la casa y torre de Allo.\n\nPara los padres de Juan Francisco dan dos nombres: Carlos Bermúdez de Castro y Clara de Castro.\n\nEn 1790 y 1791 Domingo Antonio presentó los papeles en Cádiz."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1",
+    "r2"
+   ],
+   "id": "aguayo-1781",
+   "anio": 1781,
+   "fecha": "1781",
+   "titulo": "El libro de la Casa de Aguayo",
+   "personas": [
+    "fernan-pulgar-zubiaurre",
+    "fernando-pulgar-echevarria",
+    "rosalia-cordoba",
+    "fernando-pulgar-cordoba",
+    "luisa-velazquez",
+    "angela-pulgar",
+    "antonio-herrasti-viedma",
+    "juan-dios-herrasti",
+    "maria-luisa-enriquez",
+    "juan-francisco-herrasti",
+    "josefa-viedma",
+    "melchor-viedma",
+    "catalina-mazuelo",
+    "andres-faustino-herrasti",
+    "jacinta-ortega",
+    "andres-madariaga-iturbe",
+    "catalina-gaviria",
+    "francisco-madariaga",
+    "andres-madariaga-iii",
+    "adriana-ramirez",
+    "juan-bautista-madariaga"
+   ],
+   "fuente": [
+    "aguayo"
+   ],
+   "que": "Un libro impreso cuando muchos de ellos vivían. Une de padres a hijos a los marqueses del Salar, a los Pérez de Herrasti y a los Madariaga.",
+   "procede": "«Descripción genealógica de la Casa de Aguayo», 1781. Páginas 168, 169, 254, 255 y 308 a 315, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nLos Pulgar: el segundo marqués del Salar era hijo de Fernando Pérez del Pulgar y Ángela Echavarría, y nieto del primer marqués. Se casó con Rosalía María de Córdoba. Dos de sus hijos son antepasados nuestros: Fernando y Ángela.\n\nLos Herrasti: Ángela se casó con Antonio Pérez de Herrasti, hijo de Juan Francisco y María Josefa de Viedma, y nieto de Andrés Faustino y Jacinta de Ortega. Su hijo Juan de Dios se casó con María Luisa Enríquez de Navarra."
+    },
+    {
+     "texto": "Los Madariaga: Andrés de Madariaga y Catalina de Gaviria, primera marquesa de las Torres de la Presa; su hijo Francisco Ignacio, casado con Beatriz Marmolejo; Andrés Pantaleón, con Adriana Ramírez de Carrizosa; Juan Bautista, con Constanza Bucareli; Andrés Francisco, con Josefa Galindo; y Constanza, con Antonio Lasso de la Vega."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r2"
+   ],
+   "id": "santiago-1716",
+   "anio": 1716,
+   "fecha": "1716",
+   "titulo": "Andrés Pérez de Herrasti, caballero de Santiago",
+   "personas": [
+    "andres-faustino-herrasti",
+    "juan-manuel-herrasti",
+    "juana-afan",
+    "andres-herrasti-alcocer",
+    "jacinta-ferrer",
+    "juan-herrasti-maldonado"
+   ],
+   "fuente": [
+    "santiago1716"
+   ],
+   "que": "Las pruebas de {{andres-faustino-herrasti|Andrés Faustino}} para entrar en la orden de Santiago, con sus padres y abuelos.",
+   "procede": "Archivo Histórico Nacional, Órdenes Militares. En FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nSus padres: Juan Manuel Pérez de Herrasti y Juana Afán de Ribera.\nSus abuelos paternos: Andrés Pérez de Herrasti y Jacinta Ferrer Gonzaga.\nSus abuelos maternos: Gaspar Afán de Ribera, caballero de Santiago, y Juana de Gadea Bazán.\nSu bisabuelo: Juan Pérez de Herrasti, caballero de Calatrava.\n\nUn testigo cuenta que venían de Domingo Pérez de Herrasti, que estuvo en la toma de Granada."
+    }
+   ]
+  },
+  {
    "id": "confirmados-2026",
    "anio": 2026,
    "fecha": "Leído en diciembre de 2026",
@@ -16887,6 +17280,51 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Pruebas de la orden de Calatrava de los Coello, 1862 y 1920",
+    "autor": "Archivo Histórico Nacional, FamilySearch",
+    "dio": "Las partidas de los Coello hasta 1682, y las de los Bermúdez de Castro y los O'Lawlor.",
+    "claves": [
+     "calatrava1862",
+     "calatrava1920"
+    ],
+    "doc": [
+     "calatrava-1862",
+     "calatrava-1920"
+    ]
+   },
+   {
+    "titulo": "Hidalguía de Domingo Antonio Bermúdez de Castro, 1771 a 1791",
+    "autor": "Chancillería de Valladolid y Cádiz, FamilySearch",
+    "dio": "La línea de Galicia, padre a padre, hasta la casa de Allo.",
+    "claves": [
+     "allo1774"
+    ],
+    "doc": [
+     "allo-1771"
+    ]
+   },
+   {
+    "titulo": "Descripción genealógica de la Casa de Aguayo, 1781",
+    "dio": "Los marqueses del Salar, los Pérez de Herrasti y los Madariaga, de padres a hijos.",
+    "claves": [
+     "aguayo"
+    ],
+    "doc": [
+     "aguayo-1781"
+    ]
+   },
+   {
+    "titulo": "Pruebas de la orden de Santiago de Andrés Pérez de Herrasti, 1716",
+    "autor": "Archivo Histórico Nacional, FamilySearch",
+    "dio": "Los padres, abuelos y un bisabuelo de {{andres-faustino-herrasti|Andrés Faustino}}.",
+    "claves": [
+     "santiago1716"
+    ],
+    "doc": [
+     "santiago-1716"
+    ]
+   },
+   {
     "titulo": "Árboles de aficionados, en Geneanet y Geni",
     "dio": "Algunas fechas de los Coello. No enseñan partidas, así que van como probables.",
     "claves": [
@@ -16934,6 +17372,11 @@ window.FAMILIA = {
   "salar": "vida de Fernando Pérez del Pulgar y Ruiz de Molina en la Real Academia de la Historia",
   "arjonilla": "páginas «Historia de Arjonilla» y «Crónica de Arjonilla», de historia local",
   "aficionados": "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
+  "calatrava1862": "pruebas de Alonso Coello y Contreras para la orden de Calatrava, 1862, con las partidas de Jaén, Lucena y Martos copiadas. Archivo Histórico Nacional",
+  "calatrava1920": "pruebas de Ignacio y Alonso Coello de Portugal y Bermúdez de Castro para la orden de Calatrava, 1920, con las partidas de Madrid, Cádiz, Málaga y Granada copiadas. Archivo Histórico Nacional",
+  "allo1774": "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
+  "aguayo": "«Descripción genealógica de la Casa de Aguayo», libro impreso en 1781",
+  "santiago1716": "pruebas de Andrés Pérez de Herrasti para la orden de Santiago, 1716",
   "reyes": "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
   "basemed": "base genealógica de la Fundación Casa Ducal de Medinaceli",
   "necrologio": "«Necrologio nobiliario madrileño del siglo XVIII», de José Miguel de Mayoralgo, revista Hidalguía, 2016 y 2017, con las partidas de entierro",
@@ -18070,7 +18513,7 @@ window.FAMILIA = {
    "ramas": [
     "r1"
    ],
-   "texto": "Tierra, probablemente, de los Bermúdez de Castro, señores de la casa de Allo. La distancia es aproximada, hasta la Costa de la Muerte."
+   "texto": "Tierra de los Bermúdez de Castro, señores de la casa de Allo. La distancia es aproximada, hasta la Costa de la Muerte."
   },
   {
    "id": "malaga",
@@ -18666,47 +19109,47 @@ window.FAMILIA = {
    "paso": "Pedir el pleito, que suele traer las partidas de varias generaciones."
   },
   "francisco-bermudez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "rosalia-rodriguez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "andres-bermudez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "ignacia-castineira": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "juan-antonio-bermudez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "dominga-perez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "lope-bermudez": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "sancha-barba": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "francisco-bermudez-allo": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "juana-becerra": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "pedro-bermudez-allo": {
-   "donde": "El estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
+   "donde": "Archivo diocesano de Santiago de Compostela, y el estudio que escribió {{alonso-coello|Alonso Coello de Portugal}} en 1924",
    "paso": "Preguntar en la familia Coello si alguien guarda una copia."
   },
   "jose-olawlor": {
@@ -18910,44 +19353,44 @@ window.FAMILIA = {
    "paso": "Buscar su partida de bautismo, que da el día en que nació."
   },
   "jose-ignacio-coello-ramirez": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "alonso-coello-gongora": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "ana-ramirez": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "jose-coello-serrano": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "francisca-gongora": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "alonso-coello-arquellada": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "melchora-serrano": {
-   "donde": "Archivo diocesano de Jaén",
-   "paso": "Buscar la partida de bautismo de {{jose-ignacio-coello-ramirez|José Ignacio}}, de 1807, y subir desde ahí."
+   "donde": "Pruebas de Fernando Coello de Portugal para la orden de Santiago, en el Archivo Histórico Nacional",
+   "paso": "Leerlas: es el padre de {{alonso-coello-arquellada|Alonso}} y nombra a los suyos."
   },
   "dolores-contreras-aranda": {
    "donde": "Archivo diocesano de Jaén, parroquias de Martos",
-   "paso": "Buscar la boda de 1825, que nombra a los padres."
+   "paso": "Buscar sus partidas de defunción."
   },
   "alonso-contreras-espejo": {
    "donde": "Archivo diocesano de Jaén, parroquias de Martos",
-   "paso": "Buscar la boda de 1825, que nombra a los padres."
+   "paso": "Buscar sus partidas de defunción."
   },
   "isabel-aranda": {
    "donde": "Archivo diocesano de Jaén, parroquias de Martos",
-   "paso": "Buscar la boda de 1825, que nombra a los padres."
+   "paso": "Buscar sus partidas de defunción."
   },
   "pedro-solis-jimenez": {
    "donde": "Archivo arzobispal de Sevilla",
