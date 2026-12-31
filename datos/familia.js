@@ -4091,13 +4091,14 @@ window.FAMILIA = {
    },
    "boda": {
     "fecha": "1832-01-02",
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "lugar": "granada",
+    "estado": "confirmado por documento",
+    "fuente": "alcantara1855"
    },
    "oficio": {
     "texto": "Marqués del Salar y grande de España. Senador"
    },
-   "historia": "Fue regidor perpetuo de Loja. Al quedarse viudo se casó con una hija del general {{jose-olawlor|José O'Lawlor}}, que también es antepasado nuestro."
+   "historia": "Fue regidor perpetuo de Loja. Al quedarse viudo se casó con una hija del general {{jose-olawlor|José O'Lawlor}}, que también es antepasado nuestro. Se casó dos veces con {{carmen-cordoba-rojas|la misma mujer}}. La primera boda no valía, porque no la hizo el cura que tocaba. El 2 de enero de 1832 fue un cura a su casa y lo repitieron."
   },
   {
    "id": "carmen-cordoba-rojas",
@@ -4115,7 +4116,7 @@ window.FAMILIA = {
    "padre": "cristobal-cordoba-barradas",
    "madre": "carmen-rojas-narvaez",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Era hija del conde de Luque, de la casa de Algarinejo.",
+   "historia": "Era hija del conde de Luque, de la casa de Algarinejo. La bautizaron en Granada, en la parroquia de San Justo y Pastor.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -4151,8 +4152,9 @@ window.FAMILIA = {
    },
    "boda": {
     "fecha": "1798-06-24",
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "alcantara1847"
    },
    "oficio": {
     "texto": "Marqués del Salar. Teniente coronel"
@@ -4163,7 +4165,7 @@ window.FAMILIA = {
      "consejos"
     ]
    },
-   "historia": "A los nueve años entró en el Real Seminario de Nobles de Madrid. Allí apuntaron quiénes eran sus padres. En 1817 era secretario del tribunal de la Inquisición de la Corte."
+   "historia": "A los nueve años entró en el Real Seminario de Nobles de Madrid. Allí apuntaron quiénes eran sus padres. En 1817 era secretario del tribunal de la Inquisición de la Corte. Se casó en la iglesia de San Sebastián de Madrid."
   },
   {
    "id": "soledad-ruiz-molina",
@@ -4183,7 +4185,7 @@ window.FAMILIA = {
     "estado": "probable",
     "fuente": "wikipedia"
    },
-   "historia": "Nació en Madrid. Como su marido era secretario de la Inquisición, en 1817 el tribunal investigó la familia de ella. Por ella llegó a la familia el condado de Clavijo.",
+   "historia": "Nació en Madrid. Como su marido era secretario de la Inquisición, en 1817 el tribunal investigó la familia de ella. Por ella llegó a la familia el condado de Clavijo. Sus padres eran José Manuel Ruiz de Molina, conde de Clavijo, y María de la Concepción Cañaveral.",
    "estados": {
     "que nació en Madrid y con quién se casó": [
      "confirmado por documento",
@@ -4205,7 +4207,7 @@ window.FAMILIA = {
    "apellidos": "Varo y Poblaciones",
    "pareja": "fernando-pulgar-velazquez",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Por ella llegó a la familia el marquesado de Pozoblanco."
+   "historia": "Por ella llegó a la familia el marquesado de Pozoblanco. Nació en Aguilar, en Córdoba."
   },
   {
    "id": "luisa-velazquez",
@@ -8398,15 +8400,15 @@ window.FAMILIA = {
     "lugar": "granada"
    },
    "boda": {
-    "fecha": "1801-08",
+    "fecha": "1801-08-02",
     "lugar": "antequera",
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "estado": "confirmado por documento",
+    "fuente": "alcantara1855"
    },
    "oficio": {
     "texto": "Conde de Luque y marqués de Algarinejo"
    },
-   "historia": "Nació en Guadix, en Granada. Se casó tres veces. {{carmen-rojas-narvaez|María del Carmen}} fue la segunda."
+   "historia": "Nació en Guadix, en Granada. Se casó tres veces. {{carmen-rojas-narvaez|María del Carmen}} fue la segunda. No fue a la boda: en su lugar se puso el padre de la novia. Lo repitieron en Granada un mes después, ya con él. Antes había estado casado con María Antonia del Pulgar."
   },
   {
    "id": "carmen-rojas-narvaez",
@@ -8425,9 +8427,9 @@ window.FAMILIA = {
    "madre": "teresa-narvaez",
    "firme": "luque",
    "nac": {
-    "fecha": "1785",
-    "estado": "probable",
-    "fuente": "wikipedia"
+    "fecha": "1785-07-17",
+    "estado": "confirmado por documento",
+    "fuente": "alcantara1855"
    },
    "def": {
     "fecha": "1812",
@@ -8436,42 +8438,48 @@ window.FAMILIA = {
    },
    "estados": {
     "padres": [
-     "probable",
-     "wikipedia"
+     "confirmado por documento",
+     "alcantara1855"
     ]
-   }
+   },
+   "historia": "Nació en Loja y la bautizaron ese mismo día. Su padrino fue su abuelo, Antonio Narváez."
   },
   {
    "id": "jose-maria-rojas",
-   "nombre": "José María",
+   "nombre": "José",
    "sexo": "h",
    "ap1": "Rojas",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "alcantara1855"
    ],
    "ap2": "del Rosal",
    "apellidos": "Rojas y del Rosal",
    "pareja": "teresa-narvaez",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "alcantara1855",
+   "boda": {
+    "fecha": "1772-08-23"
+   },
+   "historia": "Nació en Antequera y se casó en Loja. Era viudo de María del Consuelo Mondragón. Sus padres eran Pedro Ignacio de Rojas y Antonia del Rosal. En los padrones de Loja está apuntado como noble. Hizo testamento en Antequera el 22 de abril de 1802, estando enfermo. Allí nombra a sus ocho hijos. Algunos lo llaman José María, pero ese era uno de sus hijos."
   },
   {
    "id": "teresa-narvaez",
-   "nombre": "María Teresa",
+   "nombre": "Teresa de Jesús",
    "sexo": "m",
    "ap1": "Narváez",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "wikipedia"
+    "confirmado por documento",
+    "alcantara1855"
    ],
    "ap2": "Chacón",
    "apellidos": "Narváez y Chacón",
    "pareja": "jose-maria-rojas",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "alcantara1855",
+   "historia": "Nació en Loja. Sus padres eran Antonio Narváez Porcel y María Chacón Henestrosa. En los padrones de Loja, su padre está apuntado como noble."
   },
   {
    "id": "francisco-paula-cordoba",
@@ -8490,7 +8498,9 @@ window.FAMILIA = {
    "madre": "vicenta-venegas",
    "firme": "luque",
    "boda": {
-    "fecha": "1754"
+    "fecha": "1754-02-16",
+    "estado": "confirmado por documento",
+    "fuente": "alcantara1855"
    },
    "nac": {
     "fecha": "1739-09-10"
@@ -8503,7 +8513,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Conde de Luque"
    },
-   "historia": "Juntó los títulos de su padre y de su madre: Algarinejo, Cardeñosa, Luque y Valenzuela. Nació en Algarinejo y murió en Loja, en Granada. Su partida de nacimiento se guarda en el Archivo de la Nobleza."
+   "historia": "Juntó los títulos de su padre y de su madre: Algarinejo, Cardeñosa, Luque y Valenzuela. Nació en Algarinejo y murió en Loja, en Granada. Su partida de nacimiento se guarda en el Archivo de la Nobleza. Las bendiciones de su boda fueron en Algarinejo. Enviudó, se casó otra vez con María Josefa Álvarez de Bohórquez y, al final, se hizo sacerdote. Hizo testamento en Loja en 1795."
   },
   {
    "id": "leonor-barradas",
@@ -8521,7 +8531,8 @@ window.FAMILIA = {
    "firme": "luque",
    "def": {
     "fecha": "1763"
-   }
+   },
+   "historia": "Nació en Guadix. Sus padres eran Antonio Barradas e Inés Henestrosa, marqueses de Cortes."
   },
   {
    "id": "cristobal-cordoba-ordonez",
@@ -16221,6 +16232,42 @@ window.FAMILIA = {
    "ramas": [
     "r1"
    ],
+   "id": "alcantara-1855",
+   "anio": 1855,
+   "fecha": "De 1847 a 1855",
+   "titulo": "Los marqueses del Salar entran en Alcántara",
+   "personas": [
+    "fernando-pulgar-ruiz",
+    "carmen-cordoba-rojas",
+    "fernando-pulgar-varo",
+    "soledad-ruiz-molina",
+    "joaquina-varo",
+    "cristobal-cordoba-barradas",
+    "carmen-rojas-narvaez",
+    "jose-maria-rojas",
+    "teresa-narvaez",
+    "francisco-paula-cordoba",
+    "leonor-barradas"
+   ],
+   "fuente": [
+    "alcantara1855",
+    "alcantara1847"
+   ],
+   "que": "Dos hombres de la casa del Salar, tío y sobrino, tuvieron que probar quiénes eran sus antepasados. Copiaron las partidas de las iglesias.",
+   "procede": "Archivo Histórico Nacional, Órdenes Militares, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nUnos caballeros viajaron a Antequera, Loja, Algarinejo y Granada a buscar los libros.\n\nBodas:\n24 de junio de 1798, en Madrid: Fernando María Pérez del Pulgar y María de la Soledad Ruiz de Molina.\n2 de agosto de 1801, en Antequera: Cristóbal, conde de Luque, y María del Carmen Rojas. Él no estaba y se casó por poder.\n23 de agosto de 1772, en Loja: José de Rojas y Teresa Narváez.\n16 de febrero de 1754, en Algarinejo: bendiciones de Francisco de Paula Fernández de Córdoba y Leonor Barradas.\n\nBautismo:\n17 de julio de 1785, en Loja: María del Carmen Rojas.\n\nTestamento:\n22 de abril de 1802, en Antequera: José de Rojas. Nombra a su mujer, a sus ocho hijos, a sus padres y a sus cuatro abuelos."
+    },
+    {
+     "texto": "La boda que no valía:\n\nFernando Pérez del Pulgar y María del Carmen Fernández de Córdoba ya estaban casados. Pero no los había casado su propio cura, así que la boda era nula, aunque ellos lo habían hecho de buena fe.\n\nEl 2 de enero de 1832 el cura fue a su casa de Granada, se lo explicó, y volvieron a dar el sí delante de tres testigos.\n\nTambién miraron los padrones de Loja. El conde de Luque, Antonio Narváez y José de Rojas están apuntados como nobles."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1"
+   ],
    "id": "calatrava-1862",
    "anio": 1862,
    "fecha": "Noviembre de 1862",
@@ -17444,6 +17491,18 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Pruebas de la orden de Alcántara de los Pérez del Pulgar, 1847 y 1855",
+    "autor": "Archivo Histórico Nacional, FamilySearch",
+    "dio": "Las bodas y bautismos de los marqueses del Salar, los condes de Luque y los Rojas.",
+    "claves": [
+     "alcantara1855",
+     "alcantara1847"
+    ],
+    "doc": [
+     "alcantara-1855"
+    ]
+   },
+   {
     "titulo": "Extracto de nobleza de los Pérez de Herrasti, hacia 1716",
     "autor": "Dos copias en un archivo de Écija, FamilySearch",
     "dio": "La línea entera desde {{domingo-herrasti|Domingo}} hasta {{andres-faustino-herrasti|Andrés Faustino}}.",
@@ -17518,6 +17577,8 @@ window.FAMILIA = {
   "allo1774": "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
   "anales1888": "«Anales de la nobleza de España», anuario de 1888, páginas 195 a 197",
   "aguayo": "«Descripción genealógica de la Casa de Aguayo», libro impreso en 1781",
+  "alcantara1855": "pruebas de Fernando Pérez del Pulgar para la orden de Alcántara, 1855, con las partidas de Loja, Antequera, Algarinejo y Granada copiadas. Archivo Histórico Nacional",
+  "alcantara1847": "pruebas de José Pérez del Pulgar para la orden de Alcántara, 1847, con las partidas de Madrid y Granada copiadas. Archivo Histórico Nacional",
   "extracto1716": "extracto de nobleza que Andrés Pérez de Herrasti presentó hacia 1716, dos copias en un archivo de Écija",
   "santiago1716": "pruebas de Andrés Pérez de Herrasti para la orden de Santiago, 1716",
   "reyes": "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
