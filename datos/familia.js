@@ -3731,6 +3731,10 @@ window.FAMILIA = {
     "padres": [
      "probable",
      "heraldica"
+    ],
+    "su padre": [
+     "confirmado por documento",
+     "extracto1716"
     ]
    },
    "nac": {
@@ -3799,6 +3803,10 @@ window.FAMILIA = {
     "padres": [
      "probable",
      "heraldica"
+    ],
+    "su padre": [
+     "confirmado por documento",
+     "extracto1716"
     ]
    },
    "nac": {
@@ -3850,27 +3858,34 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "extracto1716"
    ],
    "ap2": "Gadea",
    "apellidos": "Pérez de Herrasti y Gadea",
    "pareja": "juana-maldonado",
    "padre": "juan-herrasti-vera",
    "madre": "leonor-gadea",
-   "enlace": "probable",
+   "firme": "extracto1716",
    "nac": {
-    "fecha": "1568"
+    "fecha": "1568",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1608-02-06"
+    "fecha": "1608-02-06",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "lugares": [
     "granada"
-   ]
+   ],
+   "historia": "Un papel de 1716 dice que era hijo de {{juan-herrasti-vera|Juan}} y de {{leonor-gadea|Leonor de Gadea}}."
   },
   {
    "id": "juana-maldonado",
@@ -3894,28 +3909,48 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "extracto1716"
    ],
    "ap2": "Vera",
    "apellidos": "Pérez de Herrasti y Vera",
    "pareja": "leonor-gadea",
    "padre": "domingo-herrasti",
    "madre": "francisca-vera",
-   "enlace": "probable",
+   "firme": "extracto1716",
    "nac": {
-    "fecha": "1534"
+    "fecha": "1534",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1579"
+    "fecha": "1579",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "oficio": {
-    "texto": "Señor de Domingo Pérez"
+    "texto": "Señor de Domingo Pérez",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "lugares": [
     "granada"
    ],
-   "historia": "Tenía una gran biblioteca. Hay una duda: su padre habría tenido 84 años cuando él nació. Puede que falte una generación."
+   "historia": "Fue uno de los primeros caballeros veinticuatro de Granada. Tenía una gran biblioteca. El año en que nació no cuadra: su hermano Francisco ya era veinticuatro en 1542.",
+   "estados": {
+    "padres": [
+     "probable",
+     "heraldica"
+    ],
+    "su padre": [
+     "confirmado por documento",
+     "extracto1716"
+    ],
+    "biblioteca": [
+     "probable",
+     "heraldica"
+    ]
+   }
   },
   {
    "id": "leonor-gadea",
@@ -3924,13 +3959,15 @@ window.FAMILIA = {
    "ap1": "Gadea",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "extracto1716"
    ],
    "pareja": "juan-herrasti-vera",
-   "enlace": "probable",
+   "firme": "extracto1716",
    "def": {
-    "fecha": "1569"
+    "fecha": "1569",
+    "estado": "probable",
+    "fuente": "heraldica"
    }
   },
   {
@@ -3940,24 +3977,38 @@ window.FAMILIA = {
    "ap1": "Pérez de Herrasti",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "heraldica"
+    "confirmado por documento",
+    "extracto1716"
    ],
    "pareja": "francisca-vera",
    "padre": "martin-herrasti",
    "madre": "maria-ipinza",
-   "enlace": "probable",
+   "firme": "extracto1716",
    "nac": {
     "fecha": "1450",
-    "lugar": "azcoitia"
+    "lugar": "azcoitia",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "def": {
-    "fecha": "1535-05-05"
+    "fecha": "1535-05-05",
+    "estado": "probable",
+    "fuente": "heraldica"
    },
    "lugares": [
     "granada"
    ],
-   "historia": "Luchó con los Reyes Católicos en la toma de Granada. Le dieron tierras, y allí fundó el pueblo que lleva su nombre, Domingo Pérez. Las fechas no casan bien con las de su hijo Juan ni con las de su mujer."
+   "historia": "Los Reyes Católicos le dieron tierras por servirles, y allí nació el pueblo que lleva su nombre, Domingo Pérez. Fue contador general del Reino de Granada y el primer jurado de la parroquia de San Pedro y San Pablo. Luchó en la toma de Granada.",
+   "estados": {
+    "padres": [
+     "probable",
+     "heraldica"
+    ],
+    "toma de Granada": [
+     "probable",
+     "heraldica"
+    ]
+   }
   },
   {
    "id": "francisca-vera",
@@ -3976,7 +4027,7 @@ window.FAMILIA = {
    "def": {
     "fecha": "1593"
    },
-   "historia": "Fue doncella de la duquesa de Sessa. Murió 58 años después que su marido: es otra pista de que puede faltar una generación."
+   "historia": "Fue doncella de la duquesa de Sessa. Murió 58 años después que su marido. Alguna de esas fechas tiene que estar mal."
   },
   {
    "id": "martin-herrasti",
@@ -16349,6 +16400,35 @@ window.FAMILIA = {
    "ramas": [
     "r2"
    ],
+   "id": "extracto-1716",
+   "anio": 1716,
+   "fecha": "Hacia 1716",
+   "titulo": "La línea de los Pérez de Herrasti",
+   "personas": [
+    "andres-faustino-herrasti",
+    "juan-manuel-herrasti",
+    "andres-herrasti-alcocer",
+    "juan-herrasti-maldonado",
+    "andres-herrasti-gadea",
+    "juan-herrasti-vera",
+    "leonor-gadea",
+    "domingo-herrasti"
+   ],
+   "fuente": [
+    "extracto1716"
+   ],
+   "que": "Une de padres a hijos a seis generaciones, hasta {{domingo-herrasti|Domingo}}, el que dio nombre al pueblo.",
+   "procede": "Extracto impreso para sus pruebas de Santiago, copiado a mano dos veces. Archivo de Écija, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nAndrés Faustino contó quiénes eran sus antepasados por línea de varón.\n\nSu padre, Juan. Su abuelo, Andrés, capitán de la Armada. Su segundo abuelo, Juan, caballero de Calatrava y alguacil mayor. Su tercer abuelo, Andrés. Su cuarto abuelo, Juan, casado con Leonor de Gadea. Y su quinto abuelo, Domingo.\n\nA Domingo los Reyes Católicos le dieron unas tierras por sus servicios. El lugar tomó su nombre, Domingo Pérez.\n\nAllí había una fuente de 1542 con el nombre de Francisco, otro hijo de Domingo.\n\nEs lo que decía la propia familia para entrar en la orden."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r2"
+   ],
    "id": "santiago-1716",
    "anio": 1716,
    "fecha": "1716",
@@ -17364,6 +17444,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Extracto de nobleza de los Pérez de Herrasti, hacia 1716",
+    "autor": "Dos copias en un archivo de Écija, FamilySearch",
+    "dio": "La línea entera desde {{domingo-herrasti|Domingo}} hasta {{andres-faustino-herrasti|Andrés Faustino}}.",
+    "claves": [
+     "extracto1716"
+    ],
+    "doc": [
+     "extracto-1716"
+    ]
+   },
+   {
     "titulo": "Pruebas de la orden de Santiago de Andrés Pérez de Herrasti, 1716",
     "autor": "Archivo Histórico Nacional, FamilySearch",
     "dio": "Los padres, abuelos y un bisabuelo de {{andres-faustino-herrasti|Andrés Faustino}}.",
@@ -17427,6 +17518,7 @@ window.FAMILIA = {
   "allo1774": "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
   "anales1888": "«Anales de la nobleza de España», anuario de 1888, páginas 195 a 197",
   "aguayo": "«Descripción genealógica de la Casa de Aguayo», libro impreso en 1781",
+  "extracto1716": "extracto de nobleza que Andrés Pérez de Herrasti presentó hacia 1716, dos copias en un archivo de Écija",
   "santiago1716": "pruebas de Andrés Pérez de Herrasti para la orden de Santiago, 1716",
   "reyes": "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
   "basemed": "base genealógica de la Fundación Casa Ducal de Medinaceli",
