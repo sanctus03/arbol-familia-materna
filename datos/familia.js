@@ -898,7 +898,7 @@ window.FAMILIA = {
    "ap2": "Vasco",
    "apellidos": "Pérez de Herrasti y Vasco",
    "sexo": "m",
-   "padre": "juan-perez-herrasti",
+   "padre": "jose-perez-herrasti",
    "madre": "joaquina-vasco",
    "pareja": "fernando-contreras-padre",
    "vida": "fallecido",
@@ -913,14 +913,14 @@ window.FAMILIA = {
     "fuente": "anales1888"
    },
    "notaVida": "No tenemos la fecha de su muerte. Aún vivía a finales de 1939.",
-   "historia": "Un libro de 1888 dice que su padre no era {{juan-perez-herrasti|Juan}}, sino su hermano José. Cuadra: Juan murió antes de nacer ella, y su viuda, {{joaquina-vasco|Joaquina}}, se casó con José en 1850. Los abuelos son los mismos.",
+   "historia": "Durante un tiempo pusimos como padre a {{juan-perez-herrasti|Juan}}. Era un error: Juan murió cinco años antes de nacer ella. Su viuda, {{joaquina-vasco|Joaquina}}, se casó en 1850 con el hermano de él, {{jose-perez-herrasti|José}}.",
    "estados": {
     "madre": [
      "confirmado por documento",
      "anales1888"
     ],
     "padres": [
-     "sin confirmar",
+     "confirmado por documento",
      "anales1888"
     ],
     "pareja": [
@@ -1221,7 +1221,7 @@ window.FAMILIA = {
      "anales1888"
     ]
    },
-   "historia": "La Academia de la Historia dice que era de Granada, no de Arjona. Era hermana de {{juan-perez-herrasti|Juan}} y de José. Su hijo {{fernando-contreras-padre|Fernando}} se casó con su prima hermana {{francisca-perez-herrasti|Francisca}}."
+   "historia": "La Academia de la Historia dice que era de Granada, no de Arjona. Era hermana de {{juan-perez-herrasti|Juan}} y de {{jose-perez-herrasti|José}}. Su hijo {{fernando-contreras-padre|Fernando}} se casó con su prima hermana {{francisca-perez-herrasti|Francisca}}."
   },
   {
    "id": "juan-perez-herrasti",
@@ -1232,9 +1232,7 @@ window.FAMILIA = {
    "sexo": "h",
    "padre": "antonio-perez-herrasti",
    "madre": "josefa-recio",
-   "pareja": "joaquina-vasco",
    "vida": "fallecido",
-   "enlace": "probable",
    "base": [
     "confirmado por documento",
     "anales1888"
@@ -1246,10 +1244,7 @@ window.FAMILIA = {
    "def": {
     "fecha": "1847-02-02"
    },
-   "boda": {
-    "fecha": "1841"
-   },
-   "historia": "Era hermano de {{rita-perez-herrasti|Rita}}. Otra genealogía dice que murió un año después, en 1848. En los dos casos murió antes de nacer {{francisca-perez-herrasti|Francisca}}, así que no puede ser su padre: lo sería su hermano José, segundo marido de {{joaquina-vasco|Joaquina}}. Con Juan, Joaquina tuvo otra hija, Josefa, en 1842."
+   "historia": "Era hermano de {{rita-perez-herrasti|Rita}} y de {{jose-perez-herrasti|José}}. Se casó en 1841 con {{joaquina-vasco|Joaquina Vasco}} y tuvieron una hija, Josefa, en 1842. Cuando murió, Joaquina se casó con José. Otra genealogía dice que murió un año después, en 1848."
   },
   {
    "id": "joaquina-vasco",
@@ -1258,7 +1253,9 @@ window.FAMILIA = {
    "ap2": "Vasco",
    "apellidos": "Vasco y Vasco",
    "sexo": "m",
-   "pareja": "juan-perez-herrasti",
+   "padre": "francisco-jose-vasco",
+   "madre": "maria-francisca-vasco",
+   "pareja": "jose-perez-herrasti",
    "vida": "fallecido",
    "base": [
     "confirmado por documento",
@@ -1271,7 +1268,7 @@ window.FAMILIA = {
    "def": {
     "fecha": "1857-11-23"
    },
-   "historia": "Se casó dos veces, con dos hermanos: con {{juan-perez-herrasti|Juan}} en 1841 y, ya viuda, con José en 1850. Era hija de Francisco José Vasco de la Rocha, maestrante de Ronda, y de María Francisca Vasco y Barrios, tercera condesa de la Conquista de las Islas Batanes."
+   "historia": "Se casó dos veces, con dos hermanos: con {{juan-perez-herrasti|Juan}} en 1841 y, ya viuda, con {{jose-perez-herrasti|José}} en 1850."
   },
   {
    "id": "manuel-francisco-solis",
@@ -1748,7 +1745,7 @@ window.FAMILIA = {
     "estado": "confirmado por documento",
     "fuente": "anales1888"
    },
-   "historia": "Un libro de 1781 lo nombra, cuando era un niño. Descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su nieta {{francisca-perez-herrasti|Francisca}}, hija de uno de sus hijos.",
+   "historia": "Un libro de 1781 lo nombra, cuando era un niño. Descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su nieta {{francisca-perez-herrasti|Francisca}}, hija de {{jose-perez-herrasti|José}}.",
    "estados": {
     "su mujer y sus hijos": [
      "confirmado por documento",
@@ -2586,13 +2583,15 @@ window.FAMILIA = {
    "ap2": "Gutiérrez",
    "apellidos": "Blasco y Gutiérrez",
    "pareja": "domingo-bermudez",
+   "padre": "francisco-javier-blasco",
+   "madre": "josefa-gutierrez-cadiz",
    "def": {
     "fecha": "1801-04-17",
     "lugar": "cadiz",
     "estado": "confirmado por documento",
     "fuente": "calatrava1920"
    },
-   "historia": "Sus padres eran Francisco Javier de Blasco y María Josefa Gutiérrez. Murió con 40 años, en la plaza de Viudas.",
+   "historia": "Murió con 40 años, en la plaza de Viudas.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -2939,6 +2938,8 @@ window.FAMILIA = {
    "ap2": "Posse de Insúa",
    "apellidos": "Rodríguez de Lema y Posse de Insúa",
    "pareja": "francisco-bermudez",
+   "padre": "fernando-rodriguez-lema",
+   "madre": "antonia-pose",
    "notaVida": "No tenemos sus fechas.",
    "firme": "allo1774",
    "lugares": [
@@ -2982,6 +2983,8 @@ window.FAMILIA = {
    "ap2": "Carrera",
    "apellidos": "Castiñeira y Carrera",
    "pareja": "andres-bermudez",
+   "padre": "martin-castineira",
+   "madre": "maria-andrade",
    "notaVida": "No tenemos sus fechas.",
    "firme": "allo1774",
    "lugares": [
@@ -3214,6 +3217,7 @@ window.FAMILIA = {
    "apellidos": "Caballero y Crooke",
    "pareja": "jose-olawlor",
    "padre": "juan-caballero",
+   "madre": "carmen-crooke",
    "nac": {
     "fecha": "1798",
     "aprox": true,
@@ -3242,6 +3246,7 @@ window.FAMILIA = {
     "confirmado por documento",
     "calatrava1920"
    ],
+   "pareja": "carmen-crooke",
    "notaVida": "No tenemos sus fechas.",
    "firme": "calatrava1920",
    "lugares": [
@@ -3640,6 +3645,8 @@ window.FAMILIA = {
    "ap2": "Pérez de Herrasti",
    "apellidos": "Ortega y Pérez de Herrasti",
    "pareja": "andres-faustino-herrasti",
+   "padre": "pedro-ortega",
+   "madre": "elvira-herrasti",
    "firme": "aguayo",
    "nac": {
     "fecha": "1676",
@@ -3650,8 +3657,7 @@ window.FAMILIA = {
     "fecha": "1731",
     "estado": "probable",
     "fuente": "heraldica"
-   },
-   "historia": "Sus padres eran Pedro de Ortega Ponce de León y Elvira Antonia Pérez de Herrasti."
+   }
   },
   {
    "id": "juan-manuel-herrasti",
@@ -3698,6 +3704,8 @@ window.FAMILIA = {
    "ap2": "Gadea",
    "apellidos": "Afán de Rivera y Gadea",
    "pareja": "juan-manuel-herrasti",
+   "padre": "gaspar-afan",
+   "madre": "juana-gadea",
    "firme": "santiago1716",
    "nac": {
     "fecha": "1662",
@@ -3708,8 +3716,7 @@ window.FAMILIA = {
     "fecha": "1705",
     "estado": "probable",
     "fuente": "heraldica"
-   },
-   "historia": "Sus padres eran Gaspar Afán de Ribera, caballero de Santiago, y Juana de Gadea Bazán."
+   }
   },
   {
    "id": "andres-herrasti-alcocer",
@@ -4180,13 +4187,19 @@ window.FAMILIA = {
    "ap2": "Cañaveral",
    "apellidos": "Ruiz de Molina y Cañaveral",
    "pareja": "fernando-pulgar-varo",
+   "padre": "jose-manuel-ruiz-molina",
+   "madre": "concepcion-canaveral",
    "def": {
     "fecha": "1847",
     "estado": "probable",
     "fuente": "wikipedia"
    },
-   "historia": "Nació en Madrid. Como su marido era secretario de la Inquisición, en 1817 el tribunal investigó la familia de ella. Por ella llegó a la familia el condado de Clavijo. Sus padres eran José Manuel Ruiz de Molina, conde de Clavijo, y María de la Concepción Cañaveral.",
+   "historia": "Nació en Madrid. Como su marido era secretario de la Inquisición, en 1817 el tribunal investigó la familia de ella. Por ella llegó a la familia el condado de Clavijo.",
    "estados": {
+    "padres": [
+     "confirmado por documento",
+     "alcantara1847"
+    ],
     "que nació en Madrid y con quién se casó": [
      "confirmado por documento",
      "consejos"
@@ -4222,8 +4235,10 @@ window.FAMILIA = {
    "ap2": "Contreras",
    "apellidos": "Velázquez de Carvajal y Contreras",
    "pareja": "fernando-pulgar-cordoba",
+   "padre": "melchor-velazquez",
+   "madre": "blanca-contreras",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Por ella llegó a la familia el condado de la Maseguilla. Sus padres eran Melchor Velázquez, primer conde de la Maseguilla, y Blanca de Contreras.",
+   "historia": "Por ella llegó a la familia el condado de la Maseguilla.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -4318,6 +4333,7 @@ window.FAMILIA = {
    "apellidos": "Pérez del Pulgar y Echevarría",
    "pareja": "rosalia-cordoba",
    "padre": "fernan-pulgar-zubiaurre",
+   "madre": "angela-echavarria",
    "firme": "aguayo",
    "def": {
     "fecha": "1746-09-26",
@@ -4344,6 +4360,8 @@ window.FAMILIA = {
    "ap2": "Fernández de Córdoba",
    "apellidos": "Fernández de Córdoba y Fernández de Córdoba",
    "pareja": "fernando-pulgar-echevarria",
+   "padre": "jose-cordoba-aguilar",
+   "madre": "maria-cordoba-teba",
    "notaVida": "No tenemos sus fechas.",
    "firme": "aguayo",
    "historia": "Era la única hija de José de Córdoba y Aguilar, señor de Teba, y de María de Córdoba."
@@ -4360,6 +4378,7 @@ window.FAMILIA = {
    ],
    "ap2": "Zubiaurre",
    "apellidos": "Pérez del Pulgar y Zubiaurre",
+   "pareja": "angela-echavarria",
    "padre": "juan-fernando-pulgar",
    "madre": "paula-zubiaurre",
    "notaVida": "No tenemos sus fechas.",
@@ -4611,11 +4630,13 @@ window.FAMILIA = {
    "ap2": "Uribe",
    "apellidos": "Ramírez y Uribe",
    "pareja": "alonso-coello-gongora",
+   "padre": "francisco-ramirez-rico",
+   "madre": "juana-uribe",
    "firme": "calatrava1862",
    "nac": {
     "fecha": "1764-12-10"
    },
-   "historia": "Nació en Lucena. Sus padres eran Francisco de Paula Ramírez Rico, regidor de Antequera, y Juana Antonia de Uribe y Buenache. Murió antes que su marido."
+   "historia": "Nació en Lucena. Murió antes que su marido."
   },
   {
    "id": "jose-coello-serrano",
@@ -4656,9 +4677,11 @@ window.FAMILIA = {
    "ap2": "Coello",
    "apellidos": "Góngora y Coello",
    "pareja": "jose-coello-serrano",
+   "padre": "pedro-jose-gongora",
+   "madre": "francisca-coello-arquellada",
    "notaVida": "No tenemos sus fechas.",
    "firme": "calatrava1862",
-   "historia": "Nació en Alcalá la Real. Sus padres eran Pedro José de Góngora y Gadea y Francisca Coello de Portugal y Arquellada. Su madre lleva los mismos apellidos que su suegro: puede que se casara con un primo. En 1807 fue la madrina de su nieto {{jose-ignacio-coello-ramirez|José Ignacio}}."
+   "historia": "Nació en Alcalá la Real. Su madre lleva los mismos apellidos que su suegro: puede que se casara con un primo. En 1807 fue la madrina de su nieto {{jose-ignacio-coello-ramirez|José Ignacio}}."
   },
   {
    "id": "alonso-coello-arquellada",
@@ -4673,6 +4696,8 @@ window.FAMILIA = {
    "ap2": "Arquellada",
    "apellidos": "Coello de Portugal y Arquellada",
    "pareja": "melchora-serrano",
+   "padre": "fernando-coello-vilches",
+   "madre": "isabel-arquellada",
    "firme": "calatrava1862",
    "nac": {
     "fecha": "1682-08-20",
@@ -4687,7 +4712,7 @@ window.FAMILIA = {
     "estado": "probable",
     "fuente": "aficionados"
    },
-   "historia": "Se casó con 14 años. Hizo testamento en 1749. Sus padres eran Fernando Coello de Portugal, caballero de Santiago, e Isabel Teresa de Arquellada. En 1709 fue alcalde de la Santa Hermandad por los nobles.",
+   "historia": "Se casó con 14 años. Hizo testamento en 1749. En 1709 fue alcalde de la Santa Hermandad por los nobles.",
    "estados": {
     "veinticuatro de Jaén": [
      "confirmado por documento",
@@ -4708,12 +4733,14 @@ window.FAMILIA = {
    "ap2": "Contreras",
    "apellidos": "Serrano y Contreras",
    "pareja": "alonso-coello-arquellada",
+   "padre": "alonso-serrano",
+   "madre": "leonor-contreras-torres",
    "notaVida": "No tenemos sus fechas.",
    "firme": "calatrava1862",
    "lugares": [
     "arjonilla"
    ],
-   "historia": "Nació en Arjonilla. Por su familia llegaron allí los Coello. Sus padres eran Alonso Serrano y Leonor de Contreras Torres. Murió antes de 1749.",
+   "historia": "Nació en Arjonilla. Por su familia llegaron allí los Coello. Murió antes de 1749.",
    "estados": {
     "los Coello en Arjonilla": [
      "probable",
@@ -4734,6 +4761,8 @@ window.FAMILIA = {
    "ap2": "Espejo",
    "apellidos": "Contreras y Espejo",
    "pareja": "isabel-aranda",
+   "padre": "alonso-contreras-duran",
+   "madre": "josefa-espejo",
    "notaVida": "No tenemos sus fechas.",
    "firme": "rahmas",
    "boda": {
@@ -4745,7 +4774,13 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Primer vizconde de Begíjar"
    },
-   "historia": "Fue regidor de Loja. La Academia de la Historia dice que murió en Martos en 1875, pero en 1818 ya sale otro vizconde de Begíjar. No cuadra, y por eso no ponemos la fecha. Nació en Loja. Sus padres eran Alonso María de Contreras, alcaide del castillo de Loja, y Josefa de Espejo."
+   "historia": "Fue regidor de Loja. La Academia de la Historia dice que murió en Martos en 1875, pero en 1818 ya sale otro vizconde de Begíjar. No cuadra, y por eso no ponemos la fecha. Nació en Loja.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "calatrava1862"
+    ]
+   }
   },
   {
    "id": "isabel-aranda",
@@ -4760,9 +4795,17 @@ window.FAMILIA = {
    "ap2": "Salazar",
    "apellidos": "Aranda y Salazar",
    "pareja": "alonso-contreras-espejo",
+   "padre": "juan-jose-aranda",
+   "madre": "francisca-salazar",
    "notaVida": "No tenemos sus fechas.",
    "firme": "rahmas",
-   "historia": "Era de la Orden de Damas Nobles de la Reina María Luisa. Nació en Jaén. Sus padres eran Juan José de Aranda, señor de la Montillana, y Francisca de Paula Salazar."
+   "historia": "Era de la Orden de Damas Nobles de la Reina María Luisa. Nació en Jaén.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "calatrava1862"
+    ]
+   }
   },
   {
    "id": "pedro-solis-jimenez",
@@ -8457,12 +8500,14 @@ window.FAMILIA = {
    "ap2": "del Rosal",
    "apellidos": "Rojas y del Rosal",
    "pareja": "teresa-narvaez",
+   "padre": "pedro-ignacio-rojas",
+   "madre": "antonia-rosal",
    "notaVida": "No tenemos sus fechas.",
    "firme": "alcantara1855",
    "boda": {
     "fecha": "1772-08-23"
    },
-   "historia": "Nació en Antequera y se casó en Loja. Era viudo de María del Consuelo Mondragón. Sus padres eran Pedro Ignacio de Rojas y Antonia del Rosal. En los padrones de Loja está apuntado como noble. Hizo testamento en Antequera el 22 de abril de 1802, estando enfermo. Allí nombra a sus ocho hijos. Algunos lo llaman José María, pero ese era uno de sus hijos."
+   "historia": "Nació en Antequera y se casó en Loja. Era viudo de María del Consuelo Mondragón. En los padrones de Loja está apuntado como noble. Hizo testamento en Antequera el 22 de abril de 1802, estando enfermo. Allí nombra a sus ocho hijos. Algunos lo llaman José María, pero ese era uno de sus hijos."
   },
   {
    "id": "teresa-narvaez",
@@ -8477,9 +8522,11 @@ window.FAMILIA = {
    "ap2": "Chacón",
    "apellidos": "Narváez y Chacón",
    "pareja": "jose-maria-rojas",
+   "padre": "antonio-narvaez-porcel",
+   "madre": "maria-chacon",
    "notaVida": "No tenemos sus fechas.",
    "firme": "alcantara1855",
-   "historia": "Nació en Loja. Sus padres eran Antonio Narváez Porcel y María Chacón Henestrosa. En los padrones de Loja, su padre está apuntado como noble."
+   "historia": "Nació en Loja. En los padrones de Loja, su padre está apuntado como noble."
   },
   {
    "id": "francisco-paula-cordoba",
@@ -8528,11 +8575,19 @@ window.FAMILIA = {
    "ap2": "Fernández de Henestrosa",
    "apellidos": "Pérez de Barradas y Fernández de Henestrosa",
    "pareja": "francisco-paula-cordoba",
+   "padre": "antonio-barradas",
+   "madre": "ines-henestrosa",
    "firme": "luque",
    "def": {
     "fecha": "1763"
    },
-   "historia": "Nació en Guadix. Sus padres eran Antonio Barradas e Inés Henestrosa, marqueses de Cortes."
+   "historia": "Nació en Guadix.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "alcantara1855"
+    ]
+   }
   },
   {
    "id": "cristobal-cordoba-ordonez",
@@ -12932,9 +12987,11 @@ window.FAMILIA = {
    "ap2": "Ursúa",
    "apellidos": "Ramírez de Carrizosa y Ursúa",
    "pareja": "andres-madariaga-iii",
+   "padre": "juan-ramirez-carrizosa",
+   "madre": "ana-ursua",
    "notaVida": "No tenemos sus fechas.",
    "firme": "aguayo",
-   "historia": "Era la segunda mujer de {{andres-madariaga-iii|Andrés Pantaleón}}. Sus padres eran Juan Ramírez de Carrizosa y Ana Isidra de Ursúa."
+   "historia": "Era la segunda mujer de {{andres-madariaga-iii|Andrés Pantaleón}}."
   },
   {
    "id": "francisco-madariaga",
@@ -12981,8 +13038,16 @@ window.FAMILIA = {
     "consejos"
    ],
    "pareja": "francisco-madariaga",
+   "padre": "alonso-marmolejo",
+   "madre": "isabel-ortiz-melgarejo",
    "notaVida": "No tenemos sus fechas.",
-   "firme": "consejos"
+   "firme": "consejos",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "aguayo"
+    ]
+   }
   },
   {
    "id": "andres-madariaga-iturbe",
@@ -12997,6 +13062,8 @@ window.FAMILIA = {
    "ap2": "Iturbe",
    "apellidos": "Madariaga y Iturbe",
    "pareja": "catalina-gaviria",
+   "padre": "santos-madariaga",
+   "madre": "magdalena-iturbe",
    "notaVida": "No tenemos sus fechas.",
    "firme": "aguayo",
    "boda": {
@@ -13004,7 +13071,7 @@ window.FAMILIA = {
     "estado": "probable",
     "fuente": "wikipedia"
    },
-   "historia": "Fue caballero de Santiago. Sus padres eran Santos de Madariaga y Magdalena de Iturbe."
+   "historia": "Fue caballero de Santiago."
   },
   {
    "id": "catalina-gaviria",
@@ -14886,6 +14953,1494 @@ window.FAMILIA = {
    "def": {
     "fecha": "1720"
    }
+  },
+  {
+   "id": "jose-perez-herrasti",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Pérez de Herrasti",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "anales1888"
+   ],
+   "ap2": "Recio-Chacón",
+   "apellidos": "Pérez de Herrasti y Recio-Chacón",
+   "pareja": "joaquina-vasco",
+   "padre": "antonio-perez-herrasti",
+   "madre": "josefa-recio",
+   "nac": {
+    "fecha": "1808-05-01",
+    "lugar": "arjona"
+   },
+   "boda": {
+    "fecha": "1850"
+   },
+   "oficio": {
+    "texto": "Maestrante de Granada"
+   },
+   "notaVida": "No tenemos la fecha de su muerte. Se quedó viudo en 1857.",
+   "historia": "Era el hermano mayor de {{juan-perez-herrasti|Juan}}. Cuando Juan murió, se casó con su viuda, {{joaquina-vasco|Joaquina}}. Tuvieron dos hijas: Antonia, en 1851, y {{francisca-perez-herrasti|Francisca}}, en 1852."
+  },
+  {
+   "id": "francisco-jose-vasco",
+   "nombre": "Francisco José",
+   "sexo": "h",
+   "ap1": "Vasco",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "anales1888"
+   ],
+   "ap2": "de la Rocha",
+   "apellidos": "Vasco de la Rocha",
+   "pareja": "maria-francisca-vasco",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "malaga"
+   ],
+   "oficio": {
+    "texto": "Maestrante de Ronda"
+   },
+   "historia": "Se casó con una sobrina suya, {{maria-francisca-vasco|María Francisca}}."
+  },
+  {
+   "id": "maria-francisca-vasco",
+   "nombre": "María Francisca",
+   "sexo": "m",
+   "ap1": "Vasco",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "anales1888"
+   ],
+   "ap2": "Barrios",
+   "apellidos": "Vasco y Barrios",
+   "pareja": "francisco-jose-vasco",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "malaga"
+   ],
+   "oficio": {
+    "texto": "Tercera condesa de la Conquista de las Islas Batanes"
+   },
+   "historia": "Era sobrina de su marido. Las Batanes son unas islas de Filipinas."
+  },
+  {
+   "id": "fernando-coello-vilches",
+   "nombre": "Fernando",
+   "sexo": "h",
+   "ap1": "Coello de Portugal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Vilches",
+   "apellidos": "Coello de Portugal y Vilches",
+   "pareja": "isabel-arquellada",
+   "padre": "juan-coello-sotomayor",
+   "madre": "ines-vilches",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1678-11-27",
+    "lugar": "jaen"
+   },
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Caballero de Santiago. Alguacil mayor de la Inquisición"
+   },
+   "historia": "Se casó en la parroquia de San Bartolomé de Jaén. Era viudo de Gerónima Méndez de Pineda."
+  },
+  {
+   "id": "isabel-arquellada",
+   "nombre": "Isabel Teresa",
+   "sexo": "m",
+   "ap1": "Arquellada",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Guzmán",
+   "apellidos": "Arquellada y Guzmán",
+   "pareja": "fernando-coello-vilches",
+   "padre": "alonso-arquellada",
+   "madre": "maria-contreras-mesia",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Antes había estado casada con Pedro de Contreras, caballero de Calatrava."
+  },
+  {
+   "id": "juan-coello-sotomayor",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Coello de Portugal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Sotomayor",
+   "apellidos": "Coello de Portugal y Sotomayor",
+   "pareja": "ines-vilches",
+   "padre": "diego-coello",
+   "madre": "francisca-sotomayor",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Otro hijo suyo, Diego, entró en la orden de Calatrava en 1667.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "calatrava1667"
+    ]
+   }
+  },
+  {
+   "id": "ines-vilches",
+   "nombre": "Inés",
+   "sexo": "m",
+   "ap1": "Vilches",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Coello",
+   "apellidos": "Vilches y Coello",
+   "pareja": "juan-coello-sotomayor",
+   "padre": "francisco-vilches",
+   "madre": "mariana-mirez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "calatrava1667"
+    ]
+   }
+  },
+  {
+   "id": "alonso-arquellada",
+   "nombre": "Alonso",
+   "sexo": "h",
+   "ap1": "Arquellada",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Guzmán",
+   "apellidos": "Arquellada y Guzmán",
+   "pareja": "maria-contreras-mesia",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Caballero veinticuatro de Jaén"
+   }
+  },
+  {
+   "id": "maria-contreras-mesia",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Contreras",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Mesía",
+   "apellidos": "Contreras y Mesía",
+   "pareja": "alonso-arquellada",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ]
+  },
+  {
+   "id": "alonso-serrano",
+   "nombre": "Alonso",
+   "sexo": "h",
+   "ap1": "Serrano",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "pareja": "leonor-contreras-torres",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "arjonilla"
+   ]
+  },
+  {
+   "id": "leonor-contreras-torres",
+   "nombre": "Leonor",
+   "sexo": "m",
+   "ap1": "Contreras",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Torres",
+   "apellidos": "Contreras y Torres",
+   "pareja": "alonso-serrano",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "arjonilla"
+   ]
+  },
+  {
+   "id": "pedro-jose-gongora",
+   "nombre": "Pedro José",
+   "sexo": "h",
+   "ap1": "Góngora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Gadea",
+   "apellidos": "Góngora y Gadea",
+   "pareja": "francisca-coello-arquellada",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ]
+  },
+  {
+   "id": "francisca-coello-arquellada",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Coello de Portugal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Arquellada",
+   "apellidos": "Coello de Portugal y Arquellada",
+   "pareja": "pedro-jose-gongora",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Lleva los mismos apellidos que {{alonso-coello-arquellada|Alonso}}, el suegro de su hija. Puede que fueran hermanos, pero no lo dice ningún papel."
+  },
+  {
+   "id": "francisco-ramirez-rico",
+   "nombre": "Francisco de Paula",
+   "sexo": "h",
+   "ap1": "Ramírez Rico",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Poblaciones",
+   "apellidos": "Ramírez Rico y Poblaciones",
+   "pareja": "juana-uribe",
+   "padre": "juan-jose-ramirez",
+   "madre": "teresa-poblaciones",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1756-03-06",
+    "lugar": "jaen"
+   },
+   "lugares": [
+    "antequera"
+   ],
+   "oficio": {
+    "texto": "Regidor de Antequera"
+   },
+   "historia": "Nació en Lucena. Allí hizo testamento el 18 de junio de 1774. Nombra a sus padres, a sus abuelos y a seis hijos."
+  },
+  {
+   "id": "juana-uribe",
+   "nombre": "Juana Antonia",
+   "sexo": "m",
+   "ap1": "Uribe",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Buenache",
+   "apellidos": "Uribe y Buenache",
+   "pareja": "francisco-ramirez-rico",
+   "padre": "agustin-uribe",
+   "madre": "rosa-buenache",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Murió antes que su marido."
+  },
+  {
+   "id": "juan-jose-ramirez",
+   "nombre": "Juan José",
+   "sexo": "h",
+   "ap1": "Ramírez del Rosal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Rico",
+   "apellidos": "Ramírez del Rosal y Rico",
+   "pareja": "teresa-poblaciones",
+   "padre": "juan-geronimo-ramirez",
+   "madre": "marina-rico",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Nació y vivió en Lucena. Murió antes de 1774."
+  },
+  {
+   "id": "teresa-poblaciones",
+   "nombre": "Teresa Javiera",
+   "sexo": "m",
+   "ap1": "Poblaciones",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Godínez",
+   "apellidos": "Poblaciones y Godínez",
+   "pareja": "juan-jose-ramirez",
+   "padre": "miguel-poblaciones",
+   "madre": "teresa-godinez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Nació en Beas de Segura."
+  },
+  {
+   "id": "juan-geronimo-ramirez",
+   "nombre": "Juan Gerónimo",
+   "sexo": "h",
+   "ap1": "Ramírez del Rosal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Escalona",
+   "apellidos": "Ramírez del Rosal y Escalona",
+   "pareja": "marina-rico",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "marina-rico",
+   "nombre": "Marina",
+   "sexo": "m",
+   "ap1": "Rico",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Narváez",
+   "apellidos": "Rico y Narváez",
+   "pareja": "juan-geronimo-ramirez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "antequera"
+   ],
+   "historia": "Era de Antequera."
+  },
+  {
+   "id": "miguel-poblaciones",
+   "nombre": "Miguel",
+   "sexo": "h",
+   "ap1": "Poblaciones",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "pareja": "teresa-godinez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Caballero de Santiago. Veinticuatro de Baeza"
+   },
+   "historia": "Nació en Baeza. El testamento de su nieto lo llama conde de las Infantas. Otro libro dice que el primer conde fue su hijo Diego Ignacio."
+  },
+  {
+   "id": "teresa-godinez",
+   "nombre": "Teresa Antonia",
+   "sexo": "m",
+   "ap1": "Godínez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "pareja": "miguel-poblaciones",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Nació en Villacarrillo."
+  },
+  {
+   "id": "agustin-uribe",
+   "nombre": "Agustín Eusebio",
+   "sexo": "h",
+   "ap1": "Uribe",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Uribe y Salazar",
+   "pareja": "rosa-buenache",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Caballero de Santiago. Veinticuatro de Jaén"
+   }
+  },
+  {
+   "id": "rosa-buenache",
+   "nombre": "Rosa María",
+   "sexo": "m",
+   "ap1": "Fernández Buenache",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "pareja": "agustin-uribe",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "alonso-contreras-duran",
+   "nombre": "Alonso María",
+   "sexo": "h",
+   "ap1": "Contreras",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Durán",
+   "apellidos": "Contreras y Durán",
+   "pareja": "josefa-espejo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "oficio": {
+    "texto": "Alcaide del castillo de Loja. Maestrante de Ronda"
+   }
+  },
+  {
+   "id": "josefa-espejo",
+   "nombre": "Josefa",
+   "sexo": "m",
+   "ap1": "Espejo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Pimentel",
+   "apellidos": "Espejo y Pimentel",
+   "pareja": "alonso-contreras-duran",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "historia": "Era de Granada."
+  },
+  {
+   "id": "juan-jose-aranda",
+   "nombre": "Juan José",
+   "sexo": "h",
+   "ap1": "Aranda",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Álvarez de Sotomayor",
+   "apellidos": "Aranda y Álvarez de Sotomayor",
+   "pareja": "francisca-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "oficio": {
+    "texto": "Señor de la Montillana. Maestrante de Granada"
+   },
+   "historia": "Nació en Alcalá la Real."
+  },
+  {
+   "id": "francisca-salazar",
+   "nombre": "Francisca de Paula",
+   "sexo": "m",
+   "ap1": "Salazar",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1862"
+   ],
+   "ap2": "Carvajal",
+   "apellidos": "Salazar y Carvajal",
+   "pareja": "juan-jose-aranda",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Era de Jaén."
+  },
+  {
+   "id": "diego-coello",
+   "nombre": "Diego",
+   "sexo": "h",
+   "ap1": "Coello",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1667"
+   ],
+   "pareja": "francisca-sotomayor",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "Según los testigos de 1667, su padre se llamaba Juan. No lo ponemos porque la letra se lee mal."
+  },
+  {
+   "id": "francisca-sotomayor",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Sotomayor",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1667"
+   ],
+   "pareja": "diego-coello",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ]
+  },
+  {
+   "id": "francisco-vilches",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Vilches",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1667"
+   ],
+   "pareja": "mariana-mirez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ]
+  },
+  {
+   "id": "mariana-mirez",
+   "nombre": "Mariana",
+   "sexo": "m",
+   "ap1": "Mírez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1667"
+   ],
+   "pareja": "francisco-vilches",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "jaen"
+   ],
+   "historia": "También la escriben Mieres."
+  },
+  {
+   "id": "fernando-rodriguez-lema",
+   "nombre": "Fernando",
+   "sexo": "h",
+   "ap1": "Rodríguez de Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "antonia-pose",
+   "padre": "pedro-rodriguez-lema",
+   "madre": "dominga-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "antonia-pose",
+   "nombre": "María Antonia",
+   "sexo": "m",
+   "ap1": "Pose",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "ap2": "Ínsua",
+   "apellidos": "Pose y Ínsua",
+   "pareja": "fernando-rodriguez-lema",
+   "padre": "francisco-insua",
+   "madre": "francisca-pose",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "pedro-rodriguez-lema",
+   "nombre": "Pedro",
+   "sexo": "h",
+   "ap1": "Rodríguez de Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "dominga-lema",
+   "padre": "francisco-rodriguez-lema",
+   "madre": "catalina-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "dominga-lema",
+   "nombre": "Dominga",
+   "sexo": "m",
+   "ap1": "Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "pedro-rodriguez-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "francisco-rodriguez-lema",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Rodríguez de Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "catalina-lema",
+   "padre": "alberto-rodriguez-lema",
+   "madre": "ana-barros",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "catalina-lema",
+   "nombre": "Catalina",
+   "sexo": "m",
+   "ap1": "Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "ap2": "Barros",
+   "apellidos": "Lema y Barros",
+   "pareja": "francisco-rodriguez-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "alberto-rodriguez-lema",
+   "nombre": "Alberto",
+   "sexo": "h",
+   "ap1": "Rodríguez de Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "ana-barros",
+   "padre": "jose-rodriguez-lema",
+   "madre": "magdalena-pose",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "ana-barros",
+   "nombre": "Ana",
+   "sexo": "m",
+   "ap1": "Barros",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "ap2": "Valladares",
+   "apellidos": "Barros y Valladares",
+   "pareja": "alberto-rodriguez-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "jose-rodriguez-lema",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Rodríguez de Lema",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "magdalena-pose",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "magdalena-pose",
+   "nombre": "Magdalena",
+   "sexo": "m",
+   "ap1": "Pose",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "jose-rodriguez-lema",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "francisco-insua",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Ínsua",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "francisca-pose",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "francisca-pose",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Pose",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "francisco-insua",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "martin-castineira",
+   "nombre": "Martín",
+   "sexo": "h",
+   "ap1": "Castiñeira",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "pareja": "maria-andrade",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "maria-andrade",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Andrade",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "allo1774"
+   ],
+   "ap2": "Noboa",
+   "apellidos": "Andrade y Noboa",
+   "pareja": "martin-castineira",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "galicia"
+   ]
+  },
+  {
+   "id": "francisco-javier-blasco",
+   "nombre": "Francisco Javier",
+   "sexo": "h",
+   "ap1": "Blasco",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1920"
+   ],
+   "pareja": "josefa-gutierrez-cadiz",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "cadiz"
+   ]
+  },
+  {
+   "id": "josefa-gutierrez-cadiz",
+   "nombre": "María Josefa",
+   "sexo": "m",
+   "ap1": "Gutiérrez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1920"
+   ],
+   "pareja": "francisco-javier-blasco",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "cadiz"
+   ]
+  },
+  {
+   "id": "carmen-crooke",
+   "nombre": "María del Carmen",
+   "sexo": "m",
+   "ap1": "Crooke",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "calatrava1920"
+   ],
+   "pareja": "juan-caballero",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "malaga"
+   ],
+   "historia": "Era de Sanlúcar de Barrameda, en Cádiz."
+  },
+  {
+   "id": "angela-echavarria",
+   "nombre": "Ángela",
+   "sexo": "m",
+   "ap1": "Echavarría",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Valderrama",
+   "apellidos": "Echavarría y Valderrama",
+   "pareja": "fernan-pulgar-zubiaurre",
+   "padre": "domingo-echavarria",
+   "madre": "teresa-valderrama",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "sevilla"
+   ]
+  },
+  {
+   "id": "domingo-echavarria",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "Echavarría",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "teresa-valderrama",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "sevilla"
+   ],
+   "oficio": {
+    "texto": "Veinticuatro de Sevilla"
+   }
+  },
+  {
+   "id": "teresa-valderrama",
+   "nombre": "Teresa",
+   "sexo": "m",
+   "ap1": "Valderrama",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Verdugo",
+   "apellidos": "Valderrama y Verdugo",
+   "pareja": "domingo-echavarria",
+   "padre": "francisco-valderrama",
+   "madre": "marcelina-verdugo",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "francisco-valderrama",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Valderrama",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "marcelina-verdugo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "malaga"
+   ],
+   "oficio": {
+    "texto": "Caballero de Santiago. Regidor de Málaga"
+   }
+  },
+  {
+   "id": "marcelina-verdugo",
+   "nombre": "Marcelina",
+   "sexo": "m",
+   "ap1": "Verdugo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Guardiola",
+   "apellidos": "Verdugo y Guardiola",
+   "pareja": "francisco-valderrama",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su hermano Luis era conde de la Moraleda."
+  },
+  {
+   "id": "jose-cordoba-aguilar",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Córdoba",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Aguilar",
+   "apellidos": "Córdoba y Aguilar",
+   "pareja": "maria-cordoba-teba",
+   "padre": "alonso-aguilar-cordoba",
+   "madre": "maria-guzman-cordoba",
+   "notaVida": "No tenemos sus fechas.",
+   "oficio": {
+    "texto": "Señor de Teba"
+   }
+  },
+  {
+   "id": "maria-cordoba-teba",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Córdoba",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "jose-cordoba-aguilar",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era hermana de Juan, conde de Torres Cabrera."
+  },
+  {
+   "id": "alonso-aguilar-cordoba",
+   "nombre": "Alonso",
+   "sexo": "h",
+   "ap1": "Aguilar",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Córdoba",
+   "apellidos": "Aguilar y Córdoba",
+   "pareja": "maria-guzman-cordoba",
+   "notaVida": "No tenemos sus fechas.",
+   "oficio": {
+    "texto": "Señor de Teba"
+   }
+  },
+  {
+   "id": "maria-guzman-cordoba",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Guzmán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Córdoba",
+   "apellidos": "Guzmán y Córdoba",
+   "pareja": "alonso-aguilar-cordoba",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "melchor-velazquez",
+   "nombre": "Melchor",
+   "sexo": "h",
+   "ap1": "Velázquez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "blanca-contreras",
+   "notaVida": "No tenemos sus fechas.",
+   "oficio": {
+    "texto": "Primer conde de la Maseguilla"
+   }
+  },
+  {
+   "id": "blanca-contreras",
+   "nombre": "Blanca",
+   "sexo": "m",
+   "ap1": "Contreras",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "melchor-velazquez",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "pedro-ortega",
+   "nombre": "Pedro",
+   "sexo": "h",
+   "ap1": "Ortega",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Ponce de León",
+   "apellidos": "Ortega y Ponce de León",
+   "pareja": "elvira-herrasti",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "elvira-herrasti",
+   "nombre": "Elvira Antonia",
+   "sexo": "m",
+   "ap1": "Pérez de Herrasti",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "pedro-ortega",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su hija {{jacinta-ortega|Jacinta}} se casó con un primo hermano, {{andres-faustino-herrasti|Andrés Faustino}}."
+  },
+  {
+   "id": "santos-madariaga",
+   "nombre": "Santos",
+   "sexo": "h",
+   "ap1": "Madariaga",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "magdalena-iturbe",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "magdalena-iturbe",
+   "nombre": "Magdalena",
+   "sexo": "m",
+   "ap1": "Iturbe",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "santos-madariaga",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "alonso-marmolejo",
+   "nombre": "Alonso",
+   "sexo": "h",
+   "ap1": "Fernández Marmolejo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "isabel-ortiz-melgarejo",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "isabel-ortiz-melgarejo",
+   "nombre": "Isabel",
+   "sexo": "m",
+   "ap1": "Ortiz de Melgarejo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "alonso-marmolejo",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "juan-ramirez-carrizosa",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Ramírez de Carrizosa",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "pareja": "ana-ursua",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "ana-ursua",
+   "nombre": "Ana Isidra",
+   "sexo": "m",
+   "ap1": "Ursúa",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "aguayo"
+   ],
+   "ap2": "Egues",
+   "apellidos": "Ursúa y Egues",
+   "pareja": "juan-ramirez-carrizosa",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su hermano Miguel era conde de Gerena."
+  },
+  {
+   "id": "gaspar-afan",
+   "nombre": "Gaspar",
+   "sexo": "h",
+   "ap1": "Afán de Rivera",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "santiago1716"
+   ],
+   "pareja": "juana-gadea",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "oficio": {
+    "texto": "Caballero de Santiago"
+   }
+  },
+  {
+   "id": "juana-gadea",
+   "nombre": "Juana",
+   "sexo": "m",
+   "ap1": "Gadea",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "santiago1716"
+   ],
+   "ap2": "Bazán",
+   "apellidos": "Gadea y Bazán",
+   "pareja": "gaspar-afan",
+   "padre": "baltasar-gadea",
+   "madre": "rafaela-bazan",
+   "def": {
+    "fecha": "1663-06"
+   },
+   "historia": "La enterraron el 25 de junio de 1663."
+  },
+  {
+   "id": "baltasar-gadea",
+   "nombre": "Baltasar",
+   "sexo": "h",
+   "ap1": "Gadea",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "santiago1716"
+   ],
+   "pareja": "rafaela-bazan",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "rafaela-bazan",
+   "nombre": "Rafaela",
+   "sexo": "m",
+   "ap1": "Bazán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "santiago1716"
+   ],
+   "pareja": "baltasar-gadea",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su segundo apellido no está claro: unos papeles dicen Mendoza, y otros, Arana."
+  },
+  {
+   "id": "pedro-ignacio-rojas",
+   "nombre": "Pedro Ignacio",
+   "sexo": "h",
+   "ap1": "Rojas",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Álvarez de Toledo",
+   "apellidos": "Rojas y Álvarez de Toledo",
+   "pareja": "antonia-rosal",
+   "padre": "francisco-rojas-enriquez",
+   "madre": "jeronima-alvarez-toledo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "antequera"
+   ]
+  },
+  {
+   "id": "antonia-rosal",
+   "nombre": "Antonia",
+   "sexo": "m",
+   "ap1": "del Rosal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Bolaños",
+   "apellidos": "del Rosal y Bolaños",
+   "pareja": "pedro-ignacio-rojas",
+   "padre": "pedro-luis-rosal",
+   "madre": "luisa-bolanos",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "antequera"
+   ]
+  },
+  {
+   "id": "francisco-rojas-enriquez",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Rojas",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Enríquez",
+   "apellidos": "Rojas y Enríquez",
+   "pareja": "jeronima-alvarez-toledo",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "jeronima-alvarez-toledo",
+   "nombre": "Jerónima",
+   "sexo": "m",
+   "ap1": "Álvarez de Toledo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "pareja": "francisco-rojas-enriquez",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "pedro-luis-rosal",
+   "nombre": "Pedro Luis",
+   "sexo": "h",
+   "ap1": "del Rosal",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Cobos",
+   "apellidos": "del Rosal y Cobos",
+   "pareja": "luisa-bolanos",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "luisa-bolanos",
+   "nombre": "Luisa",
+   "sexo": "m",
+   "ap1": "Bolaños",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Almazán",
+   "apellidos": "Bolaños y Almazán",
+   "pareja": "pedro-luis-rosal",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "antonio-narvaez-porcel",
+   "nombre": "Antonio",
+   "sexo": "h",
+   "ap1": "Narváez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Porcel",
+   "apellidos": "Narváez y Porcel",
+   "pareja": "maria-chacon",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "historia": "Vivía en Loja. En los padrones está apuntado como noble. En 1785 fue el padrino de su nieta {{carmen-rojas-narvaez|María del Carmen}}."
+  },
+  {
+   "id": "maria-chacon",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Chacón",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "ap2": "Henestrosa",
+   "apellidos": "Chacón y Henestrosa",
+   "pareja": "antonio-narvaez-porcel",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ]
+  },
+  {
+   "id": "antonio-barradas",
+   "nombre": "Antonio",
+   "sexo": "h",
+   "ap1": "Pérez de Barradas",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "pareja": "ines-henestrosa",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "oficio": {
+    "texto": "Marqués de Cortes"
+   },
+   "historia": "En la partida de boda de su hija lo llaman Antonio Barradas."
+  },
+  {
+   "id": "ines-henestrosa",
+   "nombre": "Inés",
+   "sexo": "m",
+   "ap1": "Fernández de Henestrosa",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1855"
+   ],
+   "pareja": "antonio-barradas",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "granada"
+   ],
+   "oficio": {
+    "texto": "Marquesa de Cortes"
+   },
+   "historia": "En la partida de boda de su hija la llaman Inés Hinestrosa."
+  },
+  {
+   "id": "jose-manuel-ruiz-molina",
+   "nombre": "José Manuel",
+   "sexo": "h",
+   "ap1": "Ruiz de Molina",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1847"
+   ],
+   "pareja": "concepcion-canaveral",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "madrid"
+   ],
+   "oficio": {
+    "texto": "Conde de Clavijo"
+   }
+  },
+  {
+   "id": "concepcion-canaveral",
+   "nombre": "María de la Concepción",
+   "sexo": "m",
+   "ap1": "Cañaveral",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "alcantara1847"
+   ],
+   "pareja": "jose-manuel-ruiz-molina",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "madrid"
+   ]
   }
  ],
  "documentos": [
@@ -16247,7 +17802,19 @@ window.FAMILIA = {
     "jose-maria-rojas",
     "teresa-narvaez",
     "francisco-paula-cordoba",
-    "leonor-barradas"
+    "leonor-barradas",
+    "pedro-ignacio-rojas",
+    "antonia-rosal",
+    "francisco-rojas-enriquez",
+    "jeronima-alvarez-toledo",
+    "pedro-luis-rosal",
+    "luisa-bolanos",
+    "antonio-narvaez-porcel",
+    "maria-chacon",
+    "antonio-barradas",
+    "ines-henestrosa",
+    "jose-manuel-ruiz-molina",
+    "concepcion-canaveral"
    ],
    "fuente": [
     "alcantara1855",
@@ -16261,6 +17828,34 @@ window.FAMILIA = {
     },
     {
      "texto": "La boda que no valía:\n\nFernando Pérez del Pulgar y María del Carmen Fernández de Córdoba ya estaban casados. Pero no los había casado su propio cura, así que la boda era nula, aunque ellos lo habían hecho de buena fe.\n\nEl 2 de enero de 1832 el cura fue a su casa de Granada, se lo explicó, y volvieron a dar el sí delante de tres testigos.\n\nTambién miraron los padrones de Loja. El conde de Luque, Antonio Narváez y José de Rojas están apuntados como nobles."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1"
+   ],
+   "id": "calatrava-1667",
+   "anio": 1667,
+   "fecha": "1 de junio de 1667",
+   "titulo": "Un Coello en Calatrava, dos siglos antes",
+   "personas": [
+    "juan-coello-sotomayor",
+    "ines-vilches",
+    "diego-coello",
+    "francisca-sotomayor",
+    "francisco-vilches",
+    "mariana-mirez",
+    "fernando-coello-vilches"
+   ],
+   "fuente": [
+    "calatrava1667"
+   ],
+   "que": "Diego Coello de Portugal, hermano de {{fernando-coello-vilches|Fernando}}, entró en la orden de Calatrava. Tuvo que decir quiénes eran sus padres y sus abuelos.",
+   "procede": "Archivo Histórico Nacional, Órdenes Militares, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nSus padres eran Juan Coello e Inés de Vilches, de Jaén.\nSus abuelos paternos, Diego Coello y Francisca de Sotomayor.\nSus abuelos maternos, Francisco de Vilches y Mariana de Mírez.\n\nLe aprobaron las pruebas el 1 de junio de 1667. En este papel ya se apellida Coello de Portugal."
     }
    ]
   },
@@ -16283,7 +17878,31 @@ window.FAMILIA = {
     "alonso-coello-arquellada",
     "melchora-serrano",
     "alonso-contreras-espejo",
-    "isabel-aranda"
+    "isabel-aranda",
+    "fernando-coello-vilches",
+    "isabel-arquellada",
+    "juan-coello-sotomayor",
+    "ines-vilches",
+    "alonso-arquellada",
+    "maria-contreras-mesia",
+    "alonso-serrano",
+    "leonor-contreras-torres",
+    "pedro-jose-gongora",
+    "francisca-coello-arquellada",
+    "francisco-ramirez-rico",
+    "juana-uribe",
+    "juan-jose-ramirez",
+    "teresa-poblaciones",
+    "juan-geronimo-ramirez",
+    "marina-rico",
+    "miguel-poblaciones",
+    "teresa-godinez",
+    "agustin-uribe",
+    "rosa-buenache",
+    "alonso-contreras-duran",
+    "josefa-espejo",
+    "juan-jose-aranda",
+    "francisca-salazar"
    ],
    "fuente": [
     "calatrava1862"
@@ -16296,6 +17915,9 @@ window.FAMILIA = {
     },
     {
      "texto": "También prueba que eran nobles. En 1776 y 1783 Alonso Coello y Góngora no entró en el sorteo de soldados por ser hidalgo. En 1709 su abuelo Alonso fue alcalde de la Santa Hermandad por los nobles.\n\nNo encontraron el testamento de José Ignacio Coello y Serrano: los franceses quemaron esos papeles el 23 de enero de 1810.\n\nAprobaron las pruebas el 16 de noviembre de 1862."
+    },
+    {
+     "texto": "También nombra a los padres de las mujeres.\n\nLa boda de Jaén del 6 de marzo de 1756 es la de Francisco de Paula Ramírez Rico y Juana Antonia de Uribe. En su testamento de 1774 él nombra a sus padres y a sus cuatro abuelos.\n\nLos padres de Alonso de Contreras y Espejo eran Alonso María de Contreras, alcaide del castillo de Loja, y Josefa de Espejo. Los de Isabel de Aranda, Juan José de Aranda, señor de la Montillana, y Francisca de Paula Salazar."
     }
    ]
   },
@@ -16320,7 +17942,10 @@ window.FAMILIA = {
     "jose-olawlor",
     "dionisia-caballero",
     "juan-caballero",
-    "peter-lalor"
+    "peter-lalor",
+    "francisco-javier-blasco",
+    "josefa-gutierrez-cadiz",
+    "carmen-crooke"
    ],
    "fuente": [
     "calatrava1920"
@@ -16355,7 +17980,21 @@ window.FAMILIA = {
     "lope-bermudez",
     "sancha-barba",
     "francisco-bermudez-allo",
-    "juana-becerra"
+    "juana-becerra",
+    "fernando-rodriguez-lema",
+    "antonia-pose",
+    "pedro-rodriguez-lema",
+    "dominga-lema",
+    "francisco-rodriguez-lema",
+    "catalina-lema",
+    "alberto-rodriguez-lema",
+    "ana-barros",
+    "jose-rodriguez-lema",
+    "magdalena-pose",
+    "francisco-insua",
+    "francisca-pose",
+    "martin-castineira",
+    "maria-andrade"
    ],
    "fuente": [
     "allo1774"
@@ -16365,6 +18004,9 @@ window.FAMILIA = {
    "paginas": [
     {
      "texto": "Resumen, con nuestras palabras:\n\nEn mayo de 1771 varios testigos de Vimianzo y Camariñas dicen que Domingo Antonio era hijo único de Francisco Antonio Bermúdez de Castro y Rosalía Rodríguez de Lema.\n\nLuego van subiendo: Andrés e Ignacia Castiñeira; Juan Antonio y Dominga Pérez de Leis; Lope y Sancha Barba Figueroa; Juan Francisco y Juana Becerra. Todos, hidalgos de la casa y torre de Allo.\n\nPara los padres de Juan Francisco dan dos nombres: Carlos Bermúdez de Castro y Clara de Castro.\n\nEn 1790 y 1791 Domingo Antonio presentó los papeles en Cádiz."
+    },
+    {
+     "texto": "Los testigos también cuentan la familia de su madre, Rosalía, toda de Camariñas y sus alrededores.\n\nEra hija de Fernando Rodríguez de Lema y María Antonia Pose de Ínsua. Después suben por los Rodríguez de Lema: Pedro y Dominga; Francisco y Catalina; Alberto y Ana de Barros; José y Magdalena Pose.\n\nLos padres de Ignacia Castiñeira eran Martín de Castiñeira y María de Andrade."
     }
    ]
   },
@@ -16384,7 +18026,10 @@ window.FAMILIA = {
     "francisca-perez-herrasti",
     "fernando-contreras-padre",
     "rita-perez-herrasti",
-    "fernando-contreras-aranda"
+    "fernando-contreras-aranda",
+    "jose-perez-herrasti",
+    "francisco-jose-vasco",
+    "maria-francisca-vasco"
    ],
    "fuente": [
     "anales1888"
@@ -16427,7 +18072,26 @@ window.FAMILIA = {
     "francisco-madariaga",
     "andres-madariaga-iii",
     "adriana-ramirez",
-    "juan-bautista-madariaga"
+    "juan-bautista-madariaga",
+    "angela-echavarria",
+    "domingo-echavarria",
+    "teresa-valderrama",
+    "francisco-valderrama",
+    "marcelina-verdugo",
+    "jose-cordoba-aguilar",
+    "maria-cordoba-teba",
+    "alonso-aguilar-cordoba",
+    "maria-guzman-cordoba",
+    "melchor-velazquez",
+    "blanca-contreras",
+    "pedro-ortega",
+    "elvira-herrasti",
+    "santos-madariaga",
+    "magdalena-iturbe",
+    "alonso-marmolejo",
+    "isabel-ortiz-melgarejo",
+    "juan-ramirez-carrizosa",
+    "ana-ursua"
    ],
    "fuente": [
     "aguayo"
@@ -16486,7 +18150,11 @@ window.FAMILIA = {
     "juana-afan",
     "andres-herrasti-alcocer",
     "jacinta-ferrer",
-    "juan-herrasti-maldonado"
+    "juan-herrasti-maldonado",
+    "gaspar-afan",
+    "juana-gadea",
+    "baltasar-gadea",
+    "rafaela-bazan"
    ],
    "fuente": [
     "santiago1716"
@@ -17446,6 +19114,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Pruebas de la orden de Calatrava de Diego Coello de Portugal, 1667",
+    "autor": "Archivo Histórico Nacional, FamilySearch",
+    "dio": "Los padres de {{juan-coello-sotomayor|Juan Coello}} y de {{ines-vilches|Inés de Vilches}}.",
+    "claves": [
+     "calatrava1667"
+    ],
+    "doc": [
+     "calatrava-1667"
+    ]
+   },
+   {
     "titulo": "Pruebas de la orden de Calatrava de los Coello, 1862 y 1920",
     "autor": "Archivo Histórico Nacional, FamilySearch",
     "dio": "Las partidas de los Coello hasta 1682, y las de los Bermúdez de Castro y los O'Lawlor.",
@@ -17573,6 +19252,7 @@ window.FAMILIA = {
   "arjonilla": "páginas «Historia de Arjonilla» y «Crónica de Arjonilla», de historia local",
   "aficionados": "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
   "calatrava1862": "pruebas de Alonso Coello y Contreras para la orden de Calatrava, 1862, con las partidas de Jaén, Lucena y Martos copiadas. Archivo Histórico Nacional",
+  "calatrava1667": "pruebas de Diego Coello de Portugal y Vilches para la orden de Calatrava, 1667. Archivo Histórico Nacional",
   "calatrava1920": "pruebas de Ignacio y Alonso Coello de Portugal y Bermúdez de Castro para la orden de Calatrava, 1920, con las partidas de Madrid, Cádiz, Málaga y Granada copiadas. Archivo Histórico Nacional",
   "allo1774": "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
   "anales1888": "«Anales de la nobleza de España», anuario de 1888, páginas 195 a 197",
@@ -17617,6 +19297,26 @@ window.FAMILIA = {
      "juan-fernando-pulgar"
     ],
     "nota": "{{juan-fernando-pulgar|Juan Fernando}} fue el primero, en 1693."
+   },
+   {
+    "titulo": "Conde de Clavijo",
+    "quien": [
+     "jose-manuel-ruiz-molina"
+    ]
+   },
+   {
+    "titulo": "Conde de la Maseguilla",
+    "quien": [
+     "melchor-velazquez"
+    ],
+    "nota": "{{melchor-velazquez|Melchor}} fue el primero."
+   },
+   {
+    "titulo": "Marqués de Cortes",
+    "quien": [
+     "antonio-barradas",
+     "ines-henestrosa"
+    ]
    },
    {
     "titulo": "Marqués de Pozoblanco",
@@ -17680,6 +19380,21 @@ window.FAMILIA = {
     "senorio": true
    },
    {
+    "titulo": "Teba",
+    "quien": [
+     "jose-cordoba-aguilar",
+     "alonso-aguilar-cordoba"
+    ],
+    "senorio": true
+   },
+   {
+    "titulo": "La Montillana",
+    "quien": [
+     "juan-jose-aranda"
+    ],
+    "senorio": true
+   },
+   {
     "titulo": "Algarinejo, en Granada",
     "quien": [
      "mariana-lison"
@@ -17704,6 +19419,13 @@ window.FAMILIA = {
    }
   ],
   "r2": [
+   {
+    "titulo": "Conde de la Conquista de las Islas Batanes",
+    "quien": [
+     "maria-francisca-vasco"
+    ],
+    "nota": "{{maria-francisca-vasco|María Francisca}} fue la tercera."
+   },
    {
     "titulo": "Marqués de Valencina",
     "quien": [
@@ -21016,6 +22738,338 @@ window.FAMILIA = {
   "catalina-gaviria": {
    "donde": "Expediente del marquesado de las Torres de la Pressa",
    "paso": "Pedir los papeles de sucesión, que nombran a cada padre y a cada hijo."
+  },
+  "fernando-coello-vilches": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "isabel-arquellada": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "juan-coello-sotomayor": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "ines-vilches": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "alonso-arquellada": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "maria-contreras-mesia": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "alonso-serrano": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "leonor-contreras-torres": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "pedro-jose-gongora": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "francisca-coello-arquellada": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "francisco-ramirez-rico": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "juana-uribe": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "juan-jose-ramirez": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "teresa-poblaciones": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "juan-geronimo-ramirez": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "marina-rico": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "miguel-poblaciones": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "teresa-godinez": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "agustin-uribe": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "rosa-buenache": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "alonso-contreras-duran": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "josefa-espejo": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "juan-jose-aranda": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "francisca-salazar": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "diego-coello": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "francisca-sotomayor": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "francisco-vilches": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "mariana-mirez": {
+   "donde": "Parroquias de Jaén y Lucena, y Archivo Histórico Nacional",
+   "paso": "Buscar sus bautismos, que nombran a sus padres."
+  },
+  "fernando-rodriguez-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "antonia-pose": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "pedro-rodriguez-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "dominga-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "francisco-rodriguez-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "catalina-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "alberto-rodriguez-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "ana-barros": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "jose-rodriguez-lema": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "magdalena-pose": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "francisco-insua": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "francisca-pose": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "martin-castineira": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "maria-andrade": {
+   "donde": "Archivo diocesano de Santiago de Compostela",
+   "paso": "Buscar los libros de Camariñas."
+  },
+  "francisco-javier-blasco": {
+   "donde": "Archivos diocesanos de Cádiz y de Málaga",
+   "paso": "Buscar sus bodas, que nombran a sus padres."
+  },
+  "josefa-gutierrez-cadiz": {
+   "donde": "Archivos diocesanos de Cádiz y de Málaga",
+   "paso": "Buscar sus bodas, que nombran a sus padres."
+  },
+  "carmen-crooke": {
+   "donde": "Archivos diocesanos de Cádiz y de Málaga",
+   "paso": "Buscar sus bodas, que nombran a sus padres."
+  },
+  "angela-echavarria": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "domingo-echavarria": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "teresa-valderrama": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "francisco-valderrama": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "marcelina-verdugo": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "jose-cordoba-aguilar": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "maria-cordoba-teba": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "alonso-aguilar-cordoba": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "maria-guzman-cordoba": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "melchor-velazquez": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "blanca-contreras": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "pedro-ortega": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "elvira-herrasti": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "santos-madariaga": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "magdalena-iturbe": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "alonso-marmolejo": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "isabel-ortiz-melgarejo": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "juan-ramirez-carrizosa": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "ana-ursua": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "gaspar-afan": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "juana-gadea": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "baltasar-gadea": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "rafaela-bazan": {
+   "donde": "Libro de la Casa de Aguayo y pruebas de órdenes militares",
+   "paso": "Buscar sus expedientes en el Archivo Histórico Nacional."
+  },
+  "pedro-ignacio-rojas": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "antonia-rosal": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "francisco-rojas-enriquez": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "jeronima-alvarez-toledo": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "pedro-luis-rosal": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "luisa-bolanos": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "antonio-narvaez-porcel": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "maria-chacon": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "antonio-barradas": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "ines-henestrosa": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "jose-manuel-ruiz-molina": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "concepcion-canaveral": {
+   "donde": "Parroquias de Antequera, Loja, Guadix y Madrid",
+   "paso": "Buscar sus bautismos y sus bodas."
+  },
+  "jose-perez-herrasti": {
+   "donde": "Archivos diocesanos de Granada y de Málaga",
+   "paso": "Buscar sus partidas."
+  },
+  "francisco-jose-vasco": {
+   "donde": "Archivos diocesanos de Granada y de Málaga",
+   "paso": "Buscar sus partidas."
+  },
+  "maria-francisca-vasco": {
+   "donde": "Archivos diocesanos de Granada y de Málaga",
+   "paso": "Buscar sus partidas."
   }
  },
  "titulos": {
