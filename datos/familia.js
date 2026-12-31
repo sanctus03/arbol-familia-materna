@@ -879,10 +879,9 @@ window.FAMILIA = {
     "fuente": "herrasti"
    },
    "boda": {
-    "fecha": "1874",
-    "lugar": "granada",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "fecha": "1873-04-11",
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "estados": {
     "padres": [
@@ -890,7 +889,7 @@ window.FAMILIA = {
      "rahmas"
     ]
    },
-   "historia": "Nació en Granada. Se llamaba igual que su hijo {{fernando-contreras|Fernando}}. Se casó con su prima hermana {{francisca-perez-herrasti|Francisca}}. La fecha de la boda no es segura: sería solo tres meses antes de nacer su hijo."
+   "historia": "Nació en Granada. Se llamaba igual que su hijo {{fernando-contreras|Fernando}}. Se casó con su prima hermana {{francisca-perez-herrasti|Francisca}}."
   },
   {
    "id": "francisca-perez-herrasti",
@@ -908,16 +907,21 @@ window.FAMILIA = {
     "prensa1939"
    ],
    "nac": {
-    "fecha": "1852",
+    "fecha": "1852-04-03",
     "lugar": "granada",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "notaVida": "No tenemos la fecha de su muerte. Aún vivía a finales de 1939.",
+   "historia": "Un libro de 1888 dice que su padre no era {{juan-perez-herrasti|Juan}}, sino su hermano José. Cuadra: Juan murió antes de nacer ella, y su viuda, {{joaquina-vasco|Joaquina}}, se casó con José en 1850. Los abuelos son los mismos.",
    "estados": {
+    "madre": [
+     "confirmado por documento",
+     "anales1888"
+    ],
     "padres": [
-     "probable",
-     "herrasti"
+     "sin confirmar",
+     "anales1888"
     ],
     "pareja": [
      "confirmado por documento",
@@ -1157,16 +1161,15 @@ window.FAMILIA = {
     "rahmas"
    ],
    "nac": {
-    "fecha": "1817",
-    "lugar": "martos",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "fecha": "1817-05-30",
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "boda": {
     "fecha": "1843-03-19",
     "lugar": "granada",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "notaVida": "No tenemos la fecha de su muerte.",
    "oficio": {
@@ -1174,6 +1177,15 @@ window.FAMILIA = {
     "estado": "confirmado por documento",
     "fuente": "consejos"
    },
+   "estados": {
+    "nacimiento en Martos": [
+     "probable",
+     "herrasti"
+    ]
+   },
+   "lugares": [
+    "martos"
+   ],
    "historia": "Entró en la Orden de Santiago en 1842. Era hermano de {{dolores-contreras-aranda|María de los Dolores}}, que también es antepasada nuestra."
   },
   {
@@ -1194,21 +1206,22 @@ window.FAMILIA = {
    "nac": {
     "fecha": "1819-06-27",
     "lugar": "arjona",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "def": {
     "fecha": "1855-07-08",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "lugar": "granada",
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "estados": {
     "padres": [
-     "probable",
-     "herrasti"
+     "confirmado por documento",
+     "anales1888"
     ]
    },
-   "historia": "La Academia de la Historia dice que era de Granada, no de Arjona. Era hermana de {{juan-perez-herrasti|Juan}}. Sus hijos, primos hermanos, se casaron entre sí."
+   "historia": "La Academia de la Historia dice que era de Granada, no de Arjona. Era hermana de {{juan-perez-herrasti|Juan}} y de José. Su hijo {{fernando-contreras-padre|Fernando}} se casó con su prima hermana {{francisca-perez-herrasti|Francisca}}."
   },
   {
    "id": "juan-perez-herrasti",
@@ -1223,18 +1236,20 @@ window.FAMILIA = {
    "vida": "fallecido",
    "enlace": "probable",
    "base": [
-    "probable",
-    "herrasti"
+    "confirmado por documento",
+    "anales1888"
    ],
    "nac": {
-    "fecha": "1816",
-    "aprox": true
-   },
-   "def": {
-    "fecha": "1848-02-02",
+    "fecha": "1815-02-02",
     "lugar": "granada"
    },
-   "historia": "Era hermano de {{rita-perez-herrasti|Rita}}. Sus hijos, primos hermanos, se casaron entre sí."
+   "def": {
+    "fecha": "1847-02-02"
+   },
+   "boda": {
+    "fecha": "1841"
+   },
+   "historia": "Era hermano de {{rita-perez-herrasti|Rita}}. Otra genealogía dice que murió un año después, en 1848. En los dos casos murió antes de nacer {{francisca-perez-herrasti|Francisca}}, así que no puede ser su padre: lo sería su hermano José, segundo marido de {{joaquina-vasco|Joaquina}}. Con Juan, Joaquina tuvo otra hija, Josefa, en 1842."
   },
   {
    "id": "joaquina-vasco",
@@ -1245,21 +1260,18 @@ window.FAMILIA = {
    "sexo": "m",
    "pareja": "juan-perez-herrasti",
    "vida": "fallecido",
-   "enlace": "probable",
    "base": [
-    "probable",
-    "herrasti"
+    "confirmado por documento",
+    "anales1888"
    ],
    "nac": {
-    "fecha": "1815",
-    "estado": "probable",
-    "fuente": "geneanet"
+    "fecha": "1817",
+    "lugar": "malaga"
    },
    "def": {
-    "fecha": "1857",
-    "estado": "probable",
-    "fuente": "geneanet"
-   }
+    "fecha": "1857-11-23"
+   },
+   "historia": "Se casó dos veces, con dos hermanos: con {{juan-perez-herrasti|Juan}} en 1841 y, ya viuda, con José en 1850. Era hija de Francisco José Vasco de la Rocha, maestrante de Ronda, y de María Francisca Vasco y Barrios, tercera condesa de la Conquista de las Islas Batanes."
   },
   {
    "id": "manuel-francisco-solis",
@@ -1716,32 +1728,31 @@ window.FAMILIA = {
    "madre": "maria-luisa-enriquez",
    "pareja": "josefa-recio",
    "vida": "fallecido",
-   "enlace": "probable",
    "base": [
     "confirmado por documento",
     "aguayo"
    ],
    "nac": {
-    "fecha": "1778-02",
+    "fecha": "1778-02-05",
     "lugar": "granada",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "def": {
-    "fecha": "1838",
-    "estado": "probable",
-    "fuente": "geneanet"
+    "fecha": "1838-05-14",
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
    "oficio": {
-    "texto": "Señor del Padul",
-    "estado": "probable",
-    "fuente": "herrasti"
+    "texto": "Señor del Padul. Veinticuatro de Granada y maestrante",
+    "estado": "confirmado por documento",
+    "fuente": "anales1888"
    },
-   "historia": "Un libro de 1781 lo nombra, cuando era un niño. Probablemente descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su hijo {{juan-perez-herrasti|Juan}}.",
+   "historia": "Un libro de 1781 lo nombra, cuando era un niño. Descendemos de él por dos lados: por su hija {{rita-perez-herrasti|Rita}} y por su nieta {{francisca-perez-herrasti|Francisca}}, hija de uno de sus hijos.",
    "estados": {
     "su mujer y sus hijos": [
-     "probable",
-     "herrasti"
+     "confirmado por documento",
+     "anales1888"
     ]
    }
   },
@@ -1754,20 +1765,19 @@ window.FAMILIA = {
    "sexo": "m",
    "pareja": "antonio-perez-herrasti",
    "vida": "fallecido",
-   "enlace": "probable",
    "base": [
-    "probable",
-    "herrasti"
+    "confirmado por documento",
+    "anales1888"
    ],
-   "def": {
-    "fecha": "1849",
-    "estado": "probable",
-    "fuente": "geneanet"
+   "nac": {
+    "fecha": "1784-09-07",
+    "lugar": "arjona"
    },
-   "lugares": [
-    "arjona"
-   ],
-   "historia": "No está claro cuándo nació: una genealogía dice hacia 1778 y otra, 1784."
+   "def": {
+    "fecha": "1849-11-29",
+    "lugar": "granada"
+   },
+   "historia": "La partida de bautismo de su hijo Antonio Luis, de 1806, también la nombra."
   },
   {
    "id": "domingo-farina",
@@ -16262,6 +16272,35 @@ window.FAMILIA = {
   },
   {
    "ramas": [
+    "r2"
+   ],
+   "id": "anales-1888",
+   "anio": 1888,
+   "fecha": "1888",
+   "titulo": "Los Pérez de Herrasti en un anuario de 1888",
+   "personas": [
+    "antonio-perez-herrasti",
+    "josefa-recio",
+    "juan-perez-herrasti",
+    "joaquina-vasco",
+    "francisca-perez-herrasti",
+    "fernando-contreras-padre",
+    "rita-perez-herrasti",
+    "fernando-contreras-aranda"
+   ],
+   "fuente": [
+    "anales1888"
+   ],
+   "que": "Da los días de nacimiento, boda y muerte. Dice que el padre de {{francisca-perez-herrasti|Francisca}} era José, y no {{juan-perez-herrasti|Juan}}.",
+   "procede": "«Anales de la nobleza de España», 1888. Páginas 195 a 197, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nAntonio Pérez de Herrasti y Josefa Recio-Chacón tuvieron varios hijos. Tres importan aquí: José, Juan de Dios y Rita.\n\nJuan de Dios se casó en 1841 con Joaquina Vasco. Tuvieron a Josefa. Él murió el 2 de febrero de 1847.\n\nJosé, su hermano mayor, se casó en 1850 con la viuda. Tuvieron a Antonia, en 1851, y a Francisca, el 3 de abril de 1852.\n\nFrancisca se casó el 11 de abril de 1873 con su primo hermano Fernando de Contreras, hijo de Rita."
+    }
+   ]
+  },
+  {
+   "ramas": [
     "r1",
     "r2"
    ],
@@ -17314,6 +17353,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "«Anales de la nobleza de España», 1888",
+    "autor": "Páginas 195 a 197, FamilySearch",
+    "dio": "Los días de los Pérez de Herrasti. Corrige quién era el padre de {{francisca-perez-herrasti|Francisca}}.",
+    "claves": [
+     "anales1888"
+    ],
+    "doc": [
+     "anales-1888"
+    ]
+   },
+   {
     "titulo": "Pruebas de la orden de Santiago de Andrés Pérez de Herrasti, 1716",
     "autor": "Archivo Histórico Nacional, FamilySearch",
     "dio": "Los padres, abuelos y un bisabuelo de {{andres-faustino-herrasti|Andrés Faustino}}.",
@@ -17375,6 +17425,7 @@ window.FAMILIA = {
   "calatrava1862": "pruebas de Alonso Coello y Contreras para la orden de Calatrava, 1862, con las partidas de Jaén, Lucena y Martos copiadas. Archivo Histórico Nacional",
   "calatrava1920": "pruebas de Ignacio y Alonso Coello de Portugal y Bermúdez de Castro para la orden de Calatrava, 1920, con las partidas de Madrid, Cádiz, Málaga y Granada copiadas. Archivo Histórico Nacional",
   "allo1774": "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
+  "anales1888": "«Anales de la nobleza de España», anuario de 1888, páginas 195 a 197",
   "aguayo": "«Descripción genealógica de la Casa de Aguayo», libro impreso en 1781",
   "santiago1716": "pruebas de Andrés Pérez de Herrasti para la orden de Santiago, 1716",
   "reyes": "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
@@ -18522,6 +18573,7 @@ window.FAMILIA = {
    "lon": -4.4214,
    "ramas": [
     "r1",
+    "r2",
     "r3"
    ],
    "fuera": true,
@@ -18630,7 +18682,7 @@ window.FAMILIA = {
     "r2"
    ],
    "fuera": true,
-   "texto": "Tierra, probablemente, de {{josefa-recio|María Josefa Recio-Chacón}} y de su hija {{rita-perez-herrasti|Rita}}. Está tan cerca de Jaén que no sale en el dibujo."
+   "texto": "Tierra de {{josefa-recio|María Josefa Recio-Chacón}} y de su hija {{rita-perez-herrasti|Rita}}. Está tan cerca de Jaén que no sale en el dibujo."
   },
   {
    "id": "peru",
@@ -18862,7 +18914,7 @@ window.FAMILIA = {
   },
   "francisca-perez-herrasti": {
    "donde": "Archivo diocesano de Granada",
-   "paso": "Buscar su partida de bautismo, de 1852."
+   "paso": "Buscar su partida de bautismo, del 3 de abril de 1852, para confirmar que su padre era José."
   },
   "pedro-solis": {
    "donde": "Archivo de la Maestranza de Sevilla",
@@ -18885,8 +18937,8 @@ window.FAMILIA = {
    "paso": "Buscar sus partidas de bautismo y defunción."
   },
   "joaquina-vasco": {
-   "donde": "Archivo diocesano de Granada",
-   "paso": "Buscar su partida de bautismo. Geneanet da a sus padres con el nombre cortado."
+   "donde": "Archivo diocesano de Málaga",
+   "paso": "Buscar su partida de bautismo, de 1817."
   },
   "manuel-francisco-solis": {
    "donde": "Parroquia castrense de San Fernando, en Cádiz",
@@ -18910,7 +18962,7 @@ window.FAMILIA = {
   },
   "josefa-recio": {
    "donde": "Parroquia de Arjona",
-   "paso": "Buscar su partida de bautismo, para saber el año."
+   "paso": "Buscar su partida de bautismo, del 7 de septiembre de 1784, con los nombres de sus padres."
   },
   "domingo-farina": {
    "donde": "Parroquia de El Escorial",
